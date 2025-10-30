@@ -28,27 +28,6 @@ Este proyecto fue desarrollado como proyecto final para la materia de Inteligenc
 - **Pandas / NumPy** - Manipulación de datos
 - **Requests** - Consumo de Steam API
 
-## Estructura del Proyecto
-GameView/
-│
-├── data/                       # Datos precargados (20 juegos)
-│   ├── counter_strike_2/
-│   ├── stardew_valley/
-│   └── ... (18 juegos más)
-│
-├── src/                        # Código fuente modular
-│   ├── extraccion_datos.py    # Extracción desde Steam API
-│   ├── preprocesamiento.py    # Pipeline NLP
-│   ├── clustering.py          # K-Means y optimización
-│   └── visualizaciones.py     # Gráficas y WordClouds
-│
-├── precarga_juegos.py         # Script de precarga (ejecutar UNA VEZ)
-├── app.py                     # Dashboard Streamlit
-├── requirements.txt           # Dependencias
-└── README.md                  # Documentación
-
----
-
 ## Instalación y Configuración
 
 ### **Paso 1: Clonar o descargar el proyecto**
