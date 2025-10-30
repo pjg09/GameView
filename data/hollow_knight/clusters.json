@@ -1,0 +1,842 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 70,
+      "porcentaje": 17.46,
+      "palabras_clave": [
+        {
+          "palabra": "bug",
+          "score": 0.08895845057660927
+        },
+        {
+          "palabra": "hour",
+          "score": 0.06361900366368886
+        },
+        {
+          "palabra": "good",
+          "score": 0.0485123859741719
+        },
+        {
+          "palabra": "worth",
+          "score": 0.04042249407741343
+        },
+        {
+          "palabra": "time",
+          "score": 0.027004752430486317
+        },
+        {
+          "palabra": "take",
+          "score": 0.026902318994227348
+        },
+        {
+          "palabra": "long",
+          "score": 0.025743113728481197
+        },
+        {
+          "palabra": "make",
+          "score": 0.024201702731983698
+        },
+        {
+          "palabra": "game",
+          "score": 0.02272922481079033
+        },
+        {
+          "palabra": "hornet",
+          "score": 0.022516855221697447
+        },
+        {
+          "palabra": "great",
+          "score": 0.022271826435843398
+        },
+        {
+          "palabra": "knight",
+          "score": 0.02124694431779473
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "135 hours in this game for all achievements it was worth it",
+          "texto_procesado": "hour achievement worth",
+          "votado_positivo": true,
+          "horas_jugadas": 135.1
+        },
+        {
+          "texto_original": "I've spent over 160 hours on this game, and I don't regret a single second of it. Best money I've ever spent on anything.",
+          "texto_procesado": "spent hour regret single second best money ever spent anything",
+          "votado_positivo": true,
+          "horas_jugadas": 162.8
+        },
+        {
+          "texto_original": "made me break my monitor over a stupid red girl bug thing named wasp or something, that is 2 hours into the game. great game this gave me an excuse to upgrade my monitor.",
+          "texto_procesado": "made break monitor stupid red girl bug thing named wasp something hour great gave excuse upgrade monitor",
+          "votado_positivo": true,
+          "horas_jugadas": 3.2
+        },
+        {
+          "texto_original": "Hollow? I was hollow once.\nThey put me in a nest - A Hallownest\nA Hallownest with bugs\nand bugs make me hollow.\n\nI never make it a point to write reviews on Steam ever, but this has quickly become one of my favorite games of all time. Didn't realize that on day 2 of owning this game that I clocked 19 hours, I couldn't stop playing. It's just one of those games.",
+          "texto_procesado": "hollow hollow put nest hallownest hallownest bug bug make hollow never make point write review steam ever quickly become favorite game time realize day owning clocked hour stop game",
+          "votado_positivo": true,
+          "horas_jugadas": 39.1
+        },
+        {
+          "texto_original": "i LEFT THE GAME ON OVERNIGHT, i have 2 hours, but its really good",
+          "texto_procesado": "left overnight hour good",
+          "votado_positivo": true,
+          "horas_jugadas": 13.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 132,
+      "porcentaje": 32.92,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.04938501142173465
+        },
+        {
+          "palabra": "best",
+          "score": 0.038935330424796334
+        },
+        {
+          "palabra": "peak",
+          "score": 0.036725701019044724
+        },
+        {
+          "palabra": "silksong",
+          "score": 0.03485861666952631
+        },
+        {
+          "palabra": "ever",
+          "score": 0.03360946460182097
+        },
+        {
+          "palabra": "knight",
+          "score": 0.03185406576268864
+        },
+        {
+          "palabra": "hollow",
+          "score": 0.030827899326952457
+        },
+        {
+          "palabra": "hard",
+          "score": 0.02796594449812487
+        },
+        {
+          "palabra": "hollow knight",
+          "score": 0.025549131206963317
+        },
+        {
+          "palabra": "game",
+          "score": 0.023393177149276176
+        },
+        {
+          "palabra": "pretty",
+          "score": 0.01988893133607186
+        },
+        {
+          "palabra": "put",
+          "score": 0.01741420499801187
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "made me realize how terrible i actually am at games.",
+          "texto_procesado": "made realize terrible actually game",
+          "votado_positivo": true,
+          "horas_jugadas": 26.7
+        },
+        {
+          "texto_original": "My opinion: Hollow Knight is better then Silksong",
+          "texto_procesado": "opinion hollow knight better silksong",
+          "votado_positivo": true,
+          "horas_jugadas": 29.1
+        },
+        {
+          "texto_original": "not made for my brain, pretty funnnn",
+          "texto_procesado": "made brain pretty funnnn",
+          "votado_positivo": true,
+          "horas_jugadas": 16.8
+        },
+        {
+          "texto_original": "One of Best Indie Games.\r\nOne of Best Metroidvania Games.",
+          "texto_procesado": "best indie game best metroidvania game",
+          "votado_positivo": true,
+          "horas_jugadas": 35.7
+        },
+        {
+          "texto_original": "it is challenging at times but otherwise a good metroidvania",
+          "texto_procesado": "challenging time otherwise good metroidvania",
+          "votado_positivo": true,
+          "horas_jugadas": 35.7
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 63,
+      "porcentaje": 15.71,
+      "palabras_clave": [
+        {
+          "palabra": "beautiful",
+          "score": 0.06988228058225546
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.06880362829858405
+        },
+        {
+          "palabra": "combat",
+          "score": 0.05551104385675042
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.053144378662258955
+        },
+        {
+          "palabra": "great",
+          "score": 0.05142417727771378
+        },
+        {
+          "palabra": "world",
+          "score": 0.04998753487562237
+        },
+        {
+          "palabra": "story",
+          "score": 0.04642541361396321
+        },
+        {
+          "palabra": "music",
+          "score": 0.04418932648971122
+        },
+        {
+          "palabra": "art",
+          "score": 0.043286212814022354
+        },
+        {
+          "palabra": "best",
+          "score": 0.042341832011605726
+        },
+        {
+          "palabra": "hard",
+          "score": 0.040772528278201735
+        },
+        {
+          "palabra": "fun",
+          "score": 0.040175031603718506
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "An amazing game with a beautiful story. The combat is smooth and the bosses are satisfying to beat. Not that hard tho",
+          "texto_procesado": "amazing beautiful story combat smooth boss satisfying beat hard tho",
+          "votado_positivo": true,
+          "horas_jugadas": 90.1
+        },
+        {
+          "texto_original": "Excellent art style, story, world, and combat. Difficult but balanced and fair boss fights, would recommend.",
+          "texto_procesado": "excellent art style story world combat difficult balanced fair bos fight recommend",
+          "votado_positivo": true,
+          "horas_jugadas": 197.8
+        },
+        {
+          "texto_original": "Absolutely incredible game. The world is beautiful, the combat feels great, and the music is stunning.\r\nHighly recommend! \r\n10/10 would get lost in Hallownest again.",
+          "texto_procesado": "absolutely incredible world beautiful combat feel great music stunning highly recommend lost hallownest",
+          "votado_positivo": true,
+          "horas_jugadas": 131.0
+        },
+        {
+          "texto_original": "Started with frustration but over the once you understand the game and unlock the abilities, the later boss fights start becoming easier in the main quest at least. Overall a beautiful and phenomenal game.",
+          "texto_procesado": "started frustration understand unlock ability later bos fight start becoming easier main quest least overall beautiful phenomenal",
+          "votado_positivo": true,
+          "horas_jugadas": 62.8
+        },
+        {
+          "texto_original": "Amazing platformer and world building. soundtrack is also sick. the next game in the series takes it to a whole other level tho",
+          "texto_procesado": "amazing platformer world building soundtrack also sick next series take whole level tho",
+          "votado_positivo": true,
+          "horas_jugadas": 35.7
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 59,
+      "porcentaje": 14.71,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.15331065456327475
+        },
+        {
+          "palabra": "love",
+          "score": 0.1011906494233059
+        },
+        {
+          "palabra": "great",
+          "score": 0.06103836526739608
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.05119184205172339
+        },
+        {
+          "palabra": "hard",
+          "score": 0.047304167839500345
+        },
+        {
+          "palabra": "good",
+          "score": 0.03744685880106082
+        },
+        {
+          "palabra": "fun love",
+          "score": 0.02576049813544285
+        },
+        {
+          "palabra": "challenging",
+          "score": 0.02535123156071227
+        },
+        {
+          "palabra": "good fun",
+          "score": 0.02494301308804398
+        },
+        {
+          "palabra": "fun challenging",
+          "score": 0.024615734328577197
+        },
+        {
+          "palabra": "much",
+          "score": 0.024007649928108228
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.02385054767729303
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "very fun makes me question my life and the songs are great 10/10 would recommend",
+          "texto_procesado": "fun make question life song great recommend",
+          "votado_positivo": true,
+          "horas_jugadas": 26.3
+        },
+        {
+          "texto_original": "OH MY BLUDDDYYYY, IT IS SO FUN BLUD YOU HAVE TO PLAY IT BLUD I ABSOLUTELY LOVE IT BLUD.",
+          "texto_procesado": "oh bludddyyyy fun blud blud absolutely love blud",
+          "votado_positivo": true,
+          "horas_jugadas": 53.7
+        },
+        {
+          "texto_original": "It is very fun and well made",
+          "texto_procesado": "fun well made",
+          "votado_positivo": true,
+          "horas_jugadas": 25.2
+        },
+        {
+          "texto_original": "this game keeps beating my a## great game 10/10 tho",
+          "texto_procesado": "keep beating great tho",
+          "votado_positivo": true,
+          "horas_jugadas": 14.4
+        },
+        {
+          "texto_original": "its so good and fun and it gives a chaling",
+          "texto_procesado": "good fun give chaling",
+          "votado_positivo": true,
+          "horas_jugadas": 15.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 77,
+      "porcentaje": 19.2,
+      "palabras_clave": [
+        {
+          "palabra": "hollow knight",
+          "score": 0.04675520765860036
+        },
+        {
+          "palabra": "knight",
+          "score": 0.04608992074447864
+        },
+        {
+          "palabra": "hollow",
+          "score": 0.04582272053987963
+        },
+        {
+          "palabra": "time",
+          "score": 0.042230289479493324
+        },
+        {
+          "palabra": "game",
+          "score": 0.03431899503603
+        },
+        {
+          "palabra": "even",
+          "score": 0.03233726039146979
+        },
+        {
+          "palabra": "every",
+          "score": 0.02816735294002247
+        },
+        {
+          "palabra": "first",
+          "score": 0.02753388764378987
+        },
+        {
+          "palabra": "bos",
+          "score": 0.02750959320682787
+        },
+        {
+          "palabra": "back",
+          "score": 0.02694205200329507
+        },
+        {
+          "palabra": "silksong",
+          "score": 0.026395087987888866
+        },
+        {
+          "palabra": "fun",
+          "score": 0.025968675871842987
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "I'm not sure if I can say anything about this game that hasn't already been said thousands upon thousands of times. I'm happy I got to experience this gem, I suppose my only gripes are some of the bosses, it does get a little annoying when my screen is filled by random little enemies or obstacles that deal me damage, especially in a small arena. This isn't a complaint about platforming fights, just bosses that spawn stuff in inside of small arenas.\n\nI only got 84% completion, but I honestly suck at exploration, so I'm happy with it, besides the final boss makes up for it, even he is pretty easy.",
+          "texto_procesado": "sure say anything already said thousand upon thousand time happy experience gem suppose gripe boss little annoying screen filled random little enemy obstacle deal damage especially small arena complaint platforming fight boss spawn stuff inside small arena completion honestly suck exploration happy besides final bos make even pretty easy",
+          "votado_positivo": true,
+          "horas_jugadas": 33.2
+        },
+        {
+          "texto_original": "If you don't mind metroidvania tropes of backtracking and remembering where new abilities can be used, you're doing yourself a disservice. Seriously. Buy Hollow Knight. THAT is my playtime as of writing this and I'm not even done, I had to stop myself from playing more Hollow Knight because I didn't know how much longer I'd play before moving to Silksong",
+          "texto_procesado": "mind metroidvania trope backtracking remembering new ability used disservice seriously buy hollow knight playtime writing even done stop hollow knight know much longer moving silksong",
+          "votado_positivo": true,
+          "horas_jugadas": 60.6
+        },
+        {
+          "texto_original": "I like precision gaming. And, well, in overall this game is good but it has a major gameplay flaw that almost makes me leave negative review. It relies on random very heavily. It's really frustrating when a boss does an attack but it suddenly stops and all your microplanning is disrupted. Or when they does an attack by random but you have no time to escape it. You really has to make a strategy against each boss but it's not very clear, better if the game would hint how to deal with this.",
+          "texto_procesado": "precision gaming well overall good major gameplay flaw almost make leave negative review relies random heavily frustrating bos attack suddenly stop microplanning disrupted attack random time escape make strategy bos clear better hint deal",
+          "votado_positivo": true,
+          "horas_jugadas": 38.7
+        },
+        {
+          "texto_original": "Hollow Knight feels less like a game and more like a quiet, lingering dream—one that wraps you in melancholy and wonder all at once. Hallownest isn’t just a setting; it’s a living poem carved in stone and silence, where every echo, every faint glow, feels heartbreakingly intentional. There’s no hand-holding, no rush—just you, the dark, and the slow rhythm of discovery.\r\n\r\nFor someone like me, with an ADHD mind that rarely stops spinning, Hollow Knight offers a kind of stillness I didn’t know I needed. Its muted palette, gentle soundtrack, and patient pacing somehow quiet the noise in my head. Every swing of the nail, every breath between piano notes, pulls me deeper into focus. It’s meditative, but not in the obvious way—it’s the kind of calm you earn by surviving the chaos.\r\n\r\nWhat makes it truly endearing, though, is its emotional honesty. The world is sad but hopeful, broken but brave, and that balance hits deeply. It’s a story of persistence told through silence and small victories—a reminder that beauty and peace can exist even in the deepest dark. Hollow Knight doesn’t shout to be heard. It whispers—and somehow, that makes it unforgettable.",
+          "texto_procesado": "hollow knight feel less quiet lingering dream wrap melancholy wonder hallownest setting living poem carved stone silence every echo every faint glow feel heartbreakingly intentional hand holding rush dark slow rhythm discovery someone adhd mind rarely stop spinning hollow knight offer kind stillness know needed muted palette gentle soundtrack patient pacing somehow quiet noise head every swing nail every breath piano note pull deeper focus meditative obvious way kind calm earn surviving chaos make truly endearing though emotional honesty world sad hopeful broken brave balance hit deeply story persistence told silence small victory reminder beauty peace exist even deepest dark hollow knight shout heard whisper somehow make unforgettable",
+          "votado_positivo": true,
+          "horas_jugadas": 69.8
+        },
+        {
+          "texto_original": "Hollow knight is different from a vast majority of platformers. Normally I wouldn't comment on a game and take that much time out of my day to write this because all the people that do this are jobless and have no life. The only thing I have to say is I have 67 hours in ts now. 67???? SIX SEVENNNN NO CHROME CHICKEN BONE LONE ZONE FROM A DOME TO A GNOME *packgod rage activated* What did he sayyyy???? Mustard been the wind, THE WIND: whoooooooooshhhh; Gomaz: Ozenio sam maloljetnicu;",
+          "texto_procesado": "hollow knight different vast majority platformers normally comment take much time day write people jobless life thing say hour six sevennnn chrome chicken bone lone zone dome gnome packgod rage activated sayyyy mustard wind wind whoooooooooshhhh gomaz ozenio sam maloljetnicu",
+          "votado_positivo": true,
+          "horas_jugadas": 74.8
+        }
+      ]
+    }
+  ],
+  "labels": [
+    2,
+    2,
+    4,
+    0,
+    0,
+    3,
+    1,
+    4,
+    0,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    4,
+    4,
+    1,
+    2,
+    4,
+    1,
+    1,
+    1,
+    1,
+    4,
+    1,
+    0,
+    4,
+    3,
+    1,
+    4,
+    2,
+    4,
+    1,
+    1,
+    3,
+    2,
+    0,
+    0,
+    4,
+    1,
+    0,
+    1,
+    1,
+    3,
+    3,
+    0,
+    1,
+    1,
+    4,
+    1,
+    0,
+    3,
+    4,
+    0,
+    3,
+    4,
+    0,
+    0,
+    4,
+    1,
+    1,
+    4,
+    0,
+    2,
+    1,
+    2,
+    4,
+    0,
+    0,
+    2,
+    1,
+    2,
+    0,
+    3,
+    0,
+    4,
+    4,
+    3,
+    2,
+    4,
+    0,
+    4,
+    4,
+    1,
+    3,
+    1,
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    1,
+    3,
+    2,
+    1,
+    2,
+    1,
+    1,
+    4,
+    1,
+    1,
+    2,
+    2,
+    3,
+    0,
+    3,
+    1,
+    2,
+    1,
+    2,
+    4,
+    1,
+    4,
+    3,
+    1,
+    3,
+    0,
+    4,
+    1,
+    3,
+    2,
+    4,
+    4,
+    0,
+    1,
+    1,
+    2,
+    2,
+    4,
+    0,
+    3,
+    0,
+    3,
+    1,
+    0,
+    1,
+    1,
+    3,
+    1,
+    0,
+    1,
+    0,
+    4,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    3,
+    1,
+    3,
+    4,
+    4,
+    4,
+    0,
+    3,
+    4,
+    0,
+    4,
+    3,
+    1,
+    4,
+    1,
+    2,
+    1,
+    1,
+    4,
+    4,
+    4,
+    2,
+    3,
+    1,
+    3,
+    2,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    4,
+    1,
+    2,
+    0,
+    3,
+    1,
+    1,
+    3,
+    3,
+    4,
+    3,
+    1,
+    1,
+    4,
+    0,
+    3,
+    0,
+    1,
+    1,
+    4,
+    1,
+    1,
+    0,
+    4,
+    3,
+    4,
+    4,
+    4,
+    1,
+    1,
+    3,
+    2,
+    3,
+    2,
+    2,
+    1,
+    4,
+    0,
+    4,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    1,
+    2,
+    1,
+    3,
+    0,
+    1,
+    1,
+    4,
+    3,
+    3,
+    2,
+    3,
+    2,
+    4,
+    1,
+    4,
+    3,
+    0,
+    1,
+    1,
+    1,
+    0,
+    2,
+    4,
+    0,
+    1,
+    4,
+    4,
+    0,
+    1,
+    1,
+    3,
+    3,
+    0,
+    0,
+    4,
+    2,
+    4,
+    0,
+    1,
+    1,
+    3,
+    2,
+    4,
+    0,
+    4,
+    4,
+    1,
+    0,
+    0,
+    4,
+    1,
+    0,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1,
+    4,
+    1,
+    3,
+    1,
+    1,
+    0,
+    3,
+    3,
+    1,
+    4,
+    1,
+    0,
+    0,
+    2,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    4,
+    2,
+    1,
+    1,
+    4,
+    4,
+    1,
+    0,
+    2,
+    3,
+    1,
+    2,
+    1,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    2,
+    3,
+    1,
+    2,
+    2,
+    2,
+    2,
+    0,
+    3,
+    1,
+    0,
+    2,
+    4,
+    2,
+    2,
+    1,
+    1,
+    2,
+    0,
+    0,
+    1,
+    4,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    1,
+    4,
+    0,
+    2,
+    1,
+    2,
+    3,
+    0,
+    1,
+    3,
+    1,
+    2,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    4,
+    4,
+    2,
+    4,
+    1,
+    3,
+    1,
+    2,
+    4,
+    1,
+    0,
+    4,
+    1,
+    3,
+    3,
+    4,
+    1,
+    2,
+    0,
+    2,
+    4
+  ]
+}

@@ -1,0 +1,799 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 51,
+      "porcentaje": 14.25,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.16179461528985467
+        },
+        {
+          "palabra": "love",
+          "score": 0.10976884522567584
+        },
+        {
+          "palabra": "great",
+          "score": 0.09263608518249893
+        },
+        {
+          "palabra": "nice",
+          "score": 0.03879796947970983
+        },
+        {
+          "palabra": "hate",
+          "score": 0.032702877859844465
+        },
+        {
+          "palabra": "sometimes",
+          "score": 0.030784003360110987
+        },
+        {
+          "palabra": "lot",
+          "score": 0.03047111332429734
+        },
+        {
+          "palabra": "much",
+          "score": 0.0278329810007407
+        },
+        {
+          "palabra": "time",
+          "score": 0.027757327190701425
+        },
+        {
+          "palabra": "best",
+          "score": 0.026446376497018472
+        },
+        {
+          "palabra": "maybe",
+          "score": 0.024551546470440395
+        },
+        {
+          "palabra": "ever",
+          "score": 0.024432251867810638
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Love going through the same hellish cycle once a week :)",
+          "texto_procesado": "love going hellish cycle week",
+          "votado_positivo": true,
+          "horas_jugadas": 251.5
+        },
+        {
+          "texto_original": "Very nice game, very fun and grindy.",
+          "texto_procesado": "nice fun grindy",
+          "votado_positivo": true,
+          "horas_jugadas": 210.1
+        },
+        {
+          "texto_original": "sumtime fun\r\nsumtime not fun\r\n\r\nplay this is good :)",
+          "texto_procesado": "sumtime fun sumtime fun good",
+          "votado_positivo": true,
+          "horas_jugadas": 38.0
+        },
+        {
+          "texto_original": "LOVE THE LOVE FROM THE PLAYERS THEY ARE SO NICE",
+          "texto_procesado": "love love player nice",
+          "votado_positivo": true,
+          "horas_jugadas": 100.9
+        },
+        {
+          "texto_original": "GREAT GAME, hard to get started and requires lots of time to play but is a great game",
+          "texto_procesado": "great hard started requires lot time great",
+          "votado_positivo": true,
+          "horas_jugadas": 422.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 39,
+      "porcentaje": 10.89,
+      "palabras_clave": [
+        {
+          "palabra": "banned",
+          "score": 0.04673219429513179
+        },
+        {
+          "palabra": "hate",
+          "score": 0.03809287347244243
+        },
+        {
+          "palabra": "time",
+          "score": 0.03290182341489303
+        },
+        {
+          "palabra": "want",
+          "score": 0.03149214063400148
+        },
+        {
+          "palabra": "worst",
+          "score": 0.030455084950803013
+        },
+        {
+          "palabra": "even",
+          "score": 0.02998225056207817
+        },
+        {
+          "palabra": "many",
+          "score": 0.02982176816144145
+        },
+        {
+          "palabra": "help",
+          "score": 0.02931942725455989
+        },
+        {
+          "palabra": "facepunch",
+          "score": 0.028631946391528003
+        },
+        {
+          "palabra": "take",
+          "score": 0.027266810906774
+        },
+        {
+          "palabra": "clan",
+          "score": 0.027250412299822113
+        },
+        {
+          "palabra": "every",
+          "score": 0.02530738939784117
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Kill a farmer 1 min later I'm getting ass raped by a clan with cheats 10/10",
+          "texto_procesado": "kill farmer min later getting as raped clan cheat",
+          "votado_positivo": false,
+          "horas_jugadas": 77.2
+        },
+        {
+          "texto_original": "every time i hop on i want to blow my skull off",
+          "texto_procesado": "every time hop want blow skull",
+          "votado_positivo": false,
+          "horas_jugadas": 48.3
+        },
+        {
+          "texto_original": "Game banned me and after explaining the situation refused to even hear me out",
+          "texto_procesado": "banned explaining situation refused even hear",
+          "votado_positivo": false,
+          "horas_jugadas": 29.6
+        },
+        {
+          "texto_original": "dogshit for solos good for zergs .",
+          "texto_procesado": "dogshit solo good zergs",
+          "votado_positivo": false,
+          "horas_jugadas": 113.3
+        },
+        {
+          "texto_original": "I hate this game i havent seen my family in years but its to addicting to stop",
+          "texto_procesado": "hate havent seen family year addicting stop",
+          "votado_positivo": false,
+          "horas_jugadas": 399.6
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 121,
+      "porcentaje": 33.8,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.042337486446865184
+        },
+        {
+          "palabra": "best",
+          "score": 0.03429889571933449
+        },
+        {
+          "palabra": "make",
+          "score": 0.029839389847178925
+        },
+        {
+          "palabra": "life",
+          "score": 0.026737198170031257
+        },
+        {
+          "palabra": "naked",
+          "score": 0.026559450716692353
+        },
+        {
+          "palabra": "back",
+          "score": 0.02278729469167077
+        },
+        {
+          "palabra": "raided",
+          "score": 0.021324114984268158
+        },
+        {
+          "palabra": "rust",
+          "score": 0.021122787628742035
+        },
+        {
+          "palabra": "made",
+          "score": 0.020092898288095677
+        },
+        {
+          "palabra": "people",
+          "score": 0.019629331067263146
+        },
+        {
+          "palabra": "time",
+          "score": 0.019144159338002644
+        },
+        {
+          "palabra": "go",
+          "score": 0.01838428507801607
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "dont play officials they are full of cheaters",
+          "texto_procesado": "dont official full cheater",
+          "votado_positivo": true,
+          "horas_jugadas": 200.3
+        },
+        {
+          "texto_original": "absolute cinema buy it if u have friends",
+          "texto_procesado": "absolute cinema buy friend",
+          "votado_positivo": true,
+          "horas_jugadas": 288.9
+        },
+        {
+          "texto_original": "makes you want to punch your moniter lots but good game",
+          "texto_procesado": "make want punch moniter lot good",
+          "votado_positivo": true,
+          "horas_jugadas": 201.2
+        },
+        {
+          "texto_original": "Classic game, Go hard or go home if you have one",
+          "texto_procesado": "classic go hard go home",
+          "votado_positivo": true,
+          "horas_jugadas": 357.7
+        },
+        {
+          "texto_original": "capitalism sim but you get to quit anytime 10/10",
+          "texto_procesado": "capitalism sim quit anytime",
+          "votado_positivo": true,
+          "horas_jugadas": 343.9
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 111,
+      "porcentaje": 31.01,
+      "palabras_clave": [
+        {
+          "palabra": "server",
+          "score": 0.05880575984242231
+        },
+        {
+          "palabra": "good",
+          "score": 0.04208547959275866
+        },
+        {
+          "palabra": "base",
+          "score": 0.037470973559628036
+        },
+        {
+          "palabra": "fun",
+          "score": 0.029247894915900026
+        },
+        {
+          "palabra": "world",
+          "score": 0.029029583523819746
+        },
+        {
+          "palabra": "best",
+          "score": 0.02686735127936439
+        },
+        {
+          "palabra": "rust",
+          "score": 0.026519973946743783
+        },
+        {
+          "palabra": "community",
+          "score": 0.025466301738735268
+        },
+        {
+          "palabra": "time",
+          "score": 0.024264169101100415
+        },
+        {
+          "palabra": "make",
+          "score": 0.023950859874764377
+        },
+        {
+          "palabra": "rock",
+          "score": 0.02254242662875671
+        },
+        {
+          "palabra": "new",
+          "score": 0.021019704224038368
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "75hr mark- SOOOOOOO.... i do recommend you giving the game a try especially if its on sale and you are a survival enthusiast. (if you're not a survival type lover this game will beat tf out of you)\r\n       Suggestions: \r\nNO ONE is your friend.... period. lol. friendlys are not friendly and \"nakeds\" aren't actually naked. \r\n\r\nDefinitely start with a very low pop server or a pve server instead of spending 65hrs in like myself running around getting torched by the servers community while attempting to learn. Youtube will certainly help with some relief on getting a foothold.\r\n\r\nFor sure try to have a team or atleast a buddy to play with. Solo newb is a real struggle. \r\n\r\nBIG DISCLAIMER: IF YOU'RE NOT OK WITH WAKING UP THE NEXT DAY AND HAVING LOST EVERYTHING TO RICKY THE BASEMENT KING WHO OFFLINES EVERYONE WHEN THEIR GETTING SOME SLEEP OR WORKING THIS GAME IS DEFINITELY NOT FOR YOU.\r\n\r\n\r\nPositives: Game looks nice. environmental survival aspects aren't all that challenging considering coming from Atlas. weapons play seems pretty smooth for what ive experienced so far. the building is decent and definitely more complex as you start learning the more finer aspects of piping, electrical etc (DO NOT BUILD LIKE YOU'RE PLAYING VALHIEM, watch a video) lol. Game is addicting af if you have a competitive bone, be warned.",
+          "texto_procesado": "hr mark sooooooo recommend giving try especially sale survival enthusiast survival type lover beat tf suggestion friend period lol friendly friendly nakeds actually naked definitely start low pop server pve server instead spending hr running around getting torched server community attempting learn youtube certainly help relief getting foothold sure try team atleast buddy solo newb real struggle big disclaimer ok waking next day lost everything ricky basement king offlines everyone getting sleep working definitely positive look nice environmental survival aspect challenging considering coming atlas weapon seems pretty smooth ive experienced far building decent definitely complex start learning finer aspect piping electrical etc build valhiem watch video lol addicting af competitive bone warned",
+          "votado_positivo": true,
+          "horas_jugadas": 93.8
+        },
+        {
+          "texto_original": "Rust is a game that stands out not simply as a survival adventure, but as a living, breathing social ecosystem that shapes itself around those who step inside it. Developed by Facepunch Studios, Rust places players in a harsh, unpredictable world where the only goal is to survive. However, the beauty of the game lies far beyond gathering materials or crafting better tools. Rust explores the complexity of human behavior, trust, betrayal, power, and community, creating an experience that is both thrilling and deeply meaningful.\n\nThe game begins in one of the most humble ways imaginable. You spawn on a shore or in a field with nothing but a rock and a torch. You have no armor, no shelter, and no direction. The world is vast and indifferent to your presence. The forests whisper with danger, the landscapes stretch endlessly, and every resource must be earned. This starting point is essential to Rust’s identity. When you eventually build a working base, gather advanced tools, or craft powerful weapons, you feel a sense of pride because you remember when you had nothing. Every step forward is something you fought for.\n\nCrafting and progression in Rust unfold naturally and reward persistence. You gather wood, stone, and metal, progressing from simple tools to firearms and fortified bases. The systems are balanced in a way that makes even the smallest accomplishment feel valuable. But while the environment shapes your journey, it is other players who define your story. Rust is famous—some would say infamous—for its player-driven interaction. There are no NPCs to rely on, no safe zones guaranteed, and no rules forced upon the world. The true danger and excitement come from those sharing the server with you.\n\nEvery encounter with another player comes with weight. Will they greet you with friendliness or hostility? Will you trade supplies, share a campfire, or end up fighting to the death? Because Rust does not predetermine behavior, the community creates its own moral code. Alliances form, tribes expand, betrayals unfold, wars erupt, and diplomacy is negotiated—all naturally, without scripts or missions. This makes every server feel like an ongoing story written collectively by everyone playing.\n\nOne of the most captivating aspects of Rust is the emotional investment it inspires. Because you spend hours gathering resources, designing your base, and protecting your gear, the risk of loss creates true tension. Venturing outside your walls means accepting the possibility that everything could be taken from you. This tension makes moments of success exhilarating. Winning a raid after a carefully planned attack, or defending your base from enemies while your team coordinates under pressure, are moments of adrenaline that few games can replicate. Losses hurt, but victories feel unforgettable.\n\nVisually, Rust is stunning in its realistic simplicity. The world feels rugged and real, with weather that shifts from peaceful sunsets to harsh storms that hammer the land. The sound design deepens the immersion—chains clanking, footsteps crunching on snow, or distant gunfire echoing through the hills all enhance the intensity and atmosphere. The environment is not just something you look at—it is something you feel.\n\nAs Rust has evolved, updates have introduced new monuments, vehicles, building tools, and quality-of-life improvements. Yet the heart of the game remains the same: it is a world where you shape your fate. Every player creates their own narrative. Some become architects of towering fortresses, some become merchants trading goods, some become nomads moving place to place, and some become warlords ruling the server with force and fear. Rust gives you the freedom to be whoever you choose to be.\n\nIn the end, Rust is not just a survival game—it is a psychological sandbox where creativity, intelligence, and emotion all collide. It challenges players not only to build and fight, but to think, adapt, trust, and negotiate. The memories it creates are real because they are formed through genuine effort, struggle, and interaction with others.\n\nFor those who seek a game with depth, excitement, unpredictability, and stories that feel truly personal, Rust is nothing less than extraordinary. It is harsh, it is intense, and it is unforgettable—exactly what a survival game should be.",
+          "texto_procesado": "rust stand simply survival adventure living breathing social ecosystem shape around step inside developed facepunch studio rust place player harsh unpredictable world goal survive however beauty lie far beyond gathering material crafting better tool rust explores complexity human behavior trust betrayal power community creating experience thrilling deeply meaningful begin humble way imaginable spawn shore field nothing rock torch armor shelter direction world vast indifferent presence forest whisper danger landscape stretch endlessly every resource must earned starting point essential rust identity eventually build working base gather advanced tool craft powerful weapon feel sense pride remember nothing every step forward something fought crafting progression rust unfold naturally reward persistence gather wood stone metal progressing simple tool firearm fortified base system balanced way make even smallest accomplishment feel valuable environment shape journey player define story rust famous say infamous driven interaction npc rely safe zone guaranteed rule forced upon world true danger excitement come sharing server every encounter another come weight greet friendliness hostility trade supply share campfire end fighting death rust predetermine behavior community creates moral code alliance form tribe expand betrayal unfold war erupt diplomacy negotiated naturally without script mission make every server feel ongoing story written collectively everyone captivating aspect rust emotional investment inspires spend hour gathering resource designing base protecting gear risk loss creates true tension venturing outside wall mean accepting possibility everything taken tension make moment success exhilarating winning raid carefully planned attack defending base enemy team coordinate pressure moment adrenaline game replicate loss hurt victory feel unforgettable visually rust stunning realistic simplicity world feel rugged real weather shift peaceful sunset harsh storm hammer land sound design deepens immersion chain clanking footstep crunching snow distant gunfire echoing hill enhance intensity atmosphere environment something look something feel rust evolved update introduced new monument vehicle building tool quality life improvement yet heart remains world shape fate every creates narrative become architect towering fortress become merchant trading good become nomad moving place place become warlord ruling server force fear rust give freedom whoever choose end rust survival psychological sandbox creativity intelligence emotion collide challenge player build fight think adapt trust negotiate memory creates real formed genuine effort struggle interaction others seek depth excitement unpredictability story feel truly personal rust nothing less extraordinary harsh intense unforgettable exactly survival",
+          "votado_positivo": true,
+          "horas_jugadas": 124.3
+        },
+        {
+          "texto_original": "I've sunk over 150+ hours into Rust, and overall, it's an adrenaline-pumping survival game that keeps me coming back for more. The core gameplay loop—gathering resources, crafting gear, building bases, and raiding others—is incredibly addictive. \n\nThat said, my biggest gripe is with the server wipes. It's frustrating to invest so much time and effort into constructing elaborate buildings, only to have everything reset periodically. I get that wipes keep the servers fresh and prevent dominance by long-time players, but it often feels like a punch in the gut, especially for casual players who can't grind as hard. It discourages long-term creativity and makes progress feel temporary.\n\nOn the flip side, I'd love to see the Facepunch team expand the tech tree with more innovative gadgets and features. Things like advanced automated defenses, or new high-tech devices (e.g., drones for scouting or solar-powered traps) could add fresh layers to base-building and strategy. The game already has some cool tech elements, but introducing novel items would keep the meta evolving and give players more ways to experiment without relying solely on guns and explosives.\n\nDespite the wipe frustration, Rust is still a solid 9/10 for me. If you're into intense multiplayer survival with a mix of cooperation and betrayal, it's worth diving in—just be prepared to start over now and then.",
+          "texto_procesado": "sunk hour rust overall adrenaline pumping survival keep coming back core gameplay loop gathering resource crafting gear building base raiding others incredibly addictive said biggest gripe server wipe frustrating invest much time effort constructing elaborate building everything reset periodically wipe keep server fresh prevent dominance long time player often feel punch gut especially casual player grind hard discourages long term creativity make progress feel temporary flip side love see facepunch team expand tech tree innovative gadget feature thing advanced automated defense new high tech device drone scouting solar powered trap add fresh layer base building strategy already cool tech element introducing novel item keep meta evolving give player way experiment without relying solely gun explosive despite wipe frustration rust still solid intense multiplayer survival mix cooperation betrayal worth diving prepared start",
+          "votado_positivo": true,
+          "horas_jugadas": 199.5
+        },
+        {
+          "texto_original": "Rust — 10/10\r\n\r\nRust isn't just a game—it's a lifestyle, an obsession, and honestly? Pure digital crack. You'll spawn naked on a beach, get murdered by a guy with a rock, and somehow still come back for more. The learning curve is brutal, but once you get your first base up and survive your first raid defense? You're hooked for life.\r\n\r\nThe adrenaline rush is unmatched. Nothing beats that heart-pounding moment when you hear C4 going off near your base at 3 AM, or when you pull off a perfect counter-raid and walk away with someone's entire sulfur stash. Every gunfight, every trade, every alliance could make or break your wipe.\r\n\r\nBase building is an art form, PvP is ruthless perfection, and the community? Absolutely unhinged in the best way. You'll make enemies, forge alliances, get betrayed, and somehow laugh about it all. The monument runs, the roofcamp battles, the social dynamics—it's all chef's kiss.\r\n\r\nRust rewards patience, punishes mistakes, and creates stories you'll tell for years. Fair warning: this game will consume your soul.\r\n\r\nScore: 10/10. Rust isn't for everyone, but for those who get it—there's nothing else like it.\r\n\r\n🔫🏠 Like if you've ever lost sleep defending your base or pulled off an insane play! 🏠🔫",
+          "texto_procesado": "rust rust lifestyle obsession honestly pure digital crack spawn naked beach murdered guy rock somehow still come back learning curve brutal first base survive first raid defense hooked life adrenaline rush unmatched nothing beat heart pounding moment hear going near base pull perfect counter raid walk away someone entire sulfur stash every gunfight every trade every alliance make break wipe base building art form pvp ruthless perfection community absolutely unhinged best way make enemy forge alliance betrayed somehow laugh monument run roofcamp battle social dynamic chef kiss rust reward patience punishes mistake creates story tell year fair warning consume soul score rust everyone nothing else ever lost sleep defending base pulled insane",
+          "votado_positivo": true,
+          "horas_jugadas": 16.3
+        },
+        {
+          "texto_original": "Imagine a world where 12-year-old edge-lords scream into mics about how “git gud or die,” while naked guys run around hitting rocks together like it’s some sort of tribal ritual. Now imagine you—innocent, defenseless, trying to punch a tree—suddenly being roof-camped by someone who thinks crouch-spamming is an art form. Welcome to Rust.\n\nEvery server is pure chaos. People act like absolute morons: blowing up their own bases by accident, jumping off cliffs for “shits and giggles,” and naked rock duels on the beach. Meanwhile, there's, a guy in full metal AK kit standing outside you're base with c4 screaming “I will destroy you shitter,” and you question all your life choices.\n\nAnd yet, despite all the screaming, the stupidity, the accidental self-genocides, Rust somehow pulls you back in. There’s joy in crafting a spear just to lose it two seconds later, laughter in watching someone rage-quit because they got roasted by a 5-year-old hacker, and pride in knowing you survived one more day in the glorious chaos.\n\n10/10 would get zerged by squeaky mic kids again. Rust: the perfect mix of madness, and the complete inability of people to act like humans.",
+          "texto_procesado": "imagine world year old edge lord scream mics git gud die naked guy run around hitting rock together sort tribal ritual imagine innocent defenseless trying punch tree suddenly roof camped someone think crouch spamming art form welcome rust every server pure chaos people act absolute moron blowing base accident jumping cliff shit giggle naked rock duel beach meanwhile guy full metal ak kit standing outside base screaming destroy shitter question life choice yet despite screaming stupidity accidental self genocide rust somehow pull back joy crafting spear lose two second later laughter watching someone rage quit roasted year old hacker pride knowing survived day glorious chaos zerged squeaky mic kid rust perfect mix madness complete inability people act human",
+          "votado_positivo": true,
+          "horas_jugadas": 393.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 36,
+      "porcentaje": 10.06,
+      "palabras_clave": [
+        {
+          "palabra": "hour",
+          "score": 0.15908115795147282
+        },
+        {
+          "palabra": "update",
+          "score": 0.06616255539744295
+        },
+        {
+          "palabra": "time",
+          "score": 0.053288191622662115
+        },
+        {
+          "palabra": "waste",
+          "score": 0.0515204743765493
+        },
+        {
+          "palabra": "day",
+          "score": 0.0465485884514783
+        },
+        {
+          "palabra": "hour day",
+          "score": 0.0426697397856413
+        },
+        {
+          "palabra": "minute",
+          "score": 0.03258832278242938
+        },
+        {
+          "palabra": "raided",
+          "score": 0.032113838637166076
+        },
+        {
+          "palabra": "waste hour",
+          "score": 0.030410596476343518
+        },
+        {
+          "palabra": "spend",
+          "score": 0.029874856089485993
+        },
+        {
+          "palabra": "fucking",
+          "score": 0.0283436331467717
+        },
+        {
+          "palabra": "still",
+          "score": 0.02748906474988675
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "idk how i got 300+ hours and still dont know how to play this shit game",
+          "texto_procesado": "idk hour still dont know shit",
+          "votado_positivo": false,
+          "horas_jugadas": 302.3
+        },
+        {
+          "texto_original": "Jungle update was the downfall",
+          "texto_procesado": "jungle update downfall",
+          "votado_positivo": false,
+          "horas_jugadas": 268.1
+        },
+        {
+          "texto_original": "Worst update ever and a waste of time",
+          "texto_procesado": "worst update ever waste time",
+          "votado_positivo": false,
+          "horas_jugadas": 473.5
+        },
+        {
+          "texto_original": "its trash, will play another 500 hours",
+          "texto_procesado": "trash another hour",
+          "votado_positivo": true,
+          "horas_jugadas": 323.5
+        },
+        {
+          "texto_original": "If youre aokay with losing everything after grinding for 10 hours and then losing it within 30 minutes get it!",
+          "texto_procesado": "youre aokay losing everything grinding hour losing within minute",
+          "votado_positivo": true,
+          "horas_jugadas": 95.7
+        }
+      ]
+    }
+  ],
+  "labels": [
+    2,
+    1,
+    2,
+    4,
+    3,
+    2,
+    4,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1,
+    4,
+    0,
+    2,
+    0,
+    0,
+    3,
+    3,
+    2,
+    1,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1,
+    3,
+    3,
+    2,
+    2,
+    1,
+    2,
+    2,
+    4,
+    4,
+    0,
+    0,
+    3,
+    2,
+    2,
+    0,
+    3,
+    2,
+    2,
+    0,
+    0,
+    0,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    4,
+    2,
+    1,
+    0,
+    3,
+    0,
+    2,
+    2,
+    4,
+    3,
+    2,
+    4,
+    1,
+    0,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    0,
+    3,
+    2,
+    2,
+    2,
+    1,
+    3,
+    0,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    1,
+    3,
+    4,
+    3,
+    3,
+    1,
+    2,
+    4,
+    2,
+    2,
+    4,
+    1,
+    2,
+    2,
+    3,
+    1,
+    0,
+    0,
+    1,
+    0,
+    3,
+    3,
+    0,
+    0,
+    2,
+    2,
+    2,
+    0,
+    1,
+    2,
+    0,
+    3,
+    3,
+    2,
+    4,
+    2,
+    4,
+    3,
+    2,
+    3,
+    3,
+    4,
+    0,
+    2,
+    3,
+    3,
+    3,
+    0,
+    4,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    0,
+    0,
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    2,
+    1,
+    3,
+    0,
+    3,
+    2,
+    1,
+    1,
+    3,
+    3,
+    2,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    2,
+    0,
+    1,
+    4,
+    1,
+    1,
+    2,
+    0,
+    2,
+    0,
+    2,
+    3,
+    0,
+    3,
+    3,
+    2,
+    0,
+    1,
+    3,
+    2,
+    3,
+    2,
+    0,
+    3,
+    2,
+    0,
+    2,
+    2,
+    0,
+    4,
+    2,
+    3,
+    1,
+    3,
+    2,
+    3,
+    3,
+    3,
+    0,
+    0,
+    3,
+    3,
+    2,
+    2,
+    0,
+    0,
+    1,
+    2,
+    2,
+    1,
+    3,
+    3,
+    3,
+    0,
+    4,
+    3,
+    4,
+    4,
+    1,
+    2,
+    2,
+    1,
+    4,
+    2,
+    3,
+    4,
+    2,
+    0,
+    2,
+    2,
+    3,
+    2,
+    4,
+    3,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    1,
+    3,
+    4,
+    2,
+    2,
+    0,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2,
+    3,
+    0,
+    1,
+    4,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1,
+    3,
+    1,
+    3,
+    3,
+    1,
+    3,
+    2,
+    0,
+    2,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    0,
+    3,
+    2,
+    4,
+    2,
+    1,
+    3,
+    4,
+    2,
+    1,
+    0,
+    4,
+    3,
+    0,
+    0,
+    4,
+    2,
+    1,
+    3,
+    3,
+    2,
+    0,
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    4,
+    0,
+    3,
+    3,
+    3,
+    2,
+    3,
+    4,
+    3,
+    0,
+    2,
+    2,
+    3,
+    1,
+    4,
+    2,
+    2,
+    0,
+    1
+  ]
+}

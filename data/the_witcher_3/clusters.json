@@ -1,0 +1,947 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 131,
+      "porcentaje": 31.26,
+      "palabras_clave": [
+        {
+          "palabra": "best",
+          "score": 0.07465648439829314
+        },
+        {
+          "palabra": "ever",
+          "score": 0.06887442091762837
+        },
+        {
+          "palabra": "game",
+          "score": 0.03703922678747018
+        },
+        {
+          "palabra": "game ever",
+          "score": 0.03678423171401872
+        },
+        {
+          "palabra": "time",
+          "score": 0.034563725325956744
+        },
+        {
+          "palabra": "witcher",
+          "score": 0.0328895331406099
+        },
+        {
+          "palabra": "best rpg",
+          "score": 0.03164589975538103
+        },
+        {
+          "palabra": "good",
+          "score": 0.030826205008673824
+        },
+        {
+          "palabra": "rpg",
+          "score": 0.030483018937020028
+        },
+        {
+          "palabra": "ever made",
+          "score": 0.030009897207798564
+        },
+        {
+          "palabra": "best ever",
+          "score": 0.029963303190121592
+        },
+        {
+          "palabra": "made",
+          "score": 0.029601289559383383
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Ill just reccomend it becouse i have nothing bad to say, really.",
+          "texto_procesado": "ill reccomend becouse nothing bad say",
+          "votado_positivo": true,
+          "horas_jugadas": 67.3
+        },
+        {
+          "texto_original": "wine is better than stew, for stew you have to chew",
+          "texto_procesado": "wine better stew stew chew",
+          "votado_positivo": true,
+          "horas_jugadas": 93.6
+        },
+        {
+          "texto_original": "Very good game! Reminded my of my old days of gaming",
+          "texto_procesado": "good reminded old day gaming",
+          "votado_positivo": true,
+          "horas_jugadas": 78.0
+        },
+        {
+          "texto_original": "still a sick game, cant wait for 4 to come out",
+          "texto_procesado": "still sick cant wait come",
+          "votado_positivo": true,
+          "horas_jugadas": 76.8
+        },
+        {
+          "texto_original": "An experience to cherish for lifetime!",
+          "texto_procesado": "experience cherish lifetime",
+          "votado_positivo": true,
+          "horas_jugadas": 111.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 49,
+      "porcentaje": 11.69,
+      "palabras_clave": [
+        {
+          "palabra": "great",
+          "score": 0.10365042608193739
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.08317343252171158
+        },
+        {
+          "palabra": "love",
+          "score": 0.06623390267283358
+        },
+        {
+          "palabra": "fun",
+          "score": 0.05804280401776488
+        },
+        {
+          "palabra": "story",
+          "score": 0.04591712158007369
+        },
+        {
+          "palabra": "boring",
+          "score": 0.038593642269025064
+        },
+        {
+          "palabra": "witcher",
+          "score": 0.03536196663843671
+        },
+        {
+          "palabra": "still",
+          "score": 0.03456142617513346
+        },
+        {
+          "palabra": "year",
+          "score": 0.03271851463048379
+        },
+        {
+          "palabra": "great story",
+          "score": 0.028297211682543094
+        },
+        {
+          "palabra": "even",
+          "score": 0.02724975860273459
+        },
+        {
+          "palabra": "world",
+          "score": 0.02717097006280083
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Skyrim players mature into playing this amazing game\r\n",
+          "texto_procesado": "skyrim player mature amazing",
+          "votado_positivo": true,
+          "horas_jugadas": 35.7
+        },
+        {
+          "texto_original": "Great game and great story. If you haven't played this yet please do yourself a favor and do so before the Witcher 4\r\n",
+          "texto_procesado": "great great story yet please favor witcher",
+          "votado_positivo": true,
+          "horas_jugadas": 26.8
+        },
+        {
+          "texto_original": "Great game! Great show!",
+          "texto_procesado": "great great show",
+          "votado_positivo": true,
+          "horas_jugadas": 75.9
+        },
+        {
+          "texto_original": "Incredible world and complex, fun fighting dynamics. I really enjoy the different builds, which allows a custom approach to running the campaign! I can't put the game down.",
+          "texto_procesado": "incredible world complex fun fighting dynamic enjoy different build allows custom approach running campaign put",
+          "votado_positivo": true,
+          "horas_jugadas": 45.5
+        },
+        {
+          "texto_original": "Gwent is a scam, otherwise the game is great",
+          "texto_procesado": "gwent scam otherwise great",
+          "votado_positivo": true,
+          "horas_jugadas": 130.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 38,
+      "porcentaje": 9.07,
+      "palabras_clave": [
+        {
+          "palabra": "world",
+          "score": 0.13797342469495563
+        },
+        {
+          "palabra": "best",
+          "score": 0.1063833269233848
+        },
+        {
+          "palabra": "story",
+          "score": 0.1015177918939819
+        },
+        {
+          "palabra": "open world",
+          "score": 0.08835156619483726
+        },
+        {
+          "palabra": "open",
+          "score": 0.08767710294000315
+        },
+        {
+          "palabra": "best open",
+          "score": 0.05935302064565062
+        },
+        {
+          "palabra": "best open world",
+          "score": 0.05935302064565062
+        },
+        {
+          "palabra": "best story",
+          "score": 0.045187862328709666
+        },
+        {
+          "palabra": "ever",
+          "score": 0.04436802352950477
+        },
+        {
+          "palabra": "character",
+          "score": 0.042240514287798396
+        },
+        {
+          "palabra": "open world ever",
+          "score": 0.033730610109600094
+        },
+        {
+          "palabra": "world ever",
+          "score": 0.033730610109600094
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Stunning Story, fascinating world, and plenty to do.",
+          "texto_procesado": "stunning story fascinating world plenty",
+          "votado_positivo": true,
+          "horas_jugadas": 39.8
+        },
+        {
+          "texto_original": "the entire game is lovely lore",
+          "texto_procesado": "entire lovely lore",
+          "votado_positivo": true,
+          "horas_jugadas": 18.8
+        },
+        {
+          "texto_original": "really good story and proper open world game",
+          "texto_procesado": "good story proper open world",
+          "votado_positivo": true,
+          "horas_jugadas": 90.0
+        },
+        {
+          "texto_original": "best interactive story mode game for tiktok i played so far",
+          "texto_procesado": "best interactive story mode tiktok far",
+          "votado_positivo": true,
+          "horas_jugadas": 50.7
+        },
+        {
+          "texto_original": "one of the best Open world games there is",
+          "texto_procesado": "best open world game",
+          "votado_positivo": true,
+          "horas_jugadas": 25.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 38,
+      "porcentaje": 9.07,
+      "palabras_clave": [
+        {
+          "palabra": "dlc",
+          "score": 0.08019619780505566
+        },
+        {
+          "palabra": "long",
+          "score": 0.07725486359213025
+        },
+        {
+          "palabra": "hour",
+          "score": 0.07374761808887058
+        },
+        {
+          "palabra": "best",
+          "score": 0.0451844756760433
+        },
+        {
+          "palabra": "good",
+          "score": 0.04108049072116614
+        },
+        {
+          "palabra": "content",
+          "score": 0.04092713892164226
+        },
+        {
+          "palabra": "story",
+          "score": 0.03635769094423392
+        },
+        {
+          "palabra": "mod",
+          "score": 0.033839964131390496
+        },
+        {
+          "palabra": "main story",
+          "score": 0.033565578066404686
+        },
+        {
+          "palabra": "even",
+          "score": 0.03305047945436156
+        },
+        {
+          "palabra": "main",
+          "score": 0.033020647182450846
+        },
+        {
+          "palabra": "masterpiece",
+          "score": 0.03204148328815397
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Well the game is good but very very very long!",
+          "texto_procesado": "well good long",
+          "votado_positivo": true,
+          "horas_jugadas": 97.9
+        },
+        {
+          "texto_original": "One of the best of its genre. But way too long for me.",
+          "texto_procesado": "best genre way long",
+          "votado_positivo": true,
+          "horas_jugadas": 126.7
+        },
+        {
+          "texto_original": "Good game. It's been on my backlog for too long. Big thanks to it's rule34",
+          "texto_procesado": "good backlog long big thanks rule",
+          "votado_positivo": true,
+          "horas_jugadas": 109.8
+        },
+        {
+          "texto_original": "Even after all these years i still love this game and would recommend it. Oh and the blood and wine DLC is the best DLC ever made. It is practically a stand alone game. And the story is killer!",
+          "texto_procesado": "even year still love recommend oh blood wine dlc best dlc ever made practically stand alone story killer",
+          "votado_positivo": true,
+          "horas_jugadas": 160.9
+        },
+        {
+          "texto_original": "The best hours of my life...",
+          "texto_procesado": "best hour life",
+          "votado_positivo": true,
+          "horas_jugadas": 123.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 83,
+      "porcentaje": 19.81,
+      "palabras_clave": [
+        {
+          "palabra": "story",
+          "score": 0.04981307770052867
+        },
+        {
+          "palabra": "graphic",
+          "score": 0.04898590539550444
+        },
+        {
+          "palabra": "good",
+          "score": 0.04597255185669243
+        },
+        {
+          "palabra": "combat",
+          "score": 0.039576353990364806
+        },
+        {
+          "palabra": "beautiful",
+          "score": 0.03862662504421111
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.03746137324156418
+        },
+        {
+          "palabra": "worth",
+          "score": 0.03617122853261857
+        },
+        {
+          "palabra": "bug",
+          "score": 0.03007806711274771
+        },
+        {
+          "palabra": "every",
+          "score": 0.02834351581141248
+        },
+        {
+          "palabra": "time",
+          "score": 0.027769006919098664
+        },
+        {
+          "palabra": "game",
+          "score": 0.02746698214565204
+        },
+        {
+          "palabra": "bit",
+          "score": 0.02460245090973795
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Incredible game with beautiful graphics. Mountains of quests and exploration. Rich story line with plenty of choices. The combat is very fun and challenging. With a skill tree to develop you can chose your style of combat. The crafting and alchemy are simple to follow. Would recommend the two expansions if you want extra side plots that add loads to the game. Cant stop playing.",
+          "texto_procesado": "incredible beautiful graphic mountain quest exploration rich story line plenty choice combat fun challenging skill tree develop chose style combat crafting alchemy simple follow recommend two expansion want extra side plot add load cant stop",
+          "votado_positivo": true,
+          "horas_jugadas": 171.2
+        },
+        {
+          "texto_original": "One of the best game I have ever played.\nStory:11/10\nMusic: 10/10\nVoice Acting: 10/10\nCharacter Design [compared to book]: 9.9/10\nQuests Design: 9.5/10\nCombat: 8/10\nWorld design [compared to book]: 10/10\nPerformance: 9/10",
+          "texto_procesado": "best ever story music voice acting character design compared book quest design combat world design compared book performance",
+          "votado_positivo": true,
+          "horas_jugadas": 172.3
+        },
+        {
+          "texto_original": "What a beautiful game. The gameplay , the graphics , the story , the music. Simply marvellous . 10/10 game",
+          "texto_procesado": "beautiful gameplay graphic story music simply marvellous",
+          "votado_positivo": true,
+          "horas_jugadas": 112.0
+        },
+        {
+          "texto_original": "beautiful game, difficulty scales well for PC, good soundtrack",
+          "texto_procesado": "beautiful difficulty scale well pc good soundtrack",
+          "votado_positivo": true,
+          "horas_jugadas": 279.3
+        },
+        {
+          "texto_original": "mechanics are dated, and it feels like they favored graphics/the world over them. sometimes practicality isnt just to serve history buffs, but also b/c the spins and twists geralt does for his animations don't pair well with an already spongy+buggy combat system. where a simple stab or swipe would do the job, CDPR chose for geralt to expose as much of his body as possible before your weapon hits someone. in some regards i'd even prefer skyrim with a single damage slider mod to the mess that this game has. do yourself the favor and watch a playthrough, or buy it on sale, b/c this title hasn't aged well",
+          "texto_procesado": "mechanic dated feel favored graphic world sometimes practicality isnt serve history buff also spin twist geralt animation pair well already spongy buggy combat system simple stab swipe job cdpr chose geralt expose much body possible weapon hit someone regard even prefer skyrim single damage slider mod mess favor watch playthrough buy sale title aged well",
+          "votado_positivo": false,
+          "horas_jugadas": 12.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 80,
+      "porcentaje": 19.09,
+      "palabras_clave": [
+        {
+          "palabra": "witcher",
+          "score": 0.06295064835053645
+        },
+        {
+          "palabra": "world",
+          "score": 0.04896464435256155
+        },
+        {
+          "palabra": "time",
+          "score": 0.03903449903630576
+        },
+        {
+          "palabra": "story",
+          "score": 0.03861444622382986
+        },
+        {
+          "palabra": "quest",
+          "score": 0.037244983605135666
+        },
+        {
+          "palabra": "game",
+          "score": 0.03647867683603425
+        },
+        {
+          "palabra": "character",
+          "score": 0.035380809985182636
+        },
+        {
+          "palabra": "feel",
+          "score": 0.034311158757128736
+        },
+        {
+          "palabra": "every",
+          "score": 0.03218763444227918
+        },
+        {
+          "palabra": "well",
+          "score": 0.03006998205775845
+        },
+        {
+          "palabra": "even",
+          "score": 0.02853545254693541
+        },
+        {
+          "palabra": "geralt",
+          "score": 0.027947447661158902
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "I want to leave a positive review for this game. I finished Gerald's story for the first time somewhere in 2017 according to the save games I made. I have very fond memories and honestly this game is one of those \"there will never be a first time for this\" type of ordeals.\n\nNot because it will be quicker to get to the finish, but rather because the investment in the game never is the same the second time around.\n\nThat being said: I just finished the Blood and Wine DLC for the first time today, so this review will keep all the DLCs in mind. Also I am probably strongly biased since this game has been with me for so long now.\n\nFirst and foremost: W3 is one of those titles that usually come up when old folk talk about \"it has been better in the past\" and while there is more to that than just stating that opinion, people are right to a degree. This game stood the test of time very well. I have direct comparison screenshots from an OG version and the next gen, since I made the same screenshot twice by accident.\nNext-Gen:\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3538343458\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3538344683\nOld-Gen:\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=939859163\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=939859219\n\nSo while the old version definitly is no longer up to the highest standards it would absolutely still look good in 2025 as a new game. Noone would call it dated!\n\nThe gameplay is also still fluid, maybe more so than many modern titles.\nThe audio is great. Animation, lighting and cutscenes show a passion and detail fitting to a AAA game and there have been close to zero crashes in my second playthrough, even though I run a couple of mods.\n\nThe story is second to pretty much none. There are more intense titles out there, there are more in depth titles out there, but pretty much none are as fleshed out while also combining them with such a good game.\n\nSo I can only recommend this title. If you never played Witcher before, maybe skip the old games, they aged worse, they feel dated, The Witcher 3 though? No.\nAlso play on Deathmarch. Not because of the achievement, but rather because you are then forced to work with the games features, like potions, signs and bombs. On lower difficulties you never actually need them since enemies are too weak and why bother with bombs and thinking about potions if your sword is plenty sharp :)",
+          "texto_procesado": "want leave positive review finished gerald story first time somewhere according save game made fond memory honestly never first time type ordeal quicker finish rather investment never second time around said finished blood wine dlc first time today review keep dlcs mind also probably strongly biased since long first foremost title usually come old folk talk better past stating opinion people right degree stood test time well direct comparison screenshots og version next gen since made screenshot twice accident next gen old gen old version definitly longer highest standard absolutely still look good new noone call dated gameplay also still fluid maybe many modern title audio great animation lighting cutscenes show passion detail fitting aaa close zero crash second playthrough even though run couple mod story second pretty much none intense title depth title pretty much none fleshed also combining good recommend title never witcher maybe skip old game aged worse feel dated witcher though also deathmarch achievement rather forced work game feature potion sign bomb lower difficulty never actually need since enemy weak bother bomb thinking potion sword plenty sharp",
+          "votado_positivo": true,
+          "horas_jugadas": 249.3
+        },
+        {
+          "texto_original": "What can I say. For some reason, it took me 10+ years to start playing this game. Perhaps I thought it was overhyped. So eventually a friend who knows I love choice-driven RPG's bought it for me.\r\n\r\nI ended up playing almost daily and exploring as much of the enormous and beautiful world as my free time permitted. My god, what a trip. The characters are well-written. The bloody baron arc will perhaps stay with me for the rest of my life. The choices feel impactful and Geralt is as cool a cat as they come. If for whatever reason you're doubting whether you should play this... don't. Just do it. Preferably on death march for full immersion once you get the hang of the combat. It will really drive you to become a true witcher and use all tools at your disposal to kick some serious monster but. 10/10 game for sure.\r\n\r\nThanks broheme, I really enjoyed your present.",
+          "texto_procesado": "say reason took year start perhaps thought overhyped eventually friend know love choice driven rpg bought ended almost daily exploring much enormous beautiful world free time permitted god trip character well written bloody baron arc perhaps stay rest life choice feel impactful geralt cool cat come whatever reason doubting whether preferably death march full immersion hang combat drive become true witcher use tool disposal kick serious monster sure thanks broheme enjoyed present",
+          "votado_positivo": true,
+          "horas_jugadas": 113.2
+        },
+        {
+          "texto_original": "There are few RPGs out there that make you feel the way that The Witcher 3 does. From the beginning, you are enthralled in a fantasy world in the middle of a conflict, that, if you are going in with no prior knowledge of the series, is blind to you. Even with this, it almost feels like the developer CD Projekt Red knows this, and presents you with a lofty atmosphere and a key to the door into this world that unravels in a way that even the common joe can follow. From there, you find yourself undoubtedly in this fantastical universe, through the eyes of our lovely protagonist Geralt, the charming but dull Witcher that you will come to know and love. Through his eyes, we embark on a journey of navigating our past, present, and whatever future your choices and action as a player hold. This game is without hyperbole the greatest RPG of its generation, and, combined with its fantastic DLCs, one of the greatest RPGs of all time.",
+          "texto_procesado": "rpgs make feel way witcher beginning enthralled fantasy world middle conflict going prior knowledge series blind even almost feel developer cd projekt red know present lofty atmosphere key door world unravels way even common joe follow find undoubtedly fantastical universe eye lovely protagonist geralt charming dull witcher come know love eye embark journey navigating past present whatever future choice action hold without hyperbole greatest rpg generation combined fantastic dlcs greatest rpgs time",
+          "votado_positivo": true,
+          "horas_jugadas": 85.5
+        },
+        {
+          "texto_original": "I'm gonna be wildly honest and say I probably have about three times my playtime reading every fanfiction under the sun including Geralt and other characters from this game. I literally read the entirety of The Hearts Of Stone DLC story before playing it and it was still a stellar experience to play through myself.\n\nHad to restart it about 4 times, each time getting just past the Baron and then dropping off in interest. This was me being stupid. Don't be like me. When I finally sorted myself out and properly gave the game a chance, its phenomenal.\n\n I can't pretend I have read and played every piece of Witcher media, but from what I can tell this characterisation of Geralt is slightly different to the books- but honestly this is by far the BEST Geralt. Obviously you can choose dialogue so that can depend on what you choose to be, but I feel like most Witcher 3 players will agree with me. \n\nAnyways, I love Eibhear Hattori he's so silly. The rat tower was one of my favourite missions. And I JUST got Geralt to profess his love for Yennifer, and she's super nice but please stop trying to force me to sleep with Shani game!",
+          "texto_procesado": "gon na wildly honest say probably three time playtime reading every fanfiction sun including geralt character literally read entirety heart stone dlc story still stellar experience restart time time getting past baron dropping interest stupid finally sorted properly gave chance phenomenal pretend read every piece witcher medium tell characterisation geralt slightly different book honestly far best geralt obviously choose dialogue depend choose feel witcher player agree anyways love eibhear hattori silly rat tower favourite mission geralt profess love yennifer super nice please stop trying force sleep shani",
+          "votado_positivo": true,
+          "horas_jugadas": 74.5
+        },
+        {
+          "texto_original": "Bad reviews show a few people do not have patience for this game. it's a long grueling single player RPG, not like Elder Scrolls however, Witcher has an established player character with history and lore. You don't roleplay yourself in a fantasy universe you roleplay as how you would expect Geralt of Rivia to act.\n\nIt is one of the defining games of the 2010s but it is not a fast-paced dopamine receptor button presser which I feel like some people expect every game to be. It's a game that tells stories, it expects the player to engage with it's world a little bit, you can totally come in without prior Witcher knowledge but reading the provided encyclopedia when needed will help you have the best experience.\n\nIt's not for everyone, that's okay. There's no shame in not finding slow-paced story rich games fun in favour of more classic, action-oriented games, but don't mistake your preference of genre as this game's shortcomings.\n\nI highly recommend.",
+          "texto_procesado": "bad review show people patience long grueling single rpg elder scroll however witcher established character history lore roleplay fantasy universe roleplay expect geralt rivia act defining game fast paced dopamine receptor button presser feel people expect every tell story expects engage world little bit totally come without prior witcher knowledge reading provided encyclopedia needed help best experience everyone okay shame finding slow paced story rich game fun favour classic action oriented game mistake preference genre shortcoming highly recommend",
+          "votado_positivo": true,
+          "horas_jugadas": 199.3
+        }
+      ]
+    }
+  ],
+  "labels": [
+    1,
+    0,
+    0,
+    1,
+    5,
+    2,
+    0,
+    4,
+    2,
+    4,
+    1,
+    4,
+    0,
+    4,
+    5,
+    0,
+    3,
+    3,
+    4,
+    1,
+    5,
+    4,
+    3,
+    1,
+    2,
+    5,
+    5,
+    1,
+    3,
+    4,
+    4,
+    0,
+    0,
+    3,
+    3,
+    1,
+    0,
+    4,
+    0,
+    3,
+    3,
+    2,
+    5,
+    0,
+    4,
+    2,
+    0,
+    5,
+    5,
+    0,
+    0,
+    4,
+    1,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    5,
+    4,
+    2,
+    1,
+    0,
+    1,
+    1,
+    5,
+    0,
+    0,
+    0,
+    5,
+    0,
+    1,
+    4,
+    0,
+    5,
+    3,
+    4,
+    5,
+    0,
+    3,
+    5,
+    2,
+    5,
+    1,
+    4,
+    1,
+    4,
+    0,
+    3,
+    0,
+    5,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    5,
+    1,
+    5,
+    0,
+    5,
+    1,
+    0,
+    5,
+    5,
+    0,
+    3,
+    1,
+    3,
+    5,
+    2,
+    4,
+    0,
+    0,
+    5,
+    0,
+    5,
+    5,
+    4,
+    1,
+    4,
+    4,
+    5,
+    0,
+    3,
+    2,
+    4,
+    0,
+    5,
+    0,
+    4,
+    0,
+    3,
+    4,
+    1,
+    0,
+    3,
+    5,
+    0,
+    0,
+    4,
+    4,
+    0,
+    0,
+    5,
+    2,
+    3,
+    0,
+    4,
+    0,
+    5,
+    0,
+    4,
+    4,
+    5,
+    3,
+    5,
+    1,
+    2,
+    1,
+    5,
+    1,
+    0,
+    2,
+    0,
+    4,
+    4,
+    0,
+    5,
+    5,
+    5,
+    4,
+    4,
+    0,
+    0,
+    5,
+    5,
+    3,
+    3,
+    2,
+    0,
+    2,
+    0,
+    0,
+    5,
+    0,
+    4,
+    4,
+    0,
+    0,
+    4,
+    5,
+    1,
+    5,
+    2,
+    4,
+    1,
+    5,
+    5,
+    0,
+    5,
+    5,
+    2,
+    0,
+    4,
+    1,
+    4,
+    0,
+    3,
+    3,
+    3,
+    5,
+    0,
+    2,
+    5,
+    2,
+    4,
+    4,
+    3,
+    4,
+    0,
+    5,
+    2,
+    4,
+    5,
+    0,
+    4,
+    0,
+    4,
+    1,
+    0,
+    5,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    5,
+    3,
+    0,
+    4,
+    5,
+    4,
+    0,
+    3,
+    3,
+    0,
+    4,
+    5,
+    2,
+    0,
+    4,
+    0,
+    5,
+    2,
+    4,
+    1,
+    3,
+    4,
+    0,
+    2,
+    3,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    5,
+    2,
+    4,
+    0,
+    1,
+    2,
+    2,
+    1,
+    5,
+    0,
+    4,
+    3,
+    0,
+    4,
+    0,
+    1,
+    4,
+    0,
+    0,
+    0,
+    0,
+    2,
+    5,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    3,
+    5,
+    0,
+    4,
+    4,
+    5,
+    0,
+    0,
+    2,
+    5,
+    4,
+    5,
+    0,
+    0,
+    5,
+    1,
+    4,
+    0,
+    0,
+    1,
+    5,
+    1,
+    0,
+    4,
+    0,
+    4,
+    0,
+    5,
+    4,
+    5,
+    2,
+    0,
+    0,
+    1,
+    5,
+    5,
+    5,
+    4,
+    4,
+    0,
+    4,
+    3,
+    4,
+    5,
+    5,
+    0,
+    2,
+    5,
+    1,
+    0,
+    5,
+    0,
+    1,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    4,
+    5,
+    1,
+    0,
+    3,
+    2,
+    0,
+    0,
+    3,
+    5,
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    4,
+    2,
+    1,
+    4,
+    0,
+    0,
+    1,
+    4,
+    0,
+    4,
+    3,
+    1,
+    0,
+    5,
+    1,
+    4,
+    4,
+    4,
+    3,
+    1,
+    4,
+    4,
+    0,
+    0,
+    4,
+    5,
+    1,
+    0,
+    4,
+    4,
+    0,
+    2,
+    0,
+    1,
+    1,
+    0
+  ]
+}

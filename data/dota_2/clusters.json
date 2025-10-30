@@ -1,0 +1,771 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 61,
+      "porcentaje": 25.1,
+      "palabras_clave": [
+        {
+          "palabra": "dota",
+          "score": 0.06144778156714567
+        },
+        {
+          "palabra": "life",
+          "score": 0.04666181456236181
+        },
+        {
+          "palabra": "time",
+          "score": 0.0461026041674106
+        },
+        {
+          "palabra": "good",
+          "score": 0.044049352850007446
+        },
+        {
+          "palabra": "friend",
+          "score": 0.0386709662971217
+        },
+        {
+          "palabra": "back",
+          "score": 0.038010260857066595
+        },
+        {
+          "palabra": "toxic",
+          "score": 0.037122251485184526
+        },
+        {
+          "palabra": "need",
+          "score": 0.032172204280873126
+        },
+        {
+          "palabra": "liked",
+          "score": 0.030131922966351723
+        },
+        {
+          "palabra": "good mental",
+          "score": 0.02868707609636682
+        },
+        {
+          "palabra": "good mental health",
+          "score": 0.02868707609636682
+        },
+        {
+          "palabra": "mental health",
+          "score": 0.026933188616698415
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Game is good.\r\n\r\nIf you're new, try playing Invoker or Meepo.",
+          "texto_procesado": "good new try invoker meepo",
+          "votado_positivo": true,
+          "horas_jugadas": 2327.0
+        },
+        {
+          "texto_original": "I liked it  to play with friends then become toxic.. ahaha",
+          "texto_procesado": "liked friend become toxic ahaha",
+          "votado_positivo": true,
+          "horas_jugadas": 2802.4
+        },
+        {
+          "texto_original": "My brother drag me into this game. Now Im racist.",
+          "texto_procesado": "brother drag im racist",
+          "votado_positivo": true,
+          "horas_jugadas": 1335.0
+        },
+        {
+          "texto_original": "It hath consumeth me life, fear this game, fear it",
+          "texto_procesado": "hath consumeth life fear fear",
+          "votado_positivo": true,
+          "horas_jugadas": 1381.8
+        },
+        {
+          "texto_original": "This game is better than league (LOL)",
+          "texto_procesado": "better league lol",
+          "votado_positivo": true,
+          "horas_jugadas": 4265.3
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 17,
+      "porcentaje": 7.0,
+      "palabras_clave": [
+        {
+          "palabra": "hour",
+          "score": 0.25612911641017855
+        },
+        {
+          "palabra": "still",
+          "score": 0.07495462255729074
+        },
+        {
+          "palabra": "life",
+          "score": 0.05884634041004269
+        },
+        {
+          "palabra": "update",
+          "score": 0.04923129834226794
+        },
+        {
+          "palabra": "hour still",
+          "score": 0.04787151721866273
+        },
+        {
+          "palabra": "know",
+          "score": 0.041518348276854994
+        },
+        {
+          "palabra": "back",
+          "score": 0.04028369756636068
+        },
+        {
+          "palabra": "teammate",
+          "score": 0.04007670662777356
+        },
+        {
+          "palabra": "fucking",
+          "score": 0.03848574136188892
+        },
+        {
+          "palabra": "understand",
+          "score": 0.03830111000284034
+        },
+        {
+          "palabra": "always",
+          "score": 0.037274341468530314
+        },
+        {
+          "palabra": "thousand",
+          "score": 0.0371334640415013
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Rahhh. The devil, Satan himself made play 666 hours of this game. I'm beginning to understand it now.",
+          "texto_procesado": "rahhh devil satan made hour beginning understand",
+          "votado_positivo": true,
+          "horas_jugadas": 673.0
+        },
+        {
+          "texto_original": "If u want to make ur life short, this is the game for you.",
+          "texto_procesado": "want make ur life short",
+          "votado_positivo": false,
+          "horas_jugadas": 302.9
+        },
+        {
+          "texto_original": "Hard to know how to play but i ve play this game for 3k hours. Newbie should try this game, be patient.",
+          "texto_procesado": "hard know hour newbie try patient",
+          "votado_positivo": true,
+          "horas_jugadas": 1858.9
+        },
+        {
+          "texto_original": "Give me back my 12k hours!!!! Cmon, get away from here",
+          "texto_procesado": "give back hour cmon away",
+          "votado_positivo": false,
+          "horas_jugadas": 80.3
+        },
+        {
+          "texto_original": "4000+ hours of my life gone",
+          "texto_procesado": "hour life gone",
+          "votado_positivo": false,
+          "horas_jugadas": 4069.9
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 34,
+      "porcentaje": 13.99,
+      "palabras_clave": [
+        {
+          "palabra": "life",
+          "score": 0.06709146557481585
+        },
+        {
+          "palabra": "much",
+          "score": 0.061806313180826314
+        },
+        {
+          "palabra": "mental",
+          "score": 0.05200571434430447
+        },
+        {
+          "palabra": "keep",
+          "score": 0.05113268456980645
+        },
+        {
+          "palabra": "lose",
+          "score": 0.04486799729876637
+        },
+        {
+          "palabra": "year",
+          "score": 0.034727974807890194
+        },
+        {
+          "palabra": "want",
+          "score": 0.03328873029885563
+        },
+        {
+          "palabra": "ppl",
+          "score": 0.030595932429012748
+        },
+        {
+          "palabra": "dead",
+          "score": 0.029411764705882353
+        },
+        {
+          "palabra": "report",
+          "score": 0.02658983856738023
+        },
+        {
+          "palabra": "time",
+          "score": 0.025575438131484336
+        },
+        {
+          "palabra": "dont",
+          "score": 0.02549544902219983
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "For the sake of your mental wellbeing please never download this game",
+          "texto_procesado": "sake mental wellbeing please never download",
+          "votado_positivo": false,
+          "horas_jugadas": 1645.2
+        },
+        {
+          "texto_original": "this is probably the closest thing to digital crack the internet has to offer",
+          "texto_procesado": "probably closest thing digital crack internet offer",
+          "votado_positivo": false,
+          "horas_jugadas": 1350.2
+        },
+        {
+          "texto_original": "After 12 years, I will say this is the real life ruiner simulator\n\nI need psychiatrist now",
+          "texto_procesado": "year say real life ruiner simulator need psychiatrist",
+          "votado_positivo": false,
+          "horas_jugadas": 1620.2
+        },
+        {
+          "texto_original": "My computer blue-screened and while I'm trying to restart, a teammate stole all my items.",
+          "texto_procesado": "computer blue screened trying restart teammate stole item",
+          "votado_positivo": false,
+          "horas_jugadas": 2641.1
+        },
+        {
+          "texto_original": "When Ryan Picks Natures, I Want To Claw Out My Eyes",
+          "texto_procesado": "ryan pick nature want claw eye",
+          "votado_positivo": false,
+          "horas_jugadas": 4328.1
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 68,
+      "porcentaje": 27.98,
+      "palabras_clave": [
+        {
+          "palabra": "dota",
+          "score": 0.05257886932281734
+        },
+        {
+          "palabra": "team",
+          "score": 0.05043522979295816
+        },
+        {
+          "palabra": "time",
+          "score": 0.041875163881166466
+        },
+        {
+          "palabra": "game",
+          "score": 0.034216278470215016
+        },
+        {
+          "palabra": "toxic",
+          "score": 0.033231621647596736
+        },
+        {
+          "palabra": "good",
+          "score": 0.03318510915675604
+        },
+        {
+          "palabra": "community",
+          "score": 0.030850491610716135
+        },
+        {
+          "palabra": "every",
+          "score": 0.029699414279481667
+        },
+        {
+          "palabra": "bad",
+          "score": 0.029406592163855407
+        },
+        {
+          "palabra": "match",
+          "score": 0.02849811970837852
+        },
+        {
+          "palabra": "server",
+          "score": 0.027927622505880934
+        },
+        {
+          "palabra": "ever",
+          "score": 0.025523501647581392
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "It’s becoming incredibly frustrating how many smurf accounts there are in Dota. Out of ten matches, at least seven have a smurf either on your team or the enemy’s. If you get three games without one, you’re actually lucky.\n\nI honestly don’t know what can be done to fix this, but the current ranking system is slowly killing the joy of playing. There’s no real sense of fair competition anymore — you constantly end up facing Immortal or Divine-level players while you’re supposed to be in Archon ranks. These smurfs dominate every game with unreal scores, making it impossible to enjoy or improve naturally.\n\nValve really needs to introduce a better ranking system and stronger IP or account verification methods to reduce smurfing.",
+          "texto_procesado": "becoming incredibly frustrating many smurf account dota ten match least seven smurf either team enemy three game without actually lucky honestly know done fix current ranking system slowly killing joy real sense fair competition anymore constantly end facing immortal divine level player supposed archon rank smurfs dominate every unreal score making impossible enjoy improve naturally valve need introduce better ranking system stronger ip account verification method reduce smurfing",
+          "votado_positivo": false,
+          "horas_jugadas": 2485.0
+        },
+        {
+          "texto_original": "fuck this game, I gave it so many chances along time but i am just so fucking sick of this disgusting matchmaking system. It seems like despite playing very good every game this abomination of a system almost always decides to fucking put me in the same team with 4 autistic retards that have no interest in winning a ranked game, it's like they wake up and their sole purpose in life is to queue for ranked games to lose on purpose. All this while my opponents play like all 5 of them are immortals, how the fuck is this balanced in this shit ? i am so fucking sick of having games like 25-7 score and my teammats all are like 4-18 because they play like they are fucking robots and again, my opponents play like they are in TI final, how in the fuck is this system made to think this is balanced HOW?\nfuck this piece of shit game , i m so done with it, lost half of my life with this shit to just get spit in the face every time i queue. For anyone wondering, I got mostly to Legend where everything turned around, it's like in Legend you play with bots vs pro every game, wtf is this shit.",
+          "texto_procesado": "fuck gave many chance along time fucking sick disgusting matchmaking system seems despite good every abomination system almost always decides fucking put team autistic retard interest winning ranked wake sole purpose life queue ranked game lose purpose opponent immortal fuck balanced shit fucking sick game score teammats fucking robot opponent ti final fuck system made think balanced fuck piece shit done lost half life shit spit face every time queue anyone wondering mostly legend everything turned around legend bot pro every wtf shit",
+          "votado_positivo": false,
+          "horas_jugadas": 634.1
+        },
+        {
+          "texto_original": "Dota 2 is a game of extremes. In 90% of matches there is a stomp of some variety and the game feels hopeless and unfair, or you are inflicting the same on the opposition. The \"fun\" in this game purely comes down to bullying the 5 people who just happened to be matched against you, which I can't support any more. The negativity of the playerbase is further encouraged by built-in taunting voice lines, which range from fairly mild to straight up unfunny and disrespectful, and are frequently spammed when people get bored of just ***-talking in chat, even when matched with people that supposedly have the highest possible communication score.\nThe hero pool, while wide and completely free, is home to some of the most disgusting choices in game design I have ever seen, with several options having methods of completely shutting down the opposition in terms of choices and reasons to keep playing.\nSomething must be done to prevent a lack of agency for players, it is absolutely never a good thing to give a player no option to play the game they sat down to play, for no reason other than one person decided to pick one particular hero. If I'm going to sit down for 30+ minute games then I at least want to actually PLAY for 30+ minutes, not be forced to simply die repeatedly or sit AFK (which sometimes still isn't safe, because Valve are cowards and won't make the fountain an insta-kill).\nI must give credit to Dota's complexity, it is remarkable. Over 100 heroes (each with at least 2 facets and 5 abilities) can build anything from a huge selection of items with big stats or powerful active effects. This complexity is at the cost of approachability, and the new player experience is pretty awful, as the game is already hard enough to understand without your \"team-mates\" threatening to report you. 99% of the time when you make a mistake you're mocked for it, and while for some that might be a good motivator I just think it's rude and obnoxious.\nI've tried to like Dota several times, always coming back after breaks because surely something must have changed, and usually numbers have changed, but nothing about the attitude of players. If you're thinking of playing, then you need to know that the 5 people you are matched up against absolutely will not hold back and are prepared to pull the most heinous, underhanded strategies purely to ensure you don't get to play, and the 4 people you are matched up with either can't or won't do anything about it.\nTL;DR This *might* be worth it only if you have a solid group to play with, but don't expect it to last, I've played with about 10 friends, with precisely 1 continuing to play to this day, and after 2000 hours I'm ready to throw in the towel myself. After a few awful games where I was held hostage for 40 minutes I've realised I would much prefer to spend my limited time on things that don't actively make me or other people miserable. 2/10 (the only reason it's not a one is because at least it's not League)",
+          "texto_procesado": "dota extreme match stomp variety feel hopeless unfair inflicting opposition fun purely come bullying people happened matched support negativity playerbase encouraged built taunting voice line range fairly mild straight unfunny disrespectful frequently spammed people bored talking chat even matched people supposedly highest possible communication score hero pool wide completely free home disgusting choice design ever seen several option method completely shutting opposition term choice reason keep something must done prevent lack agency player absolutely never good thing give option sat reason person decided pick particular hero going sit minute game least want actually minute forced simply die repeatedly sit afk sometimes still safe valve coward make fountain insta kill must give credit dota complexity remarkable hero least facet ability build anything huge selection item big stats powerful active effect complexity cost approachability new experience pretty awful already hard enough understand without team mate threatening report time make mistake mocked might good motivator think rude obnoxious tried dota several time always coming back break surely something must changed usually number changed nothing attitude player thinking need know people matched absolutely hold back prepared pull heinous underhanded strategy purely ensure people matched either anything tl dr might worth solid group expect last friend precisely continuing day hour ready throw towel awful game held hostage minute realised much prefer spend limited time thing actively make people miserable reason least league",
+          "votado_positivo": false,
+          "horas_jugadas": 2162.6
+        },
+        {
+          "texto_original": "This game is not for the faint of heart, the young, or the weak-willed. Dota will break you down, then build you up into an entirely different person; and it will do so not through affirmation, communication, or good constructive criticism, but through anguish, pain, and misery.\n\nIt is a mountain taller than Mount Everest, steeper than Mount Thor. You will climb alongside, or against billions of other people in a slow, grueling race towards the peak. \n\nSome choose to stay at the base of the mountain, akin to guardsman testing each and every new climber with skills they have yet to learn, a third of the way to the top. If they don't have what it takes, they'll be stuck at the base and not make any progress. Some will inevitably break and concede, others stubbornly climb back up not knowing what they did wrong, and very few who persisted and passed through into Crusader and beyond.\n\nI say this as an eighteen year old with possible ADHD, do not play this game if you care about your self-esteem and overall physical and mental health. It will waste your life away like an illegal substance.\n\nHerald & Guardian deserve their own special layers in hell. They are filled to the brim with [R-word], [R-word], Narcissists, people who have conditions similar to mine, and more. Live a life that's worth more than wasting five hours a day furiously typing in chat why your offlaner picked Rikimaru, why someone didn't set up vision, or someone delaying the game to sixty minutes despite our team having the necessary equipment and skills to being this close to grasping victory.\n\nI reiterate, do not play this game if you care about your mental and physical well-being.",
+          "texto_procesado": "faint heart young weak willed dota break build entirely different person affirmation communication good constructive criticism anguish pain misery mountain taller mount everest steeper mount thor climb alongside billion people slow grueling race towards peak choose stay base mountain akin guardsman testing every new climber skill yet learn third way top take stuck base make progress inevitably break concede others stubbornly climb back knowing wrong persisted passed crusader beyond say eighteen year old possible adhd care self esteem overall physical mental health waste life away illegal substance herald guardian deserve special layer hell filled brim word word narcissist people condition similar mine live life worth wasting five hour day furiously typing chat offlaner picked rikimaru someone set vision someone delaying sixty minute despite team necessary equipment skill close grasping victory reiterate care mental physical well",
+          "votado_positivo": false,
+          "horas_jugadas": 502.7
+        },
+        {
+          "texto_original": "dota admins claim player disconnections thats lead to ban is because the  player setup have bad internet or installation issues or whats so ever... it's none sense, in fact they just ignore the players frustrations while playing it and keeping disconnecting alone specially when they start maintaining the server without any info to the players is so bad that this game should have a complete rebuild, how about they also ban them because of a bad disconnection report from dota client, i cant believe the complete silence here for the frustration you have to face with 0 help!!",
+          "texto_procesado": "dota admins claim disconnection thats lead ban setup bad internet installation issue whats ever none sense fact ignore player frustration keeping disconnecting alone specially start maintaining server without info player bad complete rebuild also ban bad disconnection report dota client cant believe complete silence frustration face help",
+          "votado_positivo": false,
+          "horas_jugadas": 8387.5
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 24,
+      "porcentaje": 9.88,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.14607200712877813
+        },
+        {
+          "palabra": "love",
+          "score": 0.1265654066431338
+        },
+        {
+          "palabra": "great",
+          "score": 0.11231369353508303
+        },
+        {
+          "palabra": "community",
+          "score": 0.06215327418172172
+        },
+        {
+          "palabra": "good fun",
+          "score": 0.05618859471774949
+        },
+        {
+          "palabra": "good",
+          "score": 0.054261119717476644
+        },
+        {
+          "palabra": "sometimes",
+          "score": 0.052919295778993986
+        },
+        {
+          "palabra": "easy",
+          "score": 0.05181412817190856
+        },
+        {
+          "palabra": "addictive",
+          "score": 0.050686828907356214
+        },
+        {
+          "palabra": "pretty",
+          "score": 0.04484879650065747
+        },
+        {
+          "palabra": "since",
+          "score": 0.04004031968208069
+        },
+        {
+          "palabra": "friend",
+          "score": 0.03915141433315573
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Its realy good and fun game\r\n",
+          "texto_procesado": "realy good fun",
+          "votado_positivo": true,
+          "horas_jugadas": 699.5
+        },
+        {
+          "texto_original": "its a pretty good game!\nreally fun!!!!",
+          "texto_procesado": "pretty good fun",
+          "votado_positivo": true,
+          "horas_jugadas": 8.3
+        },
+        {
+          "texto_original": "Caution! Too addictive thing",
+          "texto_procesado": "caution addictive thing",
+          "votado_positivo": true,
+          "horas_jugadas": 83.1
+        },
+        {
+          "texto_original": "i love this this game, please neft CM",
+          "texto_procesado": "love please neft cm",
+          "votado_positivo": true,
+          "horas_jugadas": 2529.9
+        },
+        {
+          "texto_original": "game is great but will take over your life :)",
+          "texto_procesado": "great take life",
+          "votado_positivo": true,
+          "horas_jugadas": 7644.6
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 39,
+      "porcentaje": 16.05,
+      "palabras_clave": [
+        {
+          "palabra": "dota",
+          "score": 0.05406891449967566
+        },
+        {
+          "palabra": "brain",
+          "score": 0.05300364620507224
+        },
+        {
+          "palabra": "good",
+          "score": 0.05107450309491386
+        },
+        {
+          "palabra": "dont",
+          "score": 0.04291627045756506
+        },
+        {
+          "palabra": "best",
+          "score": 0.04156093691533235
+        },
+        {
+          "palabra": "mental",
+          "score": 0.027722454927702575
+        },
+        {
+          "palabra": "saya",
+          "score": 0.027353779156212482
+        },
+        {
+          "palabra": "teman",
+          "score": 0.027353779156212482
+        },
+        {
+          "palabra": "dead",
+          "score": 0.025935463345295513
+        },
+        {
+          "palabra": "became",
+          "score": 0.02564102564102564
+        },
+        {
+          "palabra": "cloud",
+          "score": 0.02564102564102564
+        },
+        {
+          "palabra": "mind",
+          "score": 0.02564102564102564
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "eto zalupa ta eche",
+          "texto_procesado": "eto zalupa ta eche",
+          "votado_positivo": true,
+          "horas_jugadas": 412.5
+        },
+        {
+          "texto_original": "nice, toxic people, \r\n",
+          "texto_procesado": "nice toxic people",
+          "votado_positivo": true,
+          "horas_jugadas": 502.8
+        },
+        {
+          "texto_original": "Pure fucking perfection",
+          "texto_procesado": "pure fucking perfection",
+          "votado_positivo": true,
+          "horas_jugadas": 416.9
+        },
+        {
+          "texto_original": "miss ko na sya",
+          "texto_procesado": "miss ko na sya",
+          "votado_positivo": true,
+          "horas_jugadas": 426.8
+        },
+        {
+          "texto_original": "yleobaa chaiweret gagiswordebat",
+          "texto_procesado": "yleobaa chaiweret gagiswordebat",
+          "votado_positivo": true,
+          "horas_jugadas": 1147.1
+        }
+      ]
+    }
+  ],
+  "labels": [
+    3,
+    3,
+    2,
+    1,
+    3,
+    5,
+    3,
+    0,
+    0,
+    4,
+    2,
+    4,
+    0,
+    2,
+    1,
+    5,
+    3,
+    0,
+    3,
+    0,
+    4,
+    1,
+    4,
+    1,
+    0,
+    4,
+    1,
+    3,
+    3,
+    0,
+    2,
+    2,
+    3,
+    2,
+    4,
+    5,
+    0,
+    3,
+    5,
+    3,
+    0,
+    3,
+    2,
+    3,
+    5,
+    3,
+    2,
+    4,
+    2,
+    1,
+    4,
+    0,
+    3,
+    2,
+    5,
+    0,
+    3,
+    2,
+    0,
+    3,
+    3,
+    5,
+    3,
+    3,
+    4,
+    3,
+    2,
+    5,
+    0,
+    0,
+    1,
+    0,
+    5,
+    5,
+    0,
+    4,
+    0,
+    5,
+    2,
+    3,
+    0,
+    4,
+    0,
+    0,
+    5,
+    4,
+    4,
+    3,
+    0,
+    0,
+    0,
+    3,
+    0,
+    1,
+    5,
+    3,
+    3,
+    3,
+    3,
+    5,
+    0,
+    5,
+    5,
+    5,
+    0,
+    0,
+    0,
+    3,
+    0,
+    2,
+    0,
+    5,
+    5,
+    0,
+    4,
+    2,
+    4,
+    2,
+    5,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    3,
+    3,
+    0,
+    3,
+    5,
+    3,
+    0,
+    0,
+    2,
+    5,
+    0,
+    3,
+    4,
+    2,
+    0,
+    5,
+    4,
+    5,
+    2,
+    2,
+    0,
+    4,
+    2,
+    3,
+    3,
+    0,
+    3,
+    5,
+    3,
+    5,
+    5,
+    3,
+    2,
+    2,
+    3,
+    4,
+    3,
+    2,
+    4,
+    1,
+    3,
+    5,
+    0,
+    1,
+    5,
+    5,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    5,
+    1,
+    0,
+    0,
+    3,
+    3,
+    3,
+    0,
+    3,
+    3,
+    3,
+    5,
+    5,
+    0,
+    0,
+    2,
+    0,
+    3,
+    4,
+    0,
+    2,
+    0,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    0,
+    3,
+    4,
+    3,
+    0,
+    0,
+    3,
+    0,
+    0,
+    5,
+    2,
+    0,
+    3,
+    1,
+    3,
+    2,
+    5,
+    5,
+    0,
+    4,
+    5,
+    5,
+    1,
+    3,
+    1,
+    0,
+    3,
+    0,
+    0,
+    3,
+    2,
+    1,
+    3,
+    5,
+    4,
+    1,
+    3
+  ]
+}

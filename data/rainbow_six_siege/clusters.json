@@ -1,0 +1,772 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 62,
+      "porcentaje": 18.73,
+      "palabras_clave": [
+        {
+          "palabra": "many",
+          "score": 0.04049327504513992
+        },
+        {
+          "palabra": "dont",
+          "score": 0.037486621056159575
+        },
+        {
+          "palabra": "cheater",
+          "score": 0.03392407111103724
+        },
+        {
+          "palabra": "make",
+          "score": 0.033886371775763015
+        },
+        {
+          "palabra": "bad",
+          "score": 0.03324301450369821
+        },
+        {
+          "palabra": "want",
+          "score": 0.028035628223475054
+        },
+        {
+          "palabra": "ubisoft",
+          "score": 0.02692969091945878
+        },
+        {
+          "palabra": "ever",
+          "score": 0.026843373931098397
+        },
+        {
+          "palabra": "care",
+          "score": 0.02495059701791573
+        },
+        {
+          "palabra": "devs",
+          "score": 0.02461888793960324
+        },
+        {
+          "palabra": "time",
+          "score": 0.024180178453789475
+        },
+        {
+          "palabra": "fuck",
+          "score": 0.02266044364402151
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "best game for smurfing, do not recommend for new players",
+          "texto_procesado": "best smurfing recommend new player",
+          "votado_positivo": false,
+          "horas_jugadas": 129.3
+        },
+        {
+          "texto_original": "To many hackers & horrible devs :(",
+          "texto_procesado": "many hacker horrible devs",
+          "votado_positivo": false,
+          "horas_jugadas": 217.5
+        },
+        {
+          "texto_original": "game makes me want to put my ballsack into a mousetrap\r\n",
+          "texto_procesado": "make want put ballsack mousetrap",
+          "votado_positivo": false,
+          "horas_jugadas": 50.1
+        },
+        {
+          "texto_original": "wanna play 9/10 games with or against cheaters? play then",
+          "texto_procesado": "wan na game cheater",
+          "votado_positivo": false,
+          "horas_jugadas": 169.6
+        },
+        {
+          "texto_original": "account got hacked. Fuck this game",
+          "texto_procesado": "account hacked fuck",
+          "votado_positivo": false,
+          "horas_jugadas": 91.5
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 54,
+      "porcentaje": 16.31,
+      "palabras_clave": [
+        {
+          "palabra": "time",
+          "score": 0.04821314447263711
+        },
+        {
+          "palabra": "fun",
+          "score": 0.04390878129137847
+        },
+        {
+          "palabra": "even",
+          "score": 0.04054048273702163
+        },
+        {
+          "palabra": "ubisoft",
+          "score": 0.040156030465923455
+        },
+        {
+          "palabra": "make",
+          "score": 0.03795909559274909
+        },
+        {
+          "palabra": "game",
+          "score": 0.03508256842856986
+        },
+        {
+          "palabra": "siege",
+          "score": 0.03361587724313164
+        },
+        {
+          "palabra": "day",
+          "score": 0.032075390980139944
+        },
+        {
+          "palabra": "cheater",
+          "score": 0.029787925919998296
+        },
+        {
+          "palabra": "people",
+          "score": 0.02908925797233311
+        },
+        {
+          "palabra": "feel",
+          "score": 0.029040902324407855
+        },
+        {
+          "palabra": "shit",
+          "score": 0.028701767138446896
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "I used to love this game now I get on and leave feeling empty and unfulfilled like every woman's sex life. The game has been out so long that you can no longer casually play it because even in the casual setting you are still playing against cracked out pro league rejects.\n\nThe rank system is so broken now with hidden MMR I could be a copper V (Lowest rank) and face a Champ 1 (There is only one person at any given time with that rank.) I can also talk about cheaters since we've brought up the competative aspect of the game. I'd like to say that out of 10 reports I tend to find probably 4 end in sanctions (Nice that they tell you) and I almost always report as cheaters.\n\nBalancing is also broken, you play this game, get fantastic with a shield op and it will almost entirely carry you to the highest ranks with almost no contest, don't worry if they utilize all 3 of their bans on you there are 4 ops with shields now in the game so you'll always get a shield. Did I mention the attacking side of this game can now swap their ops during the prep phase where they can see everyone you're playing and your site set up? Did I also mention that the defense doesn't get that option? There are also certain operators that are just so frequently played in every match it tells you where they reside in balance.\n\nIf you are okay with that...then get the game but I'm telling you don't succumb to it and its charm like the rest of us have...it will drain you mentally, physically, and emotionally like a bad ex girlfriend. Much like a bad ex girlfriend you WILL uninstall the game in a fit of anger tell yourself never again and then with in a year be playing it again until the cycle starts over again.",
+          "texto_procesado": "used love leave feeling empty unfulfilled every woman sex life long longer casually even casual setting still cracked pro league reject rank system broken hidden mmr copper lowest rank face champ person given time rank also talk cheater since brought competative aspect say report tend find probably end sanction nice tell almost always report cheater balancing also broken fantastic shield op almost entirely carry highest rank almost contest worry utilize ban ops shield always shield mention attacking side swap ops prep phase see everyone site set also mention defense option also certain operator frequently every match tell reside balance okay telling succumb charm rest drain mentally physically emotionally bad ex girlfriend much bad ex girlfriend uninstall fit anger tell never year cycle start",
+          "votado_positivo": false,
+          "horas_jugadas": 1246.3
+        },
+        {
+          "texto_original": "Imagine someone came to you're house kicked you in the balls and then pepper spray you in the eyes and then been tased via electric cattle pod in the same place where you got kicked in the same balls and than proceed to lit you on fire with oil and lighter this is what this game is It used be a good game now it a mess of a game that is filled with cheaters and Ubisoft refused to fixed the game and instead making unnecessary nerfs and add-ons that doesn't need any at all then making it free to play and making the game worsen even as it is and lastly I've played this game since they added the BOPE and it is disheartening for game to be made by said company that is milking it dried",
+          "texto_procesado": "imagine someone came house kicked ball pepper spray eye tased via electric cattle pod place kicked ball proceed lit fire oil lighter used good mess filled cheater ubisoft refused fixed instead making unnecessary nerfs add ons need making free making worsen even lastly since added bope disheartening made said company milking dried",
+          "votado_positivo": false,
+          "horas_jugadas": 92.3
+        },
+        {
+          "texto_original": "this game is like being stuck in a desert for 5 years with out a drop of water just drinking your own piss and then losing your eyeballs and putting them back in all sandy and the getting bitten by some desert snakes and the having a whale dropped on you. i either get helen keller relicas for teamates or make a wish kid whos never played video games a day in his life who wished to play. the devs just hit random reports to keep you from being positive. like i got banned for moustrapping on ps5. this game is trash 10/10 recommend if you hate youre life and just need the 13th  reason",
+          "texto_procesado": "stuck desert year drop water drinking piss losing eyeball putting back sandy getting bitten desert snake whale dropped either helen keller relicas teamates make wish kid who never video game day life wished devs hit random report keep positive banned moustrapping trash recommend hate youre life need th reason",
+          "votado_positivo": false,
+          "horas_jugadas": 71.2
+        },
+        {
+          "texto_original": "Been playing this game since launch, it used to be a great game, then they for some reason started shoving that stupid god damn esport meta balance BS to all playlists, removed weapon features like select fire, night   maps, and stuff like that, i don't play boring ranked BS, they continuously add BS cosmetics that nobody wants because that way you have pretty much 0 chance to get the items that you really want, unless you spend real money in the game, and that's  no exaggeration, everytime you open a pack, the chances of getting what you really want are literally, less than 1%, there is no real innovation in this game, no new maps, character habilities don't fit the game anymore, this is no longer a tactical shooter,  it is on  path to become Overwatch 3, and if you like Overwatch that's OK, i don't care,  but i didn't PAY for this game to play yet another POS looter shooter like Overwatch, which brings me to the next point, free to play, i never had a real problem with cheaters before, i've found cheaters, but it was not a game breaking problem, now that the game is F2P, i've heard cheaters are worse than ever, and i absolutely believe it, i reinstalled the game and played for a couple of hours i dint see any, but i don't play ranked BS, but it's still the same shit game as i remember from a couple of years ago, i didn't find the TDM mode i liked the most, i wanted top try the 6v6 new mode, but i am not going to wait 7 minutes for a match, this game has a very large player base that it really doesn't deserve, i should find a match within 20 seconds, but what the hell do i know?, \"gamers\" nowadays love to get shafted, they love their early access, their nintendo switch, their COD, their preorders, their iPhones, if you're one of them, go on and play this, after all, it's \"free\", if you actually wanna have fun, go play advanced warfighter, Battlefield 3 or 4, and i have not played Ready or Not or Hunt Showdown, but i hear they are great games.",
+          "texto_procesado": "since launch used great reason started shoving stupid god damn esport meta balance playlist removed weapon feature select fire night map stuff boring ranked continuously add cosmetic nobody want way pretty much chance item want unless spend real money exaggeration everytime open pack chance getting want literally less real innovation new map character habilities fit anymore longer tactical shooter path become overwatch overwatch ok care pay yet another po looter shooter overwatch brings next point free never real problem cheater found cheater breaking problem heard cheater worse ever absolutely believe reinstalled couple hour dint see ranked still shit remember couple year ago find tdm mode liked wanted top try new mode going wait minute match large base deserve find match within second hell know gamers nowadays love shafted love early access nintendo switch cod preorders iphones go free actually wan na fun go advanced warfighter battlefield ready hunt showdown hear great game",
+          "votado_positivo": false,
+          "horas_jugadas": 835.1
+        },
+        {
+          "texto_original": "Requirements to play well in this game in 2025:\n\n- don't have fun\n- full 4 years degree in r6 (memorize every maps detail, ect)\n- $15k+ pc\n- Cocaine, meth, adderall, Gfuel enemas/any stimulant\n- insane headset so you can hear even Caveira's poonch hairs rustle in her pantaloons from 10km away\n- 10 hrs of aim training a day (no showers)\n- insane ping\n- mouse and key input\n- good team mates\n- desire to kiss men\n- tryhard every match like your life depends on it \n\n\nif you are not willing to have one of these traits listed, you'll SUCK.\n\n6.76942021/10 - only good to get bumtouched in (it hurts)",
+          "texto_procesado": "requirement well fun full year degree memorize every map detail ect pc cocaine meth adderall gfuel enema stimulant insane headset hear even caveira poonch hair rustle pantaloon km away hr aim training day shower insane ping mouse key input good team mate desire kiss men tryhard every match life depends willing trait listed suck good bumtouched hurt",
+          "votado_positivo": false,
+          "horas_jugadas": 88.6
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 53,
+      "porcentaje": 16.01,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.19239221532056708
+        },
+        {
+          "palabra": "love",
+          "score": 0.06829323084150289
+        },
+        {
+          "palabra": "great",
+          "score": 0.06354623711183893
+        },
+        {
+          "palabra": "good",
+          "score": 0.057524292351541065
+        },
+        {
+          "palabra": "people",
+          "score": 0.031960741227477614
+        },
+        {
+          "palabra": "enjoy",
+          "score": 0.03147378226692057
+        },
+        {
+          "palabra": "still",
+          "score": 0.03133600229984902
+        },
+        {
+          "palabra": "make",
+          "score": 0.02963544298462846
+        },
+        {
+          "palabra": "love good",
+          "score": 0.02615273230897234
+        },
+        {
+          "palabra": "addictive",
+          "score": 0.02591224816526559
+        },
+        {
+          "palabra": "want",
+          "score": 0.02532627546760627
+        },
+        {
+          "palabra": "kinda",
+          "score": 0.022226532527698267
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "its fun but gridlock takes all of the storgae in my device\r\n",
+          "texto_procesado": "fun gridlock take storgae device",
+          "votado_positivo": true,
+          "horas_jugadas": 70.9
+        },
+        {
+          "texto_original": "game is great with friends but is difficult ot start off",
+          "texto_procesado": "great friend difficult ot start",
+          "votado_positivo": true,
+          "horas_jugadas": 46.2
+        },
+        {
+          "texto_original": "love it good game this is not a bot.\r\n te",
+          "texto_procesado": "love good bot te",
+          "votado_positivo": true,
+          "horas_jugadas": 39.9
+        },
+        {
+          "texto_original": "such a fun game so muchj bloooooood",
+          "texto_procesado": "fun muchj bloooooood",
+          "votado_positivo": true,
+          "horas_jugadas": 35.0
+        },
+        {
+          "texto_original": "will make u hate life but its fun",
+          "texto_procesado": "make hate life fun",
+          "votado_positivo": true,
+          "horas_jugadas": 115.7
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 90,
+      "porcentaje": 27.19,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.07043788718305156
+        },
+        {
+          "palabra": "better",
+          "score": 0.02834821672987064
+        },
+        {
+          "palabra": "peak",
+          "score": 0.02808308265402709
+        },
+        {
+          "palabra": "make",
+          "score": 0.02659247015578791
+        },
+        {
+          "palabra": "back",
+          "score": 0.024781836343386696
+        },
+        {
+          "palabra": "shit",
+          "score": 0.024737358219056333
+        },
+        {
+          "palabra": "game",
+          "score": 0.023838898476862363
+        },
+        {
+          "palabra": "much",
+          "score": 0.023028115974973586
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.020438352936354407
+        },
+        {
+          "palabra": "every",
+          "score": 0.019216702526441937
+        },
+        {
+          "palabra": "sanity",
+          "score": 0.01900123065921459
+        },
+        {
+          "palabra": "im",
+          "score": 0.01888000642472711
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "peek=get shot don't peak= get shot 10/10 recommend this game",
+          "texto_procesado": "peek shot peak shot recommend",
+          "votado_positivo": true,
+          "horas_jugadas": 95.7
+        },
+        {
+          "texto_original": "very good game but it gives depresion from bad players",
+          "texto_procesado": "good give depresion bad player",
+          "votado_positivo": true,
+          "horas_jugadas": 127.1
+        },
+        {
+          "texto_original": "best and worst game ever at the same time.",
+          "texto_procesado": "best worst ever time",
+          "votado_positivo": true,
+          "horas_jugadas": 95.3
+        },
+        {
+          "texto_original": "makes me mad sometimes but its an alr game\r\n",
+          "texto_procesado": "make mad sometimes alr",
+          "votado_positivo": true,
+          "horas_jugadas": 62.9
+        },
+        {
+          "texto_original": "its good but now that is free everyone is a bit bad",
+          "texto_procesado": "good free everyone bit bad",
+          "votado_positivo": true,
+          "horas_jugadas": 101.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 72,
+      "porcentaje": 21.75,
+      "palabras_clave": [
+        {
+          "palabra": "fix",
+          "score": 0.04118710270900578
+        },
+        {
+          "palabra": "good",
+          "score": 0.03945368497136619
+        },
+        {
+          "palabra": "team",
+          "score": 0.03522553241200409
+        },
+        {
+          "palabra": "fps",
+          "score": 0.032841815361653266
+        },
+        {
+          "palabra": "every",
+          "score": 0.029409430230118327
+        },
+        {
+          "palabra": "matchmaking",
+          "score": 0.027532253736761114
+        },
+        {
+          "palabra": "fun",
+          "score": 0.026458252746646885
+        },
+        {
+          "palabra": "hour",
+          "score": 0.026393872021635872
+        },
+        {
+          "palabra": "server",
+          "score": 0.024742454802703467
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.02367413269602394
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.02342278470834844
+        },
+        {
+          "palabra": "shit",
+          "score": 0.023101355649467248
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "4-0xfff0be2c and 2-0x0000c015 after AWS down. Every fix don't work. Fix ur dumbass servers, ubishit",
+          "texto_procesado": "xfff aws every fix work fix ur dumbass server ubishit",
+          "votado_positivo": false,
+          "horas_jugadas": 258.4
+        },
+        {
+          "texto_original": "honest L game the game mechanics itself are good\n\ncommunity is shit and toxic \n or just unemployed\n\npls fix your moderation \n\n3/10 game",
+          "texto_procesado": "honest mechanic good community shit toxic unemployed pls fix moderation",
+          "votado_positivo": false,
+          "horas_jugadas": 177.1
+        },
+        {
+          "texto_original": "Matchmaking sucks, client and launcher tied to ubisoft fucking sucks, connection problems and lag are always present, I cannot recommend this game to anyone. Getting into this game is like trying to walk through a solid brick wall.",
+          "texto_procesado": "matchmaking suck client launcher tied ubisoft fucking suck connection problem lag always present recommend anyone getting trying walk solid brick wall",
+          "votado_positivo": false,
+          "horas_jugadas": 146.1
+        },
+        {
+          "texto_original": "continuous performance issues, rampant/unchecked cheating, ongoing false promises of improvement and poor community support.",
+          "texto_procesado": "continuous performance issue rampant unchecked cheating ongoing false promise improvement poor community support",
+          "votado_positivo": false,
+          "horas_jugadas": 407.9
+        },
+        {
+          "texto_original": "fix ur shit i can't lower the volume of team mates individually",
+          "texto_procesado": "fix ur shit lower volume team mate individually",
+          "votado_positivo": false,
+          "horas_jugadas": 83.6
+        }
+      ]
+    }
+  ],
+  "labels": [
+    0,
+    3,
+    2,
+    4,
+    0,
+    4,
+    2,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    1,
+    1,
+    3,
+    1,
+    4,
+    4,
+    1,
+    3,
+    2,
+    1,
+    0,
+    4,
+    0,
+    2,
+    0,
+    0,
+    0,
+    4,
+    2,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    0,
+    0,
+    2,
+    3,
+    1,
+    4,
+    3,
+    3,
+    3,
+    0,
+    2,
+    3,
+    0,
+    3,
+    4,
+    4,
+    3,
+    1,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    2,
+    0,
+    3,
+    3,
+    0,
+    3,
+    3,
+    0,
+    1,
+    3,
+    3,
+    2,
+    4,
+    4,
+    1,
+    4,
+    2,
+    4,
+    4,
+    4,
+    4,
+    3,
+    1,
+    0,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    4,
+    0,
+    2,
+    2,
+    3,
+    1,
+    0,
+    4,
+    3,
+    2,
+    0,
+    4,
+    3,
+    2,
+    0,
+    2,
+    3,
+    3,
+    4,
+    0,
+    4,
+    3,
+    4,
+    1,
+    0,
+    1,
+    1,
+    4,
+    3,
+    1,
+    0,
+    1,
+    3,
+    4,
+    0,
+    4,
+    4,
+    0,
+    0,
+    0,
+    3,
+    3,
+    1,
+    0,
+    1,
+    4,
+    1,
+    3,
+    3,
+    1,
+    4,
+    2,
+    1,
+    0,
+    3,
+    4,
+    0,
+    0,
+    4,
+    2,
+    3,
+    4,
+    0,
+    4,
+    4,
+    2,
+    2,
+    4,
+    4,
+    1,
+    1,
+    4,
+    2,
+    0,
+    1,
+    3,
+    3,
+    0,
+    4,
+    1,
+    1,
+    0,
+    3,
+    3,
+    4,
+    4,
+    0,
+    3,
+    3,
+    4,
+    2,
+    0,
+    4,
+    4,
+    4,
+    1,
+    0,
+    0,
+    2,
+    0,
+    2,
+    3,
+    4,
+    4,
+    2,
+    0,
+    1,
+    2,
+    2,
+    3,
+    3,
+    1,
+    3,
+    4,
+    3,
+    2,
+    3,
+    0,
+    3,
+    0,
+    2,
+    3,
+    0,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    0,
+    1,
+    3,
+    0,
+    4,
+    2,
+    0,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    4,
+    3,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    0,
+    2,
+    1,
+    1,
+    1,
+    3,
+    3,
+    1,
+    3,
+    1,
+    2,
+    4,
+    3,
+    1,
+    4,
+    0,
+    1,
+    4,
+    0,
+    0,
+    2,
+    4,
+    3,
+    2,
+    1,
+    3,
+    4,
+    4,
+    2,
+    3,
+    3,
+    2,
+    0,
+    0,
+    3,
+    1,
+    1,
+    4,
+    4,
+    4,
+    3,
+    1,
+    0,
+    4,
+    3,
+    4,
+    2,
+    4,
+    3,
+    2,
+    0,
+    1,
+    3,
+    2,
+    2,
+    3,
+    0,
+    3,
+    2,
+    3,
+    4,
+    0,
+    4,
+    0,
+    3,
+    3,
+    3,
+    4,
+    2,
+    0,
+    4,
+    2,
+    1,
+    3,
+    2,
+    1
+  ]
+}

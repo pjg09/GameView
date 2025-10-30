@@ -1,0 +1,945 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 44,
+      "porcentaje": 10.55,
+      "palabras_clave": [
+        {
+          "palabra": "story",
+          "score": 0.10700562855247393
+        },
+        {
+          "palabra": "world",
+          "score": 0.07528317241412852
+        },
+        {
+          "palabra": "character",
+          "score": 0.06594262701090008
+        },
+        {
+          "palabra": "great",
+          "score": 0.04417833396473691
+        },
+        {
+          "palabra": "well",
+          "score": 0.04413040882549003
+        },
+        {
+          "palabra": "love",
+          "score": 0.0433035247915886
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.03659527653172495
+        },
+        {
+          "palabra": "time",
+          "score": 0.031705299397060765
+        },
+        {
+          "palabra": "new",
+          "score": 0.030832514499122728
+        },
+        {
+          "palabra": "line",
+          "score": 0.026884681522873176
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.026794689590200784
+        },
+        {
+          "palabra": "keep",
+          "score": 0.025106202651099658
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "The character customization is limited but with mods it's amazing. The game has so many different options and lore is never ending. I love the characters story.",
+          "texto_procesado": "character customization limited mod amazing many different option lore never ending love character story",
+          "votado_positivo": true,
+          "horas_jugadas": 40.5
+        },
+        {
+          "texto_original": "It's a very well designed game with great characters and interesting story",
+          "texto_procesado": "well designed great character interesting story",
+          "votado_positivo": true,
+          "horas_jugadas": 53.5
+        },
+        {
+          "texto_original": "Me and Michael Jackson against the world",
+          "texto_procesado": "michael jackson world",
+          "votado_positivo": true,
+          "horas_jugadas": 392.2
+        },
+        {
+          "texto_original": "Besto RPG ever, it is addictive even if you just keep making new characters over and over",
+          "texto_procesado": "besto rpg ever addictive even keep making new character",
+          "votado_positivo": true,
+          "horas_jugadas": 79.6
+        },
+        {
+          "texto_original": "First time in the BG series that I finished the main quest.\r\nIt's just awesome.",
+          "texto_procesado": "first time bg series finished main quest awesome",
+          "votado_positivo": true,
+          "horas_jugadas": 123.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 51,
+      "porcentaje": 12.23,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.09056683265736655
+        },
+        {
+          "palabra": "great",
+          "score": 0.08904233493498802
+        },
+        {
+          "palabra": "love",
+          "score": 0.07970283279373364
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.06120461710636901
+        },
+        {
+          "palabra": "dnd",
+          "score": 0.03574712709275348
+        },
+        {
+          "palabra": "much",
+          "score": 0.03500075701415766
+        },
+        {
+          "palabra": "friend",
+          "score": 0.03423929478248891
+        },
+        {
+          "palabra": "time",
+          "score": 0.029241506954236975
+        },
+        {
+          "palabra": "explore",
+          "score": 0.02379990799234877
+        },
+        {
+          "palabra": "every",
+          "score": 0.023542613651520054
+        },
+        {
+          "palabra": "said",
+          "score": 0.023114031425364653
+        },
+        {
+          "palabra": "super",
+          "score": 0.02310159841979057
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "great game from what I've played, cracked Astarion first try 10/10 :P",
+          "texto_procesado": "great cracked astarion first try",
+          "votado_positivo": true,
+          "horas_jugadas": 72.1
+        },
+        {
+          "texto_original": "i can always come back and play this game, love it.",
+          "texto_procesado": "always come back love",
+          "votado_positivo": true,
+          "horas_jugadas": 194.0
+        },
+        {
+          "texto_original": "Probably the best RPG of the decade. Enjoy it. Then enjoy it again, and again and again.",
+          "texto_procesado": "probably best rpg decade enjoy enjoy",
+          "votado_positivo": true,
+          "horas_jugadas": 137.0
+        },
+        {
+          "texto_original": "This game is amazing in every way.  Loved it.  Every playthrough is different!",
+          "texto_procesado": "amazing every way loved every playthrough different",
+          "votado_positivo": true,
+          "horas_jugadas": 144.6
+        },
+        {
+          "texto_original": "Amazing game what else can be said?",
+          "texto_procesado": "amazing else said",
+          "votado_positivo": true,
+          "horas_jugadas": 144.8
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 67,
+      "porcentaje": 16.07,
+      "palabras_clave": [
+        {
+          "palabra": "game",
+          "score": 0.04374217222453574
+        },
+        {
+          "palabra": "much",
+          "score": 0.040306301042019745
+        },
+        {
+          "palabra": "time",
+          "score": 0.03997047771158262
+        },
+        {
+          "palabra": "character",
+          "score": 0.03926637534464329
+        },
+        {
+          "palabra": "even",
+          "score": 0.03920956498235175
+        },
+        {
+          "palabra": "story",
+          "score": 0.035079620817468765
+        },
+        {
+          "palabra": "good",
+          "score": 0.034146967582590455
+        },
+        {
+          "palabra": "love",
+          "score": 0.03111861327556241
+        },
+        {
+          "palabra": "hour",
+          "score": 0.030649589651490634
+        },
+        {
+          "palabra": "thing",
+          "score": 0.030607666942548926
+        },
+        {
+          "palabra": "different",
+          "score": 0.030520523542375055
+        },
+        {
+          "palabra": "every",
+          "score": 0.029968470964662455
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "where should I even start? when Baldurs Gate 3 came out in 2023, I heard a lot about it, but did not buy it to play myself until two years later. and I enjoyed [b]every damn moment[/b] of it.\n\nwhen I started this game for the first time on September 27th, 2025, not a day went by without me opening it. exactly four weeks and 108 hours later, I am filled with a joy and spark, that only a few games have set off. I am simply obsessed with the story, the characters and all the possibilities.\n\nBaldurs Gate 3 has extreme replay potential. even while I was playing my first run, I was already toying with the idea of starting another one - which will probably be the case, as I simply don't want to give up my streak!\n\nand even though I initially had my doubts about whether or not this game is for me (thanks to numerous videos on social media and the generous persuasion of my friend May) I was able to experience one of the best games of all time and [b]loved it[/b].\n\nthis journey was just the beginning, not the end, as I'm not ready to let it go anytime soon.",
+          "texto_procesado": "even start baldurs gate came heard lot buy two year later enjoyed every damn moment started first time september th day went without opening exactly four week hour later filled joy spark game set simply obsessed story character possibility baldurs gate extreme replay potential even first run already toying idea starting another probably case simply want give streak even though initially doubt whether thanks numerous video social medium generous persuasion friend may able experience best game time loved journey beginning end ready let go anytime soon",
+          "votado_positivo": true,
+          "horas_jugadas": 122.8
+        },
+        {
+          "texto_original": "I honestly don't finish games like this. It starts off as a co-op run with my friends and then I veer off into something else. However, this game is damn near a perfect iteration of the DnD franchise. If i ever recommend a turn based strategy game, it would be Baldur's Gate 3. The story is top tier, the quest branding is top tier, this game goes up there with the likes of Skyrim, Mass Effect, Dragon Age. Your build can be whatever you want, no matter how good, or bad, it is.\n\nMost companions are likeable. Oh, and another bonus, you can full customize the combat ability of your companions as well. So if you like one better than the other and they don't fit the role you need, you can make them that role.\n\n10/10\n\nDid not smash the bear. weirdos",
+          "texto_procesado": "honestly finish game start co op run friend veer something else however damn near perfect iteration dnd franchise ever recommend turn based strategy baldur gate story top tier quest branding top tier go like skyrim mass effect dragon age build whatever want matter good bad companion likeable oh another bonus full customize combat ability companion well better fit role need make role smash bear weirdo",
+          "votado_positivo": true,
+          "horas_jugadas": 132.4
+        },
+        {
+          "texto_original": "I spent countless hours playing countless video games, and believe me, no game has been as enjoyable as Baldur's Gate 3.\n\nIt's kind of funny because, to me, music is one of the most imortant aspect of video games, my previous favorite game was Zelda skyward sword ( yes, I know, it ain't the best Zelda, but I have so many good memories of this game and still enjoy playing it a lot, and god, the music, probably the best I've heard in any video game) which really shone through his music and ambiance, and don't get me wrong, bg3 got those qualities, but god the music is lacking, it's great, but there's just not enough.\n\nAnd to me that's the most impressive thing about this game.\n\nIt doesn't have what's most important to me in a video game, but it still manages to be my favorite of all time.\n\nThere's just so much to say about it,\n\nThe story is great, the many characters are endearing, the fight system and the build possibility are endless and can be really fun even for someone who doesn't like turned based games, the quests are really cool and I don't have any that I remember as poorly written, the game has very few bugs ( which is a feat for a game of this size ), there is a real value in replayabilty ( playing another build, joining a different side, playing with an origin charachter or Dark Urge, all those little thing will modify your story).\n\nI don't want to write much about it because discovering this game is one hell of an experience, so yeah, I think you got my point. \n\nIf you've ever wondered if you should buy this game, I would definitely say yes.\n\nps: If you already played the game and enjoyed it, you should really try tabletop RpG, it's basically the best game the human ever invented.",
+          "texto_procesado": "spent countless hour countless video game believe enjoyable baldur gate kind funny music imortant aspect video game previous favorite zelda skyward sword yes know best zelda many good memory still enjoy lot god music probably best heard video shone music ambiance wrong bg quality god music lacking great enough impressive thing important video still manages favorite time much say story great many character endearing fight system build possibility endless fun even someone turned based game quest cool remember poorly written bug feat size real value replayabilty another build joining different side origin charachter dark urge little thing modify story want write much discovering hell experience yeah think point ever wondered buy definitely say yes already enjoyed try tabletop rpg basically best human ever invented",
+          "votado_positivo": true,
+          "horas_jugadas": 386.1
+        },
+        {
+          "texto_original": "Every RPG player's dream come true.\n\nIt has everything you ask from it. A rich cast of characters, a gripping and intriguing storyline, a marvelous soundtrack, well-implemented gameplay once you get accustomed to it, a comprehensive character creator teeming with distinct backstories and avatars that you can create and play, enthralling dialogues, branching narratives that shape to your will, romanceable endearing characters and many more. It even allows you to play as the Dark Urge backstory where you are in constant war with your inner sick desires and your moral compass, trying to suppress your dark psyche, it's so much fun.\n\nIt’s not my cup of tea to write short reviews, yet I still want to make an exception for this one. There’s so much to write about that my mind doesn’t know where to start and end, so bear with this review at least. If you consider yourself an RPG fan, there are no buts or ifs. You must play it. Simple as that.",
+          "texto_procesado": "every rpg dream come true everything ask rich cast character gripping intriguing storyline marvelous soundtrack well implemented gameplay accustomed comprehensive character creator teeming distinct backstories avatar create enthralling dialogue branching narrative shape romanceable endearing character many even allows dark urge backstory constant war inner sick desire moral compass trying suppress dark psyche much fun cup tea write short review yet still want make exception much write mind know start end bear review least consider rpg fan buts ifs must simple",
+          "votado_positivo": true,
+          "horas_jugadas": 161.9
+        },
+        {
+          "texto_original": "I was hesitant on playin this at first, partially cause i hadn't really tried this kind of a game before.. Buuuuuut i have to admit, i'm glad my friend got me to give it a shot nevertheless cause i haven't enjoyed a game this much in ages. I love just how immersive the game is and how easy it is to get absolutely hooked. The characters are all so very different and enjoyable in their own ways, and the ones that aren't, u can literally just get rid off in one way or another--",
+          "texto_procesado": "hesitant playin first partially cause tried kind buuuuuut admit glad friend give shot nevertheless cause enjoyed much age love immersive easy absolutely hooked character different enjoyable way one literally rid way another",
+          "votado_positivo": true,
+          "horas_jugadas": 147.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 147,
+      "porcentaje": 35.25,
+      "palabras_clave": [
+        {
+          "palabra": "best",
+          "score": 0.0551984244645942
+        },
+        {
+          "palabra": "ever",
+          "score": 0.04433387968304357
+        },
+        {
+          "palabra": "good",
+          "score": 0.03938070268944462
+        },
+        {
+          "palabra": "best ever",
+          "score": 0.03498694256658095
+        },
+        {
+          "palabra": "crpg",
+          "score": 0.016757605968544965
+        },
+        {
+          "palabra": "still",
+          "score": 0.01639956930427419
+        },
+        {
+          "palabra": "way",
+          "score": 0.015984617713316326
+        },
+        {
+          "palabra": "astarion",
+          "score": 0.015500704605943695
+        },
+        {
+          "palabra": "every",
+          "score": 0.015461170371279356
+        },
+        {
+          "palabra": "made",
+          "score": 0.015417958504673535
+        },
+        {
+          "palabra": "since",
+          "score": 0.014830525038653435
+        },
+        {
+          "palabra": "experience",
+          "score": 0.014663903698921576
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "it scratches the autism in my brain quite well 10/10",
+          "texto_procesado": "scratch autism brain quite well",
+          "votado_positivo": true,
+          "horas_jugadas": 149.8
+        },
+        {
+          "texto_original": "Did you know that lives, all mortal lives, expire.",
+          "texto_procesado": "know life mortal life expire",
+          "votado_positivo": true,
+          "horas_jugadas": 145.9
+        },
+        {
+          "texto_original": "Maybe the real adventure is the people we slept with along the way.",
+          "texto_procesado": "maybe real adventure people slept along way",
+          "votado_positivo": true,
+          "horas_jugadas": 123.7
+        },
+        {
+          "texto_original": "good game except if friends force/bully you into getting it",
+          "texto_procesado": "good except friend force bully getting",
+          "votado_positivo": true,
+          "horas_jugadas": 175.4
+        },
+        {
+          "texto_original": "Outstanding RPG, we will keep talking about it in 30 years",
+          "texto_procesado": "outstanding rpg keep talking year",
+          "votado_positivo": true,
+          "horas_jugadas": 119.8
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 60,
+      "porcentaje": 14.39,
+      "palabras_clave": [
+        {
+          "palabra": "worth",
+          "score": 0.049698972499318345
+        },
+        {
+          "palabra": "issue",
+          "score": 0.03779314319644847
+        },
+        {
+          "palabra": "every",
+          "score": 0.033054722285513455
+        },
+        {
+          "palabra": "time",
+          "score": 0.030828866936250608
+        },
+        {
+          "palabra": "great",
+          "score": 0.026998292050743174
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.026400856731105364
+        },
+        {
+          "palabra": "every penny",
+          "score": 0.024422388945749086
+        },
+        {
+          "palabra": "penny",
+          "score": 0.024422388945749086
+        },
+        {
+          "palabra": "worth every penny",
+          "score": 0.024422388945749086
+        },
+        {
+          "palabra": "fun",
+          "score": 0.024412441842167232
+        },
+        {
+          "palabra": "without",
+          "score": 0.024073706732599898
+        },
+        {
+          "palabra": "worth every",
+          "score": 0.023781636429375922
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Too many bugs, for such an old game. And with it being abandoned by the developers, i would not count on them being fixed. If you can get it at a major discount, its okay. Do not pay full price for this game.",
+          "texto_procesado": "many bug old abandoned developer count fixed major discount okay pay full price",
+          "votado_positivo": false,
+          "horas_jugadas": 271.9
+        },
+        {
+          "texto_original": "Buggy unplayable mess. We tried several times to enjoy the story and  game that would be fun if not for the plague of bugs that ruin every attempt.  This was a gift so yea,h im not out money and all that, but my friend is and its very frustrating for us both.",
+          "texto_procesado": "buggy unplayable mess tried several time enjoy story fun plague bug ruin every attempt gift yea im money friend frustrating",
+          "votado_positivo": false,
+          "horas_jugadas": 232.2
+        },
+        {
+          "texto_original": "I really don't want to leave a negative review as I love this game, but it's constantly crashing in act 2 at Moonrise Tower. I literally can't get past the prison without a crash every 2 minutes. This is not acceptable.",
+          "texto_procesado": "want leave negative review love constantly crashing act moonrise tower literally past prison without crash every minute acceptable",
+          "votado_positivo": false,
+          "horas_jugadas": 194.7
+        },
+        {
+          "texto_original": "i would love the game... IF it allows me to play it. it is absolutely plagued with technical issues. i wont start half the time, tabbing out makes in instantly crash, the game regularly fucks about with constant freezes and such to the point its unplayable. and you cant fix it, coz when you fix one thing, it introduces a new level of unstable game fuckery thing, fix that and it just replaces it with twice the technical issues. its impossible to fix yourself to the point if feels like you are dodging around the issues like a field of landmines. that not only crash you game but that can just as easily brick your entire pc to the degree you need to repair software, reroll windows or re-update graphics.. and no i have tried everything apart from fixing it in code myself.. which i wont even begin to meddle with. note that this is the only game that does this shit.  years after release btw... YEARS...",
+          "texto_procesado": "love allows absolutely plagued technical issue wont start half time tabbing make instantly crash regularly fuck constant freeze point unplayable cant fix coz fix thing introduces new level unstable fuckery thing fix replaces twice technical issue impossible fix point feel dodging around issue field landmines crash easily brick entire pc degree need repair software reroll window update graphic tried everything apart fixing code wont even begin meddle note shit year release btw year",
+          "votado_positivo": false,
+          "horas_jugadas": 102.5
+        },
+        {
+          "texto_original": "I love this game, I have played it for HOURS on end, but lately I've had an issue of party members just vanishing, I've TRIED to report the issue, I've asked for help in forums and from the the creators of the game, and I have been brushed off and given no help, only told to go ask for help or report the bug somewhere else. I can't even get to part two because I'll only have the three other people in my party. God forbid that they glitch too and stop following me because then I have to send them back to camp and just hope that they will be there or else I'll be in the game alone.",
+          "texto_procesado": "love hour end lately issue party member vanishing tried report issue asked help forum creator brushed given help told go ask help report bug somewhere else even part two three people party god forbid glitch stop following send back camp hope else alone",
+          "votado_positivo": false,
+          "horas_jugadas": 73.5
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 48,
+      "porcentaje": 11.51,
+      "palabras_clave": [
+        {
+          "palabra": "hour",
+          "score": 0.14146913330801794
+        },
+        {
+          "palabra": "best",
+          "score": 0.04415691373528654
+        },
+        {
+          "palabra": "replay",
+          "score": 0.03931435360585746
+        },
+        {
+          "palabra": "content",
+          "score": 0.03901572936527061
+        },
+        {
+          "palabra": "still",
+          "score": 0.03832558332770415
+        },
+        {
+          "palabra": "good",
+          "score": 0.03401583478195415
+        },
+        {
+          "palabra": "much",
+          "score": 0.03164383705623043
+        },
+        {
+          "palabra": "act",
+          "score": 0.03147477570617586
+        },
+        {
+          "palabra": "long",
+          "score": 0.03054831941930573
+        },
+        {
+          "palabra": "ever",
+          "score": 0.03049703749395926
+        },
+        {
+          "palabra": "game",
+          "score": 0.029502976106402727
+        },
+        {
+          "palabra": "wish",
+          "score": 0.028660867718183138
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "It is a fantastic game, I wouldn't be playing past 100 hours if it wasn't, I give all games 100 hours to get me hooked.",
+          "texto_procesado": "fantastic past hour give game hour hooked",
+          "votado_positivo": true,
+          "horas_jugadas": 640.7
+        },
+        {
+          "texto_original": "You can put 1k hours in this game and still not get bored",
+          "texto_procesado": "put hour still bored",
+          "votado_positivo": true,
+          "horas_jugadas": 153.5
+        },
+        {
+          "texto_original": "Fantastic Game with loads of replay options more of these games \r\n",
+          "texto_procesado": "fantastic load replay option game",
+          "votado_positivo": true,
+          "horas_jugadas": 198.2
+        },
+        {
+          "texto_original": "I've put hundreds of hours in and I'll put hundreds more",
+          "texto_procesado": "put hundred hour put hundred",
+          "votado_positivo": true,
+          "horas_jugadas": 244.4
+        },
+        {
+          "texto_original": "Game of the decade. 700 hours across 3 platforms, still not bored.",
+          "texto_procesado": "decade hour across platform still bored",
+          "votado_positivo": true,
+          "horas_jugadas": 100.5
+        }
+      ]
+    }
+  ],
+  "labels": [
+    4,
+    3,
+    0,
+    4,
+    4,
+    5,
+    3,
+    2,
+    3,
+    3,
+    0,
+    5,
+    3,
+    4,
+    2,
+    1,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    0,
+    5,
+    3,
+    3,
+    2,
+    1,
+    3,
+    3,
+    1,
+    3,
+    5,
+    3,
+    2,
+    2,
+    4,
+    4,
+    2,
+    3,
+    1,
+    3,
+    3,
+    4,
+    2,
+    2,
+    2,
+    1,
+    3,
+    5,
+    4,
+    5,
+    2,
+    1,
+    3,
+    4,
+    1,
+    4,
+    0,
+    2,
+    5,
+    4,
+    5,
+    3,
+    1,
+    4,
+    1,
+    3,
+    4,
+    3,
+    3,
+    1,
+    3,
+    1,
+    3,
+    1,
+    3,
+    1,
+    3,
+    3,
+    3,
+    1,
+    5,
+    0,
+    3,
+    5,
+    3,
+    5,
+    2,
+    3,
+    3,
+    4,
+    3,
+    0,
+    3,
+    4,
+    1,
+    3,
+    3,
+    1,
+    4,
+    0,
+    4,
+    3,
+    5,
+    2,
+    2,
+    2,
+    4,
+    2,
+    5,
+    2,
+    1,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    1,
+    0,
+    3,
+    0,
+    3,
+    4,
+    0,
+    3,
+    2,
+    3,
+    3,
+    4,
+    4,
+    3,
+    2,
+    2,
+    3,
+    4,
+    3,
+    3,
+    0,
+    1,
+    1,
+    4,
+    3,
+    3,
+    3,
+    5,
+    0,
+    4,
+    0,
+    3,
+    5,
+    4,
+    3,
+    5,
+    1,
+    1,
+    5,
+    5,
+    3,
+    3,
+    5,
+    4,
+    3,
+    3,
+    0,
+    4,
+    5,
+    2,
+    3,
+    4,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    2,
+    4,
+    0,
+    4,
+    1,
+    5,
+    1,
+    3,
+    5,
+    2,
+    3,
+    3,
+    0,
+    3,
+    4,
+    4,
+    3,
+    4,
+    2,
+    5,
+    4,
+    2,
+    2,
+    1,
+    5,
+    3,
+    4,
+    3,
+    3,
+    0,
+    5,
+    3,
+    3,
+    1,
+    1,
+    3,
+    0,
+    0,
+    3,
+    3,
+    1,
+    3,
+    2,
+    3,
+    2,
+    3,
+    3,
+    2,
+    3,
+    2,
+    1,
+    0,
+    4,
+    5,
+    5,
+    3,
+    3,
+    1,
+    2,
+    3,
+    5,
+    0,
+    5,
+    1,
+    3,
+    0,
+    5,
+    3,
+    0,
+    2,
+    5,
+    3,
+    4,
+    3,
+    3,
+    3,
+    2,
+    5,
+    3,
+    0,
+    4,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    1,
+    3,
+    3,
+    2,
+    3,
+    4,
+    1,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    5,
+    3,
+    5,
+    0,
+    2,
+    3,
+    0,
+    1,
+    4,
+    3,
+    1,
+    3,
+    3,
+    3,
+    2,
+    2,
+    3,
+    2,
+    5,
+    0,
+    3,
+    0,
+    0,
+    2,
+    3,
+    5,
+    3,
+    3,
+    3,
+    5,
+    1,
+    2,
+    3,
+    2,
+    3,
+    3,
+    2,
+    1,
+    3,
+    3,
+    2,
+    3,
+    2,
+    5,
+    4,
+    4,
+    3,
+    5,
+    1,
+    2,
+    2,
+    0,
+    3,
+    0,
+    4,
+    4,
+    3,
+    4,
+    2,
+    4,
+    5,
+    3,
+    1,
+    3,
+    4,
+    3,
+    5,
+    3,
+    0,
+    5,
+    3,
+    2,
+    4,
+    2,
+    0,
+    2,
+    3,
+    3,
+    3,
+    1,
+    0,
+    3,
+    5,
+    3,
+    2,
+    4,
+    1,
+    0,
+    4,
+    3,
+    3,
+    1,
+    3,
+    2,
+    1,
+    3,
+    3,
+    0,
+    3,
+    1,
+    5,
+    3,
+    1,
+    3,
+    3,
+    2,
+    0,
+    5,
+    3,
+    5,
+    3,
+    1,
+    4,
+    5,
+    2,
+    3,
+    3,
+    3,
+    2,
+    2,
+    3,
+    3,
+    4,
+    0,
+    0,
+    4,
+    4,
+    2,
+    0,
+    4,
+    1,
+    2,
+    0
+  ]
+}

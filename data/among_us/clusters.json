@@ -1,0 +1,811 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 53,
+      "porcentaje": 18.73,
+      "palabras_clave": [
+        {
+          "palabra": "best",
+          "score": 0.05955452732174866
+        },
+        {
+          "palabra": "sussy",
+          "score": 0.05784784185953767
+        },
+        {
+          "palabra": "sus",
+          "score": 0.05631456595066785
+        },
+        {
+          "palabra": "imposter",
+          "score": 0.050320802268409195
+        },
+        {
+          "palabra": "among",
+          "score": 0.04654974567242108
+        },
+        {
+          "palabra": "good",
+          "score": 0.04340526264747918
+        },
+        {
+          "palabra": "amogus",
+          "score": 0.04285222207516039
+        },
+        {
+          "palabra": "tuff",
+          "score": 0.03532662995101478
+        },
+        {
+          "palabra": "baka",
+          "score": 0.032791319019425266
+        },
+        {
+          "palabra": "fuck",
+          "score": 0.032209561909180146
+        },
+        {
+          "palabra": "still",
+          "score": 0.030740048344486785
+        },
+        {
+          "palabra": "big",
+          "score": 0.030416785034181965
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "just alr ngl lowkey mid",
+          "texto_procesado": "alr ngl lowkey mid",
+          "votado_positivo": true,
+          "horas_jugadas": 11.9
+        },
+        {
+          "texto_original": "[i] kinda sus [/i] [spoiler]ඞ[/spoiler]",
+          "texto_procesado": "kinda sus spoiler spoiler",
+          "votado_positivo": true,
+          "horas_jugadas": 25.2
+        },
+        {
+          "texto_original": "find sus red was very sus",
+          "texto_procesado": "find sus red sus",
+          "votado_positivo": true,
+          "horas_jugadas": 20.5
+        },
+        {
+          "texto_original": "no sex,but still good",
+          "texto_procesado": "sex still good",
+          "votado_positivo": true,
+          "horas_jugadas": 10.6
+        },
+        {
+          "texto_original": "epic game... dont trust anyone",
+          "texto_procesado": "epic dont trust anyone",
+          "votado_positivo": true,
+          "horas_jugadas": 7.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 57,
+      "porcentaje": 20.14,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.2236416565500156
+        },
+        {
+          "palabra": "love",
+          "score": 0.06245951770524759
+        },
+        {
+          "palabra": "friend",
+          "score": 0.05710205514019294
+        },
+        {
+          "palabra": "great",
+          "score": 0.056712491411274796
+        },
+        {
+          "palabra": "fun friend",
+          "score": 0.04654142156582076
+        },
+        {
+          "palabra": "good",
+          "score": 0.038376178008438906
+        },
+        {
+          "palabra": "awesome",
+          "score": 0.03638883244862789
+        },
+        {
+          "palabra": "people",
+          "score": 0.03538298546229272
+        },
+        {
+          "palabra": "game",
+          "score": 0.03375844449497313
+        },
+        {
+          "palabra": "even",
+          "score": 0.03304235353977496
+        },
+        {
+          "palabra": "still",
+          "score": 0.02932080089214565
+        },
+        {
+          "palabra": "still fun",
+          "score": 0.028663915520270984
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Awesome, one of my coolest games.",
+          "texto_procesado": "awesome coolest game",
+          "votado_positivo": true,
+          "horas_jugadas": 17.0
+        },
+        {
+          "texto_original": "yes it fun and a mysterious game",
+          "texto_procesado": "yes fun mysterious",
+          "votado_positivo": true,
+          "horas_jugadas": 9.2
+        },
+        {
+          "texto_original": "its fun but i wish there was a vc ingame",
+          "texto_procesado": "fun wish vc ingame",
+          "votado_positivo": true,
+          "horas_jugadas": 15.5
+        },
+        {
+          "texto_original": "fun if you have good lobby\r\n",
+          "texto_procesado": "fun good lobby",
+          "votado_positivo": true,
+          "horas_jugadas": 8.2
+        },
+        {
+          "texto_original": "so much fun. i love playing this with my mates",
+          "texto_procesado": "much fun love mate",
+          "votado_positivo": true,
+          "horas_jugadas": 9.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 41,
+      "porcentaje": 14.49,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.07054568851667387
+        },
+        {
+          "palabra": "friend",
+          "score": 0.05918900327949471
+        },
+        {
+          "palabra": "server",
+          "score": 0.05087432581141076
+        },
+        {
+          "palabra": "great",
+          "score": 0.050153718338562345
+        },
+        {
+          "palabra": "good",
+          "score": 0.03949632403890431
+        },
+        {
+          "palabra": "even",
+          "score": 0.03934310731512987
+        },
+        {
+          "palabra": "game",
+          "score": 0.03808440875213787
+        },
+        {
+          "palabra": "screen",
+          "score": 0.03796982357401462
+        },
+        {
+          "palabra": "online",
+          "score": 0.03784266211352583
+        },
+        {
+          "palabra": "multiplayer",
+          "score": 0.03503343261507764
+        },
+        {
+          "palabra": "hour",
+          "score": 0.033105932518939916
+        },
+        {
+          "palabra": "still",
+          "score": 0.0320833554830488
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Among Us is just fun, stealth, imposterish fun! Who's the imposter? The rating out of 10 depends on the server, or server owner. Overall for the games idea (and fun) 9.79/10. Not 10/10 because of bugs and stuff. I recommmend!",
+          "texto_procesado": "among fun stealth imposterish fun imposter rating depends server server owner overall game idea fun bug stuff recommmend",
+          "votado_positivo": true,
+          "horas_jugadas": 5.3
+        },
+        {
+          "texto_original": "Fix your goddamn servers! I can't log into my account for 2 months.",
+          "texto_procesado": "fix goddamn server log account month",
+          "votado_positivo": false,
+          "horas_jugadas": 14.3
+        },
+        {
+          "texto_original": "Still a mostly great game after 5 years of not playing. New roles have been added, making gameplay more diverse, and the Hide and Seek game mode is fun and short, so it's easy to find matches. A few new bugs have appeared, like the black screen that prevents you from playing, but other than that, it's still a great game!",
+          "texto_procesado": "still mostly great year new role added making gameplay diverse hide seek mode fun short easy find match new bug appeared black screen prevents still great",
+          "votado_positivo": true,
+          "horas_jugadas": 101.1
+        },
+        {
+          "texto_original": "It is a very fun multiplayer game. Good to play with friends.",
+          "texto_procesado": "fun multiplayer good friend",
+          "votado_positivo": true,
+          "horas_jugadas": 5.9
+        },
+        {
+          "texto_original": "really good game, kind community",
+          "texto_procesado": "good kind community",
+          "votado_positivo": true,
+          "horas_jugadas": 36.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 47,
+      "porcentaje": 16.61,
+      "palabras_clave": [
+        {
+          "palabra": "among",
+          "score": 0.06822737250260084
+        },
+        {
+          "palabra": "fun",
+          "score": 0.05150639236322754
+        },
+        {
+          "palabra": "good",
+          "score": 0.04990433631369457
+        },
+        {
+          "palabra": "friend",
+          "score": 0.048347372640026094
+        },
+        {
+          "palabra": "people",
+          "score": 0.04693236042906994
+        },
+        {
+          "palabra": "much",
+          "score": 0.03616381547657633
+        },
+        {
+          "palabra": "imposter",
+          "score": 0.03580765914955824
+        },
+        {
+          "palabra": "say",
+          "score": 0.03208872382646777
+        },
+        {
+          "palabra": "simple",
+          "score": 0.03202607614831597
+        },
+        {
+          "palabra": "know",
+          "score": 0.031453558081662954
+        },
+        {
+          "palabra": "fun friend",
+          "score": 0.031257883362339034
+        },
+        {
+          "palabra": "still",
+          "score": 0.03104231265564344
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "i highly recommend this game, theres just one feature that defeats it for me. the vote to kick system. this is because with how people are playing, either in the room or on a voice call, you cant possibly win as impostor in randoms games as the moment you kill one of the partied players, the rest of them can; A, rat you out, or B, vote to kick you as soon as they know and their group is big enough",
+          "texto_procesado": "highly recommend there feature defeat vote kick system people either room voice call cant possibly win impostor randoms game moment kill partied player rest rat vote kick soon know group big enough",
+          "votado_positivo": true,
+          "horas_jugadas": 24.5
+        },
+        {
+          "texto_original": "This game is ass.\r\nThe game is so rage maxing it causes me to scream racial slurs at the people I play with.\r\nOther than that I enjoy being railed by the 2 imposters even though it essentially says \"Its me\" on their forehead and the other crewmates watch people die and ignore it.\r\nAll in All reccomended.",
+          "texto_procesado": "as rage maxing cause scream racial slur people enjoy railed imposter even though essentially say forehead crewmates watch people die ignore reccomended",
+          "votado_positivo": true,
+          "horas_jugadas": 35.1
+        },
+        {
+          "texto_original": "as a person who has lots of sex all the time, i can say that this game is 100% accurate to having sex with sexy women. like i do. everyday. this game did not make me horny however. i am not gay. i just have too much sex with real women to spend more than 15 minutes in this game. on the other hand i would recommend this game to people who do not have sex (unlike me because i have lots of sex with women a lot) as there is a naked woman in it and she is naked. she kinda looks like one of my many girlfriends who i have sex with a lot. i have lots of sex. i also an very handsome and women ALWAYS want to have sex with me because i am very muscular and handsome and very good at video games. all my girlfriends say im very good at sex and playing video games and being handsome. one of my girlfriends asked me to have sex with her but i told her i was playing a sex game instead so she started crying and became a lesbian and killed herself because i did not have sex with her. i have sex with women. not men. i am not gay. i am very cool and handsome so girls always have sex with me because i am very cool and sexy. my penis is very big. all my girlfriends like my penis because it is very big and i am very good at sex with my women. every woman ive had sex with is very sexy and so am i. i have lots of sex. i am also very handsome and sexy and i have lots of sex.",
+          "texto_procesado": "person lot sex time say accurate sex sexy woman everyday make horny however gay much sex real woman spend minute hand recommend people sex unlike lot sex woman lot naked woman naked kinda look many girlfriend sex lot lot sex also handsome woman always want sex muscular handsome good video game girlfriend say im good sex video game handsome girlfriend asked sex told sex instead started cry became lesbian killed sex sex woman men gay cool handsome girl always sex cool sexy penis big girlfriend penis big good sex woman every woman ive sex sexy lot sex also handsome sexy lot sex",
+          "votado_positivo": true,
+          "horas_jugadas": 13.3
+        },
+        {
+          "texto_original": "I think we all liked Among Us at one point, but even now 5 years later from 2020 I still enjoy it. I don't play it much on PC anymore, but I'm glad to still have access via PC.",
+          "texto_procesado": "think liked among point even year later still enjoy much pc anymore glad still access via pc",
+          "votado_positivo": true,
+          "horas_jugadas": 33.5
+        },
+        {
+          "texto_original": "its fun starts to get repetitive so not too addicting. but the game is dead so everyone on it as toxic the only players are retarted 9 year or 20 yr olds in mommy's basement plz help revive it\r\n",
+          "texto_procesado": "fun start repetitive addicting dead everyone toxic player retarted year yr old mommy basement plz help revive",
+          "votado_positivo": true,
+          "horas_jugadas": 35.6
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 30,
+      "porcentaje": 10.6,
+      "palabras_clave": [
+        {
+          "palabra": "reason",
+          "score": 0.06498879362838719
+        },
+        {
+          "palabra": "im",
+          "score": 0.06328538052113325
+        },
+        {
+          "palabra": "time",
+          "score": 0.05035141596943202
+        },
+        {
+          "palabra": "cant",
+          "score": 0.047645857180477
+        },
+        {
+          "palabra": "wont",
+          "score": 0.045137458105109524
+        },
+        {
+          "palabra": "guy",
+          "score": 0.043749192486656194
+        },
+        {
+          "palabra": "kinda",
+          "score": 0.04355043249497991
+        },
+        {
+          "palabra": "kick",
+          "score": 0.04265839814796787
+        },
+        {
+          "palabra": "lobby",
+          "score": 0.04028354749018449
+        },
+        {
+          "palabra": "account",
+          "score": 0.03652657601050306
+        },
+        {
+          "palabra": "still",
+          "score": 0.03505241005468791
+        },
+        {
+          "palabra": "kicked",
+          "score": 0.03368434910808696
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "its kinda stinky. i try to play, but i cant. edit, figured out why but it still dont work. :L",
+          "texto_procesado": "kinda stinky try cant edit figured still dont work",
+          "votado_positivo": false,
+          "horas_jugadas": 27.8
+        },
+        {
+          "texto_original": "IN MY 10005 YEARS OF TEACHING I HAVE NEVER SEEN ANY PEOPLE MORE BRAINDEAD THAN PUBLIC AMONGUS LOBBIES",
+          "texto_procesado": "year teaching never seen people braindead public amongus lobby",
+          "votado_positivo": false,
+          "horas_jugadas": 28.1
+        },
+        {
+          "texto_original": "got dissconect multible times and said i couldnt play for 5 to 10 min 1/10 do not recamend\r\n",
+          "texto_procesado": "dissconect multible time said couldnt min recamend",
+          "votado_positivo": false,
+          "horas_jugadas": 10.1
+        },
+        {
+          "texto_original": "i cant log in into my account it keeps logging me out",
+          "texto_procesado": "cant log account keep logging",
+          "votado_positivo": false,
+          "horas_jugadas": 12.9
+        },
+        {
+          "texto_original": "for some reason it wont allow me to play the game i uninstalled the game and downloaded back and it wont and i have really strong PC",
+          "texto_procesado": "reason wont allow uninstalled downloaded back wont strong pc",
+          "votado_positivo": false,
+          "horas_jugadas": 24.1
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 55,
+      "porcentaje": 19.43,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.08568090670959264
+        },
+        {
+          "palabra": "among",
+          "score": 0.05388624759778987
+        },
+        {
+          "palabra": "friend",
+          "score": 0.04066573756994691
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.03959269573222491
+        },
+        {
+          "palabra": "imposter",
+          "score": 0.03681558377812464
+        },
+        {
+          "palabra": "peak",
+          "score": 0.036453900419857674
+        },
+        {
+          "palabra": "still",
+          "score": 0.033334208520146756
+        },
+        {
+          "palabra": "friendship",
+          "score": 0.0283724878292295
+        },
+        {
+          "palabra": "okay",
+          "score": 0.027768559988199847
+        },
+        {
+          "palabra": "funny",
+          "score": 0.027194332151567083
+        },
+        {
+          "palabra": "cool",
+          "score": 0.02620113756280058
+        },
+        {
+          "palabra": "day",
+          "score": 0.026040449161621904
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "no one can beat me when im the imposter so good game",
+          "texto_procesado": "beat im imposter good",
+          "votado_positivo": true,
+          "horas_jugadas": 25.7
+        },
+        {
+          "texto_original": "this is a really good game! with custom mods and modes",
+          "texto_procesado": "good custom mod mode",
+          "votado_positivo": true,
+          "horas_jugadas": 17.8
+        },
+        {
+          "texto_original": "I have no idea how to get past the tutorial, but hey",
+          "texto_procesado": "idea past tutorial hey",
+          "votado_positivo": true,
+          "horas_jugadas": 15.7
+        },
+        {
+          "texto_original": "I wouldnt describe it its just among us but PC",
+          "texto_procesado": "wouldnt describe among pc",
+          "votado_positivo": true,
+          "horas_jugadas": 16.1
+        },
+        {
+          "texto_original": "get stabbed by my wife while she was laughing. 10/10",
+          "texto_procesado": "stabbed wife laughing",
+          "votado_positivo": true,
+          "horas_jugadas": 23.2
+        }
+      ]
+    }
+  ],
+  "labels": [
+    1,
+    0,
+    3,
+    5,
+    0,
+    1,
+    5,
+    3,
+    2,
+    1,
+    0,
+    2,
+    5,
+    2,
+    0,
+    0,
+    3,
+    0,
+    3,
+    4,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    4,
+    1,
+    0,
+    5,
+    2,
+    1,
+    1,
+    5,
+    2,
+    2,
+    3,
+    5,
+    4,
+    0,
+    4,
+    3,
+    0,
+    3,
+    2,
+    4,
+    0,
+    4,
+    5,
+    1,
+    5,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    5,
+    0,
+    2,
+    5,
+    1,
+    1,
+    2,
+    5,
+    1,
+    3,
+    5,
+    1,
+    4,
+    1,
+    1,
+    3,
+    3,
+    5,
+    0,
+    2,
+    0,
+    0,
+    5,
+    1,
+    2,
+    3,
+    2,
+    3,
+    5,
+    5,
+    3,
+    0,
+    2,
+    0,
+    1,
+    2,
+    0,
+    4,
+    4,
+    2,
+    3,
+    5,
+    1,
+    2,
+    1,
+    0,
+    3,
+    0,
+    4,
+    5,
+    2,
+    5,
+    3,
+    1,
+    0,
+    5,
+    4,
+    1,
+    5,
+    5,
+    1,
+    1,
+    5,
+    1,
+    3,
+    2,
+    3,
+    1,
+    2,
+    5,
+    5,
+    5,
+    3,
+    1,
+    1,
+    4,
+    2,
+    0,
+    0,
+    4,
+    0,
+    4,
+    2,
+    1,
+    3,
+    2,
+    5,
+    3,
+    2,
+    3,
+    3,
+    5,
+    1,
+    3,
+    4,
+    2,
+    1,
+    3,
+    1,
+    5,
+    5,
+    4,
+    3,
+    3,
+    1,
+    3,
+    4,
+    5,
+    0,
+    1,
+    2,
+    1,
+    0,
+    3,
+    1,
+    2,
+    2,
+    0,
+    0,
+    1,
+    4,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    3,
+    4,
+    5,
+    5,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0,
+    5,
+    0,
+    1,
+    1,
+    1,
+    5,
+    3,
+    4,
+    1,
+    0,
+    0,
+    1,
+    2,
+    4,
+    5,
+    5,
+    3,
+    1,
+    5,
+    5,
+    2,
+    0,
+    4,
+    4,
+    4,
+    5,
+    3,
+    2,
+    0,
+    5,
+    5,
+    1,
+    3,
+    0,
+    2,
+    1,
+    3,
+    1,
+    2,
+    5,
+    1,
+    1,
+    5,
+    4,
+    3,
+    1,
+    0,
+    2,
+    3,
+    3,
+    4,
+    0,
+    4,
+    0,
+    3,
+    2,
+    0,
+    3,
+    1,
+    5,
+    5,
+    4,
+    5,
+    5,
+    5,
+    5,
+    4,
+    1,
+    5,
+    5,
+    5,
+    3,
+    2,
+    0,
+    3,
+    5,
+    3,
+    2,
+    5,
+    0,
+    1,
+    3,
+    1,
+    0,
+    1,
+    3
+  ]
+}

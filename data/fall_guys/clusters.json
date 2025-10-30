@@ -1,0 +1,888 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 75,
+      "porcentaje": 20.83,
+      "palabras_clave": [
+        {
+          "palabra": "money",
+          "score": 0.050866473929201544
+        },
+        {
+          "palabra": "fall",
+          "score": 0.04481540372846307
+        },
+        {
+          "palabra": "fun",
+          "score": 0.042401261315973604
+        },
+        {
+          "palabra": "fall guy",
+          "score": 0.039677398153933834
+        },
+        {
+          "palabra": "guy",
+          "score": 0.03910654875588073
+        },
+        {
+          "palabra": "server",
+          "score": 0.03616504721784386
+        },
+        {
+          "palabra": "game",
+          "score": 0.035870916954461825
+        },
+        {
+          "palabra": "free",
+          "score": 0.03402469645712744
+        },
+        {
+          "palabra": "player",
+          "score": 0.031047600673581515
+        },
+        {
+          "palabra": "level",
+          "score": 0.02897880598465316
+        },
+        {
+          "palabra": "back",
+          "score": 0.028963940179206008
+        },
+        {
+          "palabra": "epic",
+          "score": 0.0274969844520403
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Honestly cannot recommend this game anymore. When I first bought this game (yeah I bought it before epic released it for free :v) I truly enjoyed the game since it had a bunch of people playing it, fairly good servers and the crown as a currency system felt extremely rewarding. \r\n\r\nBut after what I like to call the Epic incident it's just not the same; servers seem to fall down quite often (yeah, I laughed when writing that), currency for cosmetics actually costing real money, and not that many people plays this game anymore; matches seem to only have 5 real players per match and 28 bots.\r\n\r\nP.D\r\nIf you feel like downloading the game after reading this feel free to do so... it is free now after all",
+          "texto_procesado": "honestly recommend anymore first bought yeah bought epic released free truly enjoyed since bunch people fairly good server crown currency system felt extremely rewarding call epic incident server seem fall quite often yeah laughed writing currency cosmetic actually costing real money many people play anymore match seem real player per match bot feel downloading reading feel free free",
+          "votado_positivo": false,
+          "horas_jugadas": 112.9
+        },
+        {
+          "texto_original": "[h1]Fall Guys – Chaos, Color, and Competition[/h1]\n\n[h2]Rating: ★★★★☆[/h2]\n\n[i]Fall Guys is a joyful descent into mayhem — a battle royale unlike any other. With its physics-based gameplay, charming visuals, and unpredictable matches, it delivers a fresh spin on competitive multiplayer.[/i]\n\nDeveloped by Mediatonic, Fall Guys takes the core idea of survival and dresses it in a candy-colored game show format. Whether you’re dodging fruit on a treadmill or scrambling up a slime-covered hill, every round brings both laughter and frustration — in the best way possible.\n\n[hr]\n\n[h2]Gameplay[/h2]\n\nAt its heart, Fall Guys is a competitive party game where 60 players compete in a series of mini-games until one winner remains. It blends simple controls with unpredictable physics, creating chaos that is both hilarious and infuriating.\n\n• Dozens of uniquely themed levels  \n• Game types include races, survival, team games, and finals  \n• Responsive controls, but physics keep things interesting  \n• Cross-platform play with seamless matchmaking  \n\nWhile easy to learn, winning consistently takes practice, timing, and a bit of luck.\n\n[hr]\n\n[h2]Customization & Progression[/h2]\n\n• Earn Kudos and Crowns to unlock costumes and emotes  \n• Regular battle passes with themed rewards  \n• Collaboration skins with other franchises (Sonic, Doom, etc.)  \n• Custom lobbies and creative mode for custom maps  \n\nYour bean can look however you want — from a cheeseburger to a samurai.\n\n[hr]\n\n[h2]Visuals & Audio[/h2]\n\n• Bright, vibrant color palette  \n• Playful, toy-like aesthetic  \n• Cartoonish sound effects and a catchy soundtrack  \n• Whimsical design that appeals to all ages  \n\nFall Guys’ look perfectly matches its silly, lighthearted gameplay.\n\n[hr]\n\n[h2]Longevity & Updates[/h2]\n\n• Regular seasonal content and theme changes  \n• Frequent addition of new maps and modes  \n• Creative mode lets players design and share their own levels  \n• Occasional bugs and matchmaking hiccups, but generally polished  \n\nThe game has improved significantly since launch, especially with Epic Games backing.\n\n[hr]\n\n[h2]Conclusion[/h2]\n\n[b]Pros:[/b]  \n✔ Fun and accessible gameplay for all ages  \n✔ Strong replayability with short matches  \n✔ Excellent customization and cosmetic variety  \n✔ Regular content updates and creative tools\n\n[b]Cons:[/b]  \n✘ Some rounds can feel unbalanced  \n✘ Physics can lead to unfair eliminations  \n✘ Reliance on RNG in later stages may frustrate competitive players\n\n[b]Summary:[/b]  \nFall Guys offers an experience few games can match: chaotic fun that’s just as enjoyable to lose as it is to win. It doesn’t take itself seriously — and that’s its greatest strength. Whether you're jumping in solo or with friends, it's a wildly entertaining ride worth taking.",
+          "texto_procesado": "fall guy chaos color competition rating fall guy joyful descent mayhem battle royale unlike physic based gameplay charming visuals unpredictable match delivers fresh spin competitive multiplayer developed mediatonic fall guy take core idea survival dress candy colored show format whether dodging fruit treadmill scrambling slime covered hill every round brings laughter frustration best way possible hr gameplay heart fall guy competitive party player compete series mini game winner remains blend simple control unpredictable physic creating chaos hilarious infuriating dozen uniquely themed level type include race survival team game final responsive control physic keep thing interesting cross platform seamless matchmaking easy learn winning consistently take practice timing bit luck hr customization progression earn kudos crown unlock costume emotes regular battle pass themed reward collaboration skin franchise sonic doom etc custom lobby creative mode custom map bean look however want cheeseburger samurai hr visuals audio bright vibrant color palette playful toy aesthetic cartoonish sound effect catchy soundtrack whimsical design appeal age fall guy look perfectly match silly lighthearted gameplay hr longevity update regular seasonal content theme change frequent addition new map mode creative mode let player design share level occasional bug matchmaking hiccup generally polished improved significantly since launch especially epic game backing hr conclusion pro fun accessible gameplay age strong replayability short match excellent customization cosmetic variety regular content update creative tool con round feel unbalanced physic lead unfair elimination reliance rng later stage may frustrate competitive player summary fall guy offer experience game match chaotic fun enjoyable lose win take seriously greatest strength whether jumping solo friend wildly entertaining ride worth taking",
+          "votado_positivo": true,
+          "horas_jugadas": 312.4
+        },
+        {
+          "texto_original": "⭐⭐⭐⭐☆ (4/5)\n\nFall Guys: Ultimate Knockout is a chaotic, colorful, and endlessly entertaining battle royale party game developed by Mediatonic. First released in 2020, it took the gaming world by storm with its lighthearted take on competitive multiplayer — replacing bullets and grimness with bouncy bean-people, absurd obstacle courses, and slapstick physics.\n\n🎮 Gameplay\n\nAt its core, Fall Guys pits up to 60 players against each other in a series of mini-games, racing, dodging, grabbing, and tumbling their way to a crown. Each round eliminates a portion of players until one remains victorious. The mini-games include races, team-based challenges, memory games, and pure chaos like Slime Climb and Hex-A-Gone.\n\nThe controls are simple — run, jump, dive, grab — making it easy to pick up and play. But winning? That’s another story. The unpredictable physics and crowds of wobbly players make every round feel like a mix of strategy, luck, and hilarious failure.\n\n🎨 Visuals & Style\n\nFall Guys thrives on its charming aesthetic. The candy-colored levels, jellybean-like characters, and ever-expanding wardrobe of costumes (from hot dogs to dinosaurs to pop culture collabs) give the game a distinct identity. The UI is slick, and the stages are bright and memorable.\n\n 🔈 Sound Design\n\nThe soundtrack is bubbly and energetic, complementing the fast-paced fun of each round. Sound effects — the thuds, bounces, and squeals of beans colliding — add to the comedy, making every misstep feel funny rather than frustrating.\n\n🛍️ Live Service Model\n\nOriginally a premium title, Fall Guys has since gone free-to-play and adopted a seasonal model with battle passes and rotating events. It regularly introduces new levels, collaborations (like Sonic, Doom, and Among Us skins), and game modes, keeping things fresh for returning players.\n\n✅ Pros:\n\n✔️ Easy to play, hard to master\n✔️ Hilarious chaos in every round\n✔️ Frequent updates and themed events\n✔️ Great for short sessions or long binges\n✔️ Fun with friends or solo\n\n❌ Cons:\n\n❌ Some rounds feel unbalanced or luck-based\n❌ Can get repetitive without friends\n❌ Occasional matchmaking or server hiccups\n❌ In-game purchases and cosmetics can be overwhelming\n\nFinal Verdict\n\nFall Guys is proof that battle royales don’t need guns or grit to be exciting. It blends skill and silliness in a way that few games manage, and its slapstick multiplayer mayhem is just as fun to watch as it is to play. Whether you’re chasing a crown or just embracing the chaos, it’s a joyful ride from start to finish.\n\n👑 4/5 — Silly, fun, and totally addictive — a battle royale for everyone.\n",
+          "texto_procesado": "fall guy ultimate knockout chaotic colorful endlessly entertaining battle royale party developed mediatonic first released took gaming world storm lighthearted take competitive multiplayer replacing bullet grimness bouncy bean people absurd obstacle course slapstick physic gameplay core fall guy pit player series mini game racing dodging grabbing tumbling way crown round eliminates portion player remains victorious mini game include race team based challenge memory game pure chaos slime climb hex gone control simple run jump dive grab making easy pick winning another story unpredictable physic crowd wobbly player make every round feel mix strategy luck hilarious failure visuals style fall guy thrives charming aesthetic candy colored level jellybean character ever expanding wardrobe costume hot dog dinosaur pop culture collabs give distinct identity ui slick stage bright memorable sound design soundtrack bubbly energetic complementing fast paced fun round sound effect thud bounce squeal bean colliding add comedy making every misstep feel funny rather frustrating live service model originally premium title fall guy since gone free adopted seasonal model battle pass rotating event regularly introduces new level collaboration sonic doom among skin mode keeping thing fresh returning player pro easy hard master hilarious chaos every round frequent update themed event great short session long binge fun friend solo con round feel unbalanced luck based repetitive without friend occasional matchmaking server hiccup purchase cosmetic overwhelming final verdict fall guy proof battle royales need gun grit exciting blend skill silliness way game manage slapstick multiplayer mayhem fun watch whether chasing crown embracing chaos joyful ride start finish silly fun totally addictive battle royale everyone",
+          "votado_positivo": true,
+          "horas_jugadas": 60.7
+        },
+        {
+          "texto_original": "[quote] ENG / RUS [/quote]\n\n[h1] \"ДЕТИШКИ ТОЖЕ ИГРАТЬ ХОТЯТ\" - @xatab [/h1]\n\nFall Guys: Ultimate Knockout — это многопользовательская игра в жанре «королевская битва», которая вышла на рынок в 2020 году и с тех пор привлекла внушительное количество игроков благодаря своему яркому и необычному стилю. Однако, несмотря на всю её милоту и веселость, оценивать игру можно лишь как «хорошо», а не «отлично», и на это есть несколько причин.\n\nПервое, что бросается в глаза: в самой игре не хватает четкой системы мотивации. Наград для игроков крайне мало, а если вы не готовы донатить, то обречены бегать с однотипными и простенькими цветами и украшениями. Очков продвижения также дают не так уж много, и это может вызывать ощущение, что все усилия тратятся зря. Более того, в рамках дефолтных режимов вы будете постоянно встречать одни и те же карты, что после первых часов игры сильно приедается. А порой победить почти в любом режиме становится невозможным не из-за нехватки навыков, а из-за того, что игра по каким-то причинам заспавнила вас в конце очереди. Если ваши соперники вдруг не попались на удивление необразованными, шансы войти в топ-50% в первых раундах могут оказаться мизерными (лично меня особенно бесят дауны, которые в конце испытания, когда к вам подступает розовая слизь \"понтуются\", оставшись последними перед финишной чертой, из-за чего раунд растягивается на излишние пол-минуты).\n\nНесмотря на эти недостатки, стоит отметить, что разработчики стараются поддерживать игру на плаву. Обновления выходят, и многие элементы косметики, предлагаемые в магазине, дарят игрокам больше возможностей для самовыражения. Однако цена в 700+ рублей за игру (лицензионный ключ на ggsell, например) может отпугнуть часть аудитории, хотя она доступна бесплатно в Epic Store. [b] Обратите внимание, что если вы решите купить лицензию в Steam, то изменить никнейм будет невозможно — это может быть существенным неудобством для некоторых игроков. [/b]\n\nТем не менее, если вы готовы потратить время на освоение механик и не сильно страдаете от стресса, то Fall Guys может оказаться именно тем, что вам нужно. Яркая и детская атмосфера игры создаёт ощущение легкости и радости, что делает её привлекательной для молодой аудитории. И даже если кто-то считает, что такой жанр может быстро надоесть, стоит помнить, что игры, подобные Fall Guys, способны удерживать интерес за счёт различных обновлений и постоянного взаимодействия с сообществом.\n\nВ конечном итоге, Fall Guys — это веселая и красочная баталия, которая может подарить много положительных эмоций, особенно в компании друзей. Однако имейте в виду, что игра не лишена своих недочетов, о которых стоит знать перед тем, как погружаться в яркий мир бобовых персонажей.\n\n[h1] \"KIDS WANT TO PLAY TOO\" - @xatab [/h1]\n\nFall Guys: Ultimate Knockout is a multiplayer battle royale game that entered the market in 2020 and has since attracted an impressive number of players due to its vibrant and unusual style. However, despite all its sweetness and gaiety, the game can only be rated as \"good\" rather than \"excellent\", and there are several reasons for this.\n\nThe first thing that catches your eye is that the game itself lacks a clear motivation system. There are very few rewards for players, and if you are not ready to donate, you are doomed to run around with the same type and simple flowers and decorations. There aren't many promotion points either, and it can make you feel like all your efforts are being wasted. Moreover, within the default modes, you will constantly encounter the same cards, which is very annoying after the first hours of the game. And sometimes it becomes impossible to win in almost any mode, not because of a lack of skills, but because the game for some reason overwhelmed you at the end of the queue. Unless your opponents are surprisingly uneducated, the chances of making it into the top 50% in the first rounds may be slim (personally, I'm especially annoyed by the downs, which at the end of the challenge, when pink slime approaches you, they \"show off\", remaining last before the finish line, which is why the round stretches by an unnecessary half-minutes).\n\nDespite these drawbacks, it is worth noting that the developers are trying to keep the game afloat. Updates are coming out, and many of the cosmetics items offered in the store give players more opportunities to express themselves. However, the price is 700+ rubles per game (ggsell license key, for example) it may scare off some of the audience, although it is available for free on the Epic Store. [b] Please note that if you decide to purchase a Steam license, it will be impossible to change your nickname — this may be a significant inconvenience for some players. [/b]\n\nHowever, if you are willing to take the time to master the mechanics and don't suffer much from stress, then Fall Guys may be exactly what you need. The bright and childlike atmosphere of the game creates a sense of lightness and joy, which makes it attractive to a young audience. And even if someone thinks that such a genre can quickly get boring, it's worth remembering that games like Fall Guys are able to keep interest through various updates and constant interaction with the community.\n\nUltimately, Fall Guys is a fun and colorful battle that can bring a lot of positive emotions, especially in the company of friends. However, keep in mind that the game is not without its flaws, which you should be aware of before diving into the vibrant world of bean characters.\n\n[h3] P. S. 2x: Понравился обзор или мой профиль? Скиньте Steam награду на отзыв. Благодаря вашей поддержке я не теряю смысла играть и писать отзывы! / Did you like the review or my profile? Drop a Steam reward for the review. Thanks to your support, I don't lose the point of playing and writing reviews! [/h3]",
+          "texto_procesado": "quote eng ru quote fall guy ultimate knockout ggsell epic store steam fall guy fall guy fall guy kid want fall guy ultimate knockout multiplayer battle royale entered market since attracted impressive number player due vibrant unusual style however despite sweetness gaiety rated good rather excellent several reason first thing catch eye lack clear motivation system reward player ready donate doomed run around type simple flower decoration many promotion point either make feel effort wasted moreover within default mode constantly encounter card annoying first hour sometimes becomes impossible win almost mode lack skill reason overwhelmed end queue unless opponent surprisingly uneducated chance making top first round may slim personally especially annoyed down end challenge pink slime approach show remaining last finish line round stretch unnecessary half minute despite drawback worth noting developer trying keep afloat update coming many cosmetic item offered store give player opportunity express however price ruble per ggsell license key example may scare audience although available free epic store please note decide purchase steam license impossible change nickname may significant inconvenience player however willing take time master mechanic suffer much stress fall guy may exactly need bright childlike atmosphere creates sense lightness joy make attractive young audience even someone think genre quickly boring worth remembering game fall guy able keep interest various update constant interaction community ultimately fall guy fun colorful battle bring lot positive emotion especially company friend however keep mind without flaw aware diving vibrant world bean character steam review profile drop steam reward review thanks support lose point writing review",
+          "votado_positivo": true,
+          "horas_jugadas": 108.8
+        },
+        {
+          "texto_original": "Many governmental bodies around the world create systems for placing labels, along with best-by dates, on our food products. Once these best-by dates pass, these food products have an increased risk of spoilage and causing problems when consumed. However, some products may still be safe to consume after these dates pass, albeit with some degradation in quality and taste. \n\nFall Guys is that one expired soup can in the back of everyone's pantry. Drinking that soup may not kill you, but it will leave a bad taste on your mouth that makes you wonder why you didn't just throw it out. Fall Guys is a very well-known game and product from its novelty in the early 2020s. Over time, many new game modes have come out, along with large catalogs of fashion items and emotes for the players to play with. These new items are generally welcome, which is why I compare Fall Guys to a product that it is still edible.\n\nIn terms of being past its prime, however, Fall Guys has two major problems that make it outright impossible to play: (1) game-breaking connection issues; and (2) a bad monetization model. No matter how fun a game can be, if you can't play the game without getting frequently kicked out, the player will not have fun. These issues are frequent, with disconnects happening both at the start of games and mid-game. It is more likely than not that at least one of my friends in a squad will get disconnected before we finish a game. For those unfamiliar with how Fall Guys works, games consist of about four rounds, which takes about 15 mins. This means that, most of the time, we can't bring a squad into a 15-minute game without getting kicked out. This renders the game frustratingly unplayable in its current state.\n\nFor the monetization model, Fall Guys offers a large selection of fashion items for purchase, but almost all of these items cost premium currency. The accumulation of premium currency without a direct purchase is so slow that I still can't buy a single piece of an outfit, let alone a full outfit, even after 56 hours at the time of this review. On top of that, even if I was able to buy a cute outfit, I wouldn't be able to show it off, because I would get disconnected so often that no one would be able to see it.\n\nThe frequent connection issues are an unforgivable sin and render a game that was once a great time into a waste of time. I can't recommend buying or playing this game in its current state. Take this expired product and throw it in the trash.",
+          "texto_procesado": "many governmental body around world create system placing label along best date food product best date pas food product increased risk spoilage causing problem consumed however product may still safe consume date pas albeit degradation quality taste fall guy expired soup back everyone pantry drinking soup may kill leave bad taste mouth make wonder throw fall guy well known product novelty early time many new mode come along large catalog fashion item emotes player new item generally welcome compare fall guy product still edible term past prime however fall guy two major problem make outright impossible breaking connection issue bad monetization model matter fun without getting frequently kicked fun issue frequent disconnect happening start game mid likely least friend squad disconnected finish unfamiliar fall guy work game consist four round take min mean time bring squad minute without getting kicked render frustratingly unplayable current state monetization model fall guy offer large selection fashion item purchase almost item cost premium currency accumulation premium currency without direct purchase slow still buy single piece outfit let alone full outfit even hour time review top even able buy cute outfit able show disconnected often able see frequent connection issue unforgivable sin render great time waste time recommend buying current state take expired product throw trash",
+          "votado_positivo": false,
+          "horas_jugadas": 56.6
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 21,
+      "porcentaje": 5.83,
+      "palabras_clave": [
+        {
+          "palabra": "long",
+          "score": 0.10484250475831383
+        },
+        {
+          "palabra": "hour",
+          "score": 0.10034361885932584
+        },
+        {
+          "palabra": "short",
+          "score": 0.06298193008423034
+        },
+        {
+          "palabra": "fall guy",
+          "score": 0.05540253386677677
+        },
+        {
+          "palabra": "fun",
+          "score": 0.05450558972783522
+        },
+        {
+          "palabra": "fall",
+          "score": 0.05376619047530812
+        },
+        {
+          "palabra": "guy",
+          "score": 0.05012695416383627
+        },
+        {
+          "palabra": "good",
+          "score": 0.04859007309681904
+        },
+        {
+          "palabra": "friend",
+          "score": 0.04815183374169896
+        },
+        {
+          "palabra": "update",
+          "score": 0.04614078422483208
+        },
+        {
+          "palabra": "quickly",
+          "score": 0.04201989039582619
+        },
+        {
+          "palabra": "session",
+          "score": 0.04096299532065571
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "5.5/10\n\nThe novelty and silliness of Fall Guys rapidly deplete if you play more than an hour of it in one sitting.\n",
+          "texto_procesado": "novelty silliness fall guy rapidly deplete hour sitting",
+          "votado_positivo": true,
+          "horas_jugadas": 55.1
+        },
+        {
+          "texto_original": "Fortnite was The game for so long and I was so bad at it. Then fall guys becomes The game and I was incredible so obviously everyone stopped playing it after a month.",
+          "texto_procesado": "fortnite long bad fall guy becomes incredible obviously everyone stopped month",
+          "votado_positivo": true,
+          "horas_jugadas": 45.1
+        },
+        {
+          "texto_original": "Skins with long necks and or large head should not get advantages!!!",
+          "texto_procesado": "skin long neck large head advantage",
+          "votado_positivo": false,
+          "horas_jugadas": 65.6
+        },
+        {
+          "texto_original": "22 hours of rage and my desk has a hole",
+          "texto_procesado": "hour rage desk hole",
+          "votado_positivo": true,
+          "horas_jugadas": 22.7
+        },
+        {
+          "texto_original": "Funny to play with friends and good content.",
+          "texto_procesado": "funny friend good content",
+          "votado_positivo": true,
+          "horas_jugadas": 5.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 72,
+      "porcentaje": 20.0,
+      "palabras_clave": [
+        {
+          "palabra": "guy",
+          "score": 0.07622817718791071
+        },
+        {
+          "palabra": "fall",
+          "score": 0.0669107467495949
+        },
+        {
+          "palabra": "fall guy",
+          "score": 0.04798895974924034
+        },
+        {
+          "palabra": "bean",
+          "score": 0.04342613825520109
+        },
+        {
+          "palabra": "good",
+          "score": 0.03645352278405585
+        },
+        {
+          "palabra": "steam",
+          "score": 0.030564382940643713
+        },
+        {
+          "palabra": "lil",
+          "score": 0.02716305390891372
+        },
+        {
+          "palabra": "stumble guy",
+          "score": 0.02536614949111241
+        },
+        {
+          "palabra": "stumble",
+          "score": 0.024680897756170377
+        },
+        {
+          "palabra": "poggers",
+          "score": 0.02289838025385164
+        },
+        {
+          "palabra": "man",
+          "score": 0.021109965076467806
+        },
+        {
+          "palabra": "guy fall",
+          "score": 0.020769615326338742
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "my friends keep flicking my bean",
+          "texto_procesado": "friend keep flicking bean",
+          "votado_positivo": true,
+          "horas_jugadas": 32.7
+        },
+        {
+          "texto_original": "the little guy falls a lot 10/10",
+          "texto_procesado": "little guy fall lot",
+          "votado_positivo": true,
+          "horas_jugadas": 78.2
+        },
+        {
+          "texto_original": "I'm truly a Fall Guy",
+          "texto_procesado": "truly fall guy",
+          "votado_positivo": true,
+          "horas_jugadas": 32.6
+        },
+        {
+          "texto_original": "Literally Stumble Guys on PC :)",
+          "texto_procesado": "literally stumble guy pc",
+          "votado_positivo": true,
+          "horas_jugadas": 88.6
+        },
+        {
+          "texto_original": "was good till epic came in",
+          "texto_procesado": "good till epic came",
+          "votado_positivo": true,
+          "horas_jugadas": 89.7
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 60,
+      "porcentaje": 16.67,
+      "palabras_clave": [
+        {
+          "palabra": "epic",
+          "score": 0.07216010701681715
+        },
+        {
+          "palabra": "epic game",
+          "score": 0.05115991931075921
+        },
+        {
+          "palabra": "game",
+          "score": 0.0461965513136969
+        },
+        {
+          "palabra": "go",
+          "score": 0.044374347079574814
+        },
+        {
+          "palabra": "hate",
+          "score": 0.035365617845757105
+        },
+        {
+          "palabra": "bought",
+          "score": 0.0324788025117342
+        },
+        {
+          "palabra": "guy",
+          "score": 0.029987457647889043
+        },
+        {
+          "palabra": "time",
+          "score": 0.02745497745391707
+        },
+        {
+          "palabra": "tim",
+          "score": 0.024755665720130098
+        },
+        {
+          "palabra": "fuck",
+          "score": 0.024490821605912903
+        },
+        {
+          "palabra": "steam",
+          "score": 0.02391317750614155
+        },
+        {
+          "palabra": "fall",
+          "score": 0.023511171762340893
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Publisher forced Epic Store in a random patch and killed the game.",
+          "texto_procesado": "publisher forced epic store random patch killed",
+          "votado_positivo": false,
+          "horas_jugadas": 41.6
+        },
+        {
+          "texto_original": "FUCKING STUPID GAME. GG 5X TIMES FUCK THIS GAME I HATE BEANS I HATE BEAN",
+          "texto_procesado": "fucking stupid gg time fuck hate bean hate bean",
+          "votado_positivo": false,
+          "horas_jugadas": 52.5
+        },
+        {
+          "texto_original": "SH1t @ss game doesnt even work 99% of the time because of epic games",
+          "texto_procesado": "sh doesnt even work time epic game",
+          "votado_positivo": false,
+          "horas_jugadas": 48.5
+        },
+        {
+          "texto_original": "only thing to fall off harder is the witcher three",
+          "texto_procesado": "thing fall harder witcher three",
+          "votado_positivo": false,
+          "horas_jugadas": 25.1
+        },
+        {
+          "texto_original": "Randomly can run 60 on lowest settings when it used to lock 165 on highest on my worse GPU",
+          "texto_procesado": "randomly run lowest setting used lock highest worse gpu",
+          "votado_positivo": false,
+          "horas_jugadas": 48.5
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 53,
+      "porcentaje": 14.72,
+      "palabras_clave": [
+        {
+          "palabra": "still",
+          "score": 0.04946894708068493
+        },
+        {
+          "palabra": "fun",
+          "score": 0.044147674674210345
+        },
+        {
+          "palabra": "guy",
+          "score": 0.042420570481900836
+        },
+        {
+          "palabra": "steam",
+          "score": 0.0383846812085874
+        },
+        {
+          "palabra": "fall",
+          "score": 0.03727382552888135
+        },
+        {
+          "palabra": "friend",
+          "score": 0.035359465038689954
+        },
+        {
+          "palabra": "fall guy",
+          "score": 0.03430714401639176
+        },
+        {
+          "palabra": "game",
+          "score": 0.03393434378109149
+        },
+        {
+          "palabra": "thing",
+          "score": 0.027264912565838156
+        },
+        {
+          "palabra": "launcher",
+          "score": 0.026901845927402756
+        },
+        {
+          "palabra": "little",
+          "score": 0.026865593890951486
+        },
+        {
+          "palabra": "make",
+          "score": 0.02646681027026992
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "fall guys is such a fun game it is also good to play with family and friends. it has multiple game modes. and you can even let your creativity run wild because you can actually make a map that others can play!!",
+          "texto_procesado": "fall guy fun also good family friend multiple mode even let creativity run wild actually make map others",
+          "votado_positivo": true,
+          "horas_jugadas": 37.0
+        },
+        {
+          "texto_original": "You can no longer play this game on steam anymore, and frankly Epic feels like its sucking so much of what made this game when it came out in a way I can't explain. However, it is free now, so check if people are still playing. If so I recommend giving it a shot.",
+          "texto_procesado": "longer steam anymore frankly epic feel sucking much made came way explain however free check people still recommend giving shot",
+          "votado_positivo": true,
+          "horas_jugadas": 52.2
+        },
+        {
+          "texto_original": "Super fun! You should get tgis game, its so cool to mess around in create! I have always wanted to make my own maps for games, and now you can. Definetly recomend!\r\n\r\nSincerely, TrainWreck930",
+          "texto_procesado": "super fun tgis cool mess around create always wanted make map game definetly recomend sincerely trainwreck",
+          "votado_positivo": true,
+          "horas_jugadas": 59.4
+        },
+        {
+          "texto_original": "this game includes skibidi beans that like to fall, also i didint mention that they are indeed guys as u can see from the title. this game about falling guys really touched my heart inside of my esophagus or wherver the heart is",
+          "texto_procesado": "includes skibidi bean fall also didint mention indeed guy see title falling guy touched heart inside esophagus wherver heart",
+          "votado_positivo": true,
+          "horas_jugadas": 36.5
+        },
+        {
+          "texto_original": "imagine beans but then make it so much sillier. because that's what this game brings. there's hoopes, there's bubbles, and you might see some beans hugging.. not always good! play this game to find out more",
+          "texto_procesado": "imagine bean make much sillier brings hoopes bubble might see bean hugging always good find",
+          "votado_positivo": true,
+          "horas_jugadas": 84.6
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 79,
+      "porcentaje": 21.94,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.20135208169776414
+        },
+        {
+          "palabra": "friend",
+          "score": 0.07265607673302885
+        },
+        {
+          "palabra": "love",
+          "score": 0.06461802962638638
+        },
+        {
+          "palabra": "fun friend",
+          "score": 0.060665460878074194
+        },
+        {
+          "palabra": "good",
+          "score": 0.0470354817590267
+        },
+        {
+          "palabra": "great",
+          "score": 0.03495344147202003
+        },
+        {
+          "palabra": "rage",
+          "score": 0.028448962487244427
+        },
+        {
+          "palabra": "guy",
+          "score": 0.026834117001753987
+        },
+        {
+          "palabra": "time",
+          "score": 0.023369890016528345
+        },
+        {
+          "palabra": "falling",
+          "score": 0.022089143344768723
+        },
+        {
+          "palabra": "want",
+          "score": 0.022053035841833855
+        },
+        {
+          "palabra": "simple",
+          "score": 0.021440856049211327
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "very fun with friends and not too complicated to learn.",
+          "texto_procesado": "fun friend complicated learn",
+          "votado_positivo": true,
+          "horas_jugadas": 49.9
+        },
+        {
+          "texto_original": "Fun game especially with friends !",
+          "texto_procesado": "fun especially friend",
+          "votado_positivo": true,
+          "horas_jugadas": 20.6
+        },
+        {
+          "texto_original": "its pretty fun with a group of friends.",
+          "texto_procesado": "pretty fun group friend",
+          "votado_positivo": true,
+          "horas_jugadas": 22.4
+        },
+        {
+          "texto_original": "fun game can make you rage",
+          "texto_procesado": "fun make rage",
+          "votado_positivo": true,
+          "horas_jugadas": 72.0
+        },
+        {
+          "texto_original": "Is fun, I run, I die, one time i won",
+          "texto_procesado": "fun run die time",
+          "votado_positivo": true,
+          "horas_jugadas": 49.1
+        }
+      ]
+    }
+  ],
+  "labels": [
+    2,
+    4,
+    2,
+    5,
+    2,
+    0,
+    3,
+    0,
+    5,
+    2,
+    2,
+    2,
+    5,
+    5,
+    5,
+    1,
+    4,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    4,
+    2,
+    5,
+    5,
+    4,
+    5,
+    1,
+    2,
+    1,
+    1,
+    3,
+    5,
+    2,
+    5,
+    3,
+    3,
+    5,
+    3,
+    4,
+    5,
+    5,
+    3,
+    1,
+    5,
+    0,
+    2,
+    2,
+    3,
+    3,
+    5,
+    2,
+    5,
+    3,
+    4,
+    0,
+    4,
+    0,
+    3,
+    5,
+    1,
+    3,
+    3,
+    2,
+    0,
+    3,
+    2,
+    4,
+    5,
+    1,
+    0,
+    4,
+    5,
+    5,
+    1,
+    5,
+    4,
+    2,
+    5,
+    5,
+    0,
+    4,
+    5,
+    2,
+    2,
+    5,
+    1,
+    5,
+    3,
+    3,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    5,
+    4,
+    4,
+    0,
+    2,
+    3,
+    3,
+    3,
+    4,
+    1,
+    0,
+    0,
+    3,
+    0,
+    4,
+    0,
+    3,
+    5,
+    2,
+    2,
+    2,
+    4,
+    5,
+    4,
+    2,
+    0,
+    1,
+    5,
+    4,
+    0,
+    3,
+    0,
+    4,
+    1,
+    0,
+    2,
+    0,
+    0,
+    5,
+    5,
+    2,
+    1,
+    5,
+    5,
+    5,
+    4,
+    3,
+    3,
+    4,
+    3,
+    2,
+    2,
+    0,
+    5,
+    3,
+    2,
+    5,
+    2,
+    4,
+    2,
+    2,
+    0,
+    0,
+    0,
+    3,
+    0,
+    4,
+    2,
+    3,
+    0,
+    3,
+    0,
+    4,
+    0,
+    4,
+    2,
+    5,
+    4,
+    5,
+    2,
+    5,
+    2,
+    0,
+    2,
+    5,
+    5,
+    2,
+    2,
+    3,
+    5,
+    0,
+    0,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    0,
+    5,
+    0,
+    4,
+    0,
+    3,
+    4,
+    3,
+    4,
+    0,
+    2,
+    5,
+    5,
+    0,
+    5,
+    3,
+    3,
+    2,
+    5,
+    0,
+    2,
+    3,
+    2,
+    2,
+    0,
+    0,
+    3,
+    0,
+    4,
+    2,
+    0,
+    2,
+    0,
+    2,
+    3,
+    3,
+    3,
+    1,
+    4,
+    3,
+    4,
+    3,
+    5,
+    0,
+    2,
+    4,
+    3,
+    5,
+    5,
+    0,
+    3,
+    4,
+    2,
+    0,
+    0,
+    3,
+    5,
+    5,
+    2,
+    5,
+    0,
+    2,
+    3,
+    4,
+    0,
+    5,
+    3,
+    5,
+    0,
+    4,
+    5,
+    4,
+    5,
+    5,
+    5,
+    2,
+    5,
+    1,
+    5,
+    5,
+    2,
+    3,
+    5,
+    5,
+    5,
+    3,
+    5,
+    0,
+    4,
+    0,
+    3,
+    3,
+    5,
+    1,
+    2,
+    3,
+    0,
+    4,
+    3,
+    4,
+    2,
+    5,
+    5,
+    0,
+    5,
+    3,
+    5,
+    0,
+    0,
+    0,
+    0,
+    4,
+    2,
+    2,
+    5,
+    2,
+    2,
+    2,
+    1,
+    3,
+    4,
+    3,
+    4,
+    2,
+    4,
+    0,
+    0,
+    2,
+    4,
+    2,
+    5,
+    4,
+    1,
+    0,
+    2,
+    2,
+    1,
+    5,
+    3,
+    0,
+    5,
+    4,
+    3,
+    2,
+    2,
+    0,
+    1,
+    3,
+    4,
+    0,
+    2,
+    0,
+    4,
+    2,
+    3,
+    0,
+    5,
+    2,
+    3,
+    0,
+    2,
+    0,
+    0
+  ]
+}

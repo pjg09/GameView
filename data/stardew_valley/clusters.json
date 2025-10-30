@@ -1,0 +1,921 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 74,
+      "porcentaje": 18.83,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.036039556085959726
+        },
+        {
+          "palabra": "chill",
+          "score": 0.034561032146760616
+        },
+        {
+          "palabra": "ever",
+          "score": 0.029637021644391522
+        },
+        {
+          "palabra": "best",
+          "score": 0.02885036034063044
+        },
+        {
+          "palabra": "fishing",
+          "score": 0.02747622393720334
+        },
+        {
+          "palabra": "cozy",
+          "score": 0.02625514437628851
+        },
+        {
+          "palabra": "de",
+          "score": 0.02610497463054979
+        },
+        {
+          "palabra": "star",
+          "score": 0.02217283930797695
+        },
+        {
+          "palabra": "farmer",
+          "score": 0.0210007190956071
+        },
+        {
+          "palabra": "peak",
+          "score": 0.02085749076973109
+        },
+        {
+          "palabra": "need",
+          "score": 0.020001184781714774
+        },
+        {
+          "palabra": "da",
+          "score": 0.019816141507026805
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "selska mu rabota 10/10",
+          "texto_procesado": "selska mu rabota",
+          "votado_positivo": true,
+          "horas_jugadas": 22.0
+        },
+        {
+          "texto_original": "infelizmente não jogo melhor que a Duda",
+          "texto_procesado": "infelizmente jogo melhor que duda",
+          "votado_positivo": true,
+          "horas_jugadas": 17.1
+        },
+        {
+          "texto_original": "A nice meditative experience.",
+          "texto_procesado": "nice meditative experience",
+          "votado_positivo": true,
+          "horas_jugadas": 16.1
+        },
+        {
+          "texto_original": "SO GOOD! MUST BUY MUST PLAY... YAYYYYYYYYYY",
+          "texto_procesado": "good must buy must yayyyyyyyyyy",
+          "votado_positivo": true,
+          "horas_jugadas": 44.4
+        },
+        {
+          "texto_original": "kill Harvey and Haley",
+          "texto_procesado": "kill harvey haley",
+          "votado_positivo": true,
+          "horas_jugadas": 21.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 50,
+      "porcentaje": 12.72,
+      "palabras_clave": [
+        {
+          "palabra": "stardew",
+          "score": 0.04569837356348776
+        },
+        {
+          "palabra": "good",
+          "score": 0.037178565649280765
+        },
+        {
+          "palabra": "stardew valley",
+          "score": 0.035233068665901125
+        },
+        {
+          "palabra": "valley",
+          "score": 0.034937033093846964
+        },
+        {
+          "palabra": "time",
+          "score": 0.03371859556975528
+        },
+        {
+          "palabra": "give",
+          "score": 0.03317897155941486
+        },
+        {
+          "palabra": "experience",
+          "score": 0.0321232424625923
+        },
+        {
+          "palabra": "day",
+          "score": 0.03177391312269993
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.028735122017340606
+        },
+        {
+          "palabra": "even",
+          "score": 0.028703338604998636
+        },
+        {
+          "palabra": "want",
+          "score": 0.02779342647491008
+        },
+        {
+          "palabra": "life",
+          "score": 0.027237558180108916
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "This game is the type of game I play on and off, yet is a cute game that is wonderful to sit down and play when you just wanna do mild farming or for when you wanna sit down and grind. It can be annoying that you have to occasionally look things up (i.e. when certain fish are available, what items are the villagers favorites and a few more smaller things) I mostly chalk that up to my bad memory and not writing things down lol",
+          "texto_procesado": "type yet cute wonderful sit wan na mild farming wan na sit grind annoying occasionally look thing certain fish available item villager favorite smaller thing mostly chalk bad memory writing thing lol",
+          "votado_positivo": true,
+          "horas_jugadas": 54.0
+        },
+        {
+          "texto_original": "I've played this game on Steam, PS4/5, the Switch. I will always get stuck playing this game for 2-6 months straight every single time I load it up. Even when I accidentally load it, I hear the music and yup, it's over. Get this game. Its deeper and so much more than so many \"farming\" or life-sim games. One of the few games I will ever actually pay for on every platform it's released on.",
+          "texto_procesado": "steam switch always stuck month straight every single time load even accidentally load hear music yup deeper much many farming life sim game game ever actually pay every platform released",
+          "votado_positivo": true,
+          "horas_jugadas": 94.2
+        },
+        {
+          "texto_original": "Stardew Valley is an amazing game, and I feel like there is always something new to discover! Not only that, it's just like real life, where romance doesn't happen quickly- The days diffinetly pass by quickly though. Which isn't the worst- unless its a special day, where you're rushing to get everything done. 6 out of 5 stars!",
+          "texto_procesado": "stardew valley amazing feel always something new discover real life romance happen quickly day diffinetly pas quickly though worst unless special day rushing everything done star",
+          "votado_positivo": true,
+          "horas_jugadas": 34.8
+        },
+        {
+          "texto_original": "been a fan ever since my uncle introduced me to it when i was like 10, many many years ago lmao, one of my all time favorites that ill prob still be playing until the day i die",
+          "texto_procesado": "fan ever since uncle introduced many many year ago lmao time favorite ill prob still day die",
+          "votado_positivo": true,
+          "horas_jugadas": 61.7
+        },
+        {
+          "texto_original": "❤️❤️This was the last game i played on my steam deck before quitting games a month ago. Literally one of the or even on and only best of peace of mind type games. It gave me an another life that I could live inside the console itself. I was so addicted to it, I preferred living in the game rather than having a better life outside, lol. However needed to quit games for some career reason. But stardew valley will always be in a special place of my heart❤️.",
+          "texto_procesado": "last steam deck quitting game month ago literally even best peace mind type game gave another life live inside console addicted preferred living rather better life outside lol however needed quit game career reason stardew valley always special place heart",
+          "votado_positivo": true,
+          "horas_jugadas": 14.3
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 74,
+      "porcentaje": 18.83,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.04983823475964367
+        },
+        {
+          "palabra": "best",
+          "score": 0.04114437917293629
+        },
+        {
+          "palabra": "time",
+          "score": 0.029697311238526855
+        },
+        {
+          "palabra": "game",
+          "score": 0.029251408344843015
+        },
+        {
+          "palabra": "ever",
+          "score": 0.028075536856896212
+        },
+        {
+          "palabra": "review",
+          "score": 0.026879242488904193
+        },
+        {
+          "palabra": "favorite",
+          "score": 0.026501690819468585
+        },
+        {
+          "palabra": "want",
+          "score": 0.023016092047303996
+        },
+        {
+          "palabra": "yeah",
+          "score": 0.022923425339068354
+        },
+        {
+          "palabra": "farming",
+          "score": 0.019635143539271212
+        },
+        {
+          "palabra": "chill",
+          "score": 0.019348523176864585
+        },
+        {
+          "palabra": "always",
+          "score": 0.018748108651273958
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "It's like heroin but without the constant need to buy it again",
+          "texto_procesado": "heroin without constant need buy",
+          "votado_positivo": true,
+          "horas_jugadas": 174.7
+        },
+        {
+          "texto_original": "10/10 would beg Marnie to actually be at her shop again",
+          "texto_procesado": "beg marnie actually shop",
+          "votado_positivo": true,
+          "horas_jugadas": 243.9
+        },
+        {
+          "texto_original": "very nice game but i cant marry robin (((( thanks you",
+          "texto_procesado": "nice cant marry robin thanks",
+          "votado_positivo": true,
+          "horas_jugadas": 190.0
+        },
+        {
+          "texto_original": "EASILY one of the best games to play no matter what kind of games you play.",
+          "texto_procesado": "easily best game matter kind game",
+          "votado_positivo": true,
+          "horas_jugadas": 205.2
+        },
+        {
+          "texto_original": "cute relaxing game with a lot of stuff to do",
+          "texto_procesado": "cute relaxing lot stuff",
+          "votado_positivo": true,
+          "horas_jugadas": 261.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 34,
+      "porcentaje": 8.65,
+      "palabras_clave": [
+        {
+          "palabra": "hour",
+          "score": 0.18193547542932323
+        },
+        {
+          "palabra": "long",
+          "score": 0.06468537688408763
+        },
+        {
+          "palabra": "time",
+          "score": 0.056961258759815676
+        },
+        {
+          "palabra": "keep",
+          "score": 0.04046560326913654
+        },
+        {
+          "palabra": "spend",
+          "score": 0.039764298573281356
+        },
+        {
+          "palabra": "great",
+          "score": 0.037783868837948625
+        },
+        {
+          "palabra": "many hour",
+          "score": 0.03573525266510775
+        },
+        {
+          "palabra": "straight",
+          "score": 0.03441349152709243
+        },
+        {
+          "palabra": "short",
+          "score": 0.03380882017070065
+        },
+        {
+          "palabra": "mod",
+          "score": 0.029501984859405257
+        },
+        {
+          "palabra": "many",
+          "score": 0.02842021183260527
+        },
+        {
+          "palabra": "know",
+          "score": 0.028255854820615312
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Playing counter strike makes me appreciate how calming this game is. Would play for hours and hours again :)",
+          "texto_procesado": "counter strike make appreciate calming hour hour",
+          "votado_positivo": true,
+          "horas_jugadas": 13.7
+        },
+        {
+          "texto_original": "Who needs caffeine when I can just min max this game for 5 hours for the same energy rush",
+          "texto_procesado": "need caffeine min max hour energy rush",
+          "votado_positivo": true,
+          "horas_jugadas": 48.8
+        },
+        {
+          "texto_original": "My mom almost take my computer because I played for 15 hours straight:)",
+          "texto_procesado": "mom almost take computer hour straight",
+          "votado_positivo": true,
+          "horas_jugadas": 144.3
+        },
+        {
+          "texto_original": "Many hour in this game. True relaxation. Play with joystick for more calming feeling",
+          "texto_procesado": "many hour true relaxation joystick calming feeling",
+          "votado_positivo": true,
+          "horas_jugadas": 137.8
+        },
+        {
+          "texto_original": "A relaxing pixel game that I can play for hours on end.",
+          "texto_procesado": "relaxing pixel hour end",
+          "votado_positivo": true,
+          "horas_jugadas": 110.7
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 94,
+      "porcentaje": 23.92,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.1306744237556102
+        },
+        {
+          "palabra": "love",
+          "score": 0.12464942444127364
+        },
+        {
+          "palabra": "great",
+          "score": 0.04644866832205191
+        },
+        {
+          "palabra": "friend",
+          "score": 0.04042494042458227
+        },
+        {
+          "palabra": "relaxing",
+          "score": 0.036361543640233696
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.03488280180275725
+        },
+        {
+          "palabra": "addictive",
+          "score": 0.032647239589687155
+        },
+        {
+          "palabra": "stardew",
+          "score": 0.029326186396583978
+        },
+        {
+          "palabra": "ever",
+          "score": 0.029095131951078854
+        },
+        {
+          "palabra": "best",
+          "score": 0.026856653700657537
+        },
+        {
+          "palabra": "lot",
+          "score": 0.02452327696764692
+        },
+        {
+          "palabra": "life",
+          "score": 0.0243424344232298
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Its really fun and makes me feel really productive.",
+          "texto_procesado": "fun make feel productive",
+          "votado_positivo": true,
+          "horas_jugadas": 108.6
+        },
+        {
+          "texto_original": "Awesome game! Perfect for an adventure and relaxing.",
+          "texto_procesado": "awesome perfect adventure relaxing",
+          "votado_positivo": true,
+          "horas_jugadas": 96.1
+        },
+        {
+          "texto_original": "most addictive game ive ever played, 10/10, no notes",
+          "texto_procesado": "addictive ive ever note",
+          "votado_positivo": true,
+          "horas_jugadas": 53.6
+        },
+        {
+          "texto_original": "It makes me forget about my real life. It's great.",
+          "texto_procesado": "make forget real life great",
+          "votado_positivo": true,
+          "horas_jugadas": 67.5
+        },
+        {
+          "texto_original": "Very fun game, the wiki page is my best friend.",
+          "texto_procesado": "fun wiki page best friend",
+          "votado_positivo": true,
+          "horas_jugadas": 91.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 67,
+      "porcentaje": 17.05,
+      "palabras_clave": [
+        {
+          "palabra": "worth",
+          "score": 0.05379380129928095
+        },
+        {
+          "palabra": "farming",
+          "score": 0.040616357416656604
+        },
+        {
+          "palabra": "world",
+          "score": 0.04057556407210457
+        },
+        {
+          "palabra": "much",
+          "score": 0.03888741793997103
+        },
+        {
+          "palabra": "story",
+          "score": 0.03862442532536595
+        },
+        {
+          "palabra": "love",
+          "score": 0.03307596233363764
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.032652457697493836
+        },
+        {
+          "palabra": "time",
+          "score": 0.03256824603902808
+        },
+        {
+          "palabra": "relaxing",
+          "score": 0.032135851227300984
+        },
+        {
+          "palabra": "character",
+          "score": 0.03171444433386811
+        },
+        {
+          "palabra": "mod",
+          "score": 0.031122372979803456
+        },
+        {
+          "palabra": "also",
+          "score": 0.030465282745122967
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "One of my favourite games of all time and one of a handful of games I have played at least a few hours of every year since I first bought it. I own it on 3 platforms. \r\n\r\nThere's something unbelievably comforting about Stardew Valley. The bright and happy pixel art and cozy setting evoke a feeling of home. But Stardew Valley sings because it's systems are deep and satisfying. Farming is the most basic building block of the game, but the mining, crafting, foraging, fishing and combat systems all offer a great distraction from the sometimes repetitive nature the game. \r\n\r\nThe fantastic world and playful character writing are a big part of what keep me hooked on this game too, and decorating my house in weird and wonderful ways is as much of a joy 4 years after getting the game as it was the first time I booted up. \r\n\r\nAnd lastly, I have a dog to feed.",
+          "texto_procesado": "favourite game time handful game least hour every year since first bought platform something unbelievably comforting stardew valley bright happy pixel art cozy setting evoke feeling home stardew valley sings system deep satisfying farming basic building block mining crafting foraging fishing combat system offer great distraction sometimes repetitive nature fantastic world playful character writing big part keep hooked decorating house weird wonderful way much joy year getting first time booted lastly dog feed",
+          "votado_positivo": true,
+          "horas_jugadas": 466.8
+        },
+        {
+          "texto_original": "If you want to get lost in a world of curiosities, exploration, community, and fun, THIS IS THE GAME FOR YOU! I freaking love this game. Its part farming sim, part mystery story, part Sims style game play all wrapped into one. I got this game when I was early on in my gaming years and it has been one of the few games that has stuck with me for a long time. It can be exciting and chill, adventurous and calm, the things you can do in the game can fit whatever vibe you're feeling on a given day. Truth be told, I actually learned a lot of life lessons in this game. Call me crazy, but I feel like God used this game to teach me the value of patience, and the value of what you can get done in one day. You can't do everything you want in one day, but you can get one step closer to your goal by taking just one more step everyday. This is a game where you get what you put in. Commit to the game for the long haul and it is so worth seeing it to the end. I HIGHLY recommend this game!",
+          "texto_procesado": "want lost world curiosity exploration community fun freaking love part farming sim part mystery story part sims style wrapped early gaming year game stuck long time exciting chill adventurous calm thing fit whatever vibe feeling given day truth told actually learned lot life lesson call crazy feel god used teach value patience value done day everything want day step closer goal taking step everyday put commit long haul worth seeing end highly recommend",
+          "votado_positivo": true,
+          "horas_jugadas": 247.0
+        },
+        {
+          "texto_original": "[h1]This game is a masterpiece of art,[/h1] [h3]but let me start off just by saying;[/h3]\nThere is no drug that can recreate the pure euphoria of opening a window, cozying up in a blanket, and sipping some delicious tea (or other warm drink of your choice) while enjoying the gorgeous scenery this wonderful game has to offer. There's so many things to do; Farming crops is a great way to make money and all, but for being classified as what I would call a \"farming game\", there's so, so much more to do than simply farm crops and take care of your animals. Relationships with characters [b][i]**really**[/i][/b] feel like they matter, but even still, the game doesn't particularly FORCE you to engage with barely anyone.\n\n\n[h3]Do you like dating simulators?[/h3] This game has a mechanic where you can marry certain characters, all with their own little playable stories and cutscenes that make them feel so much more real and alive. \n\n[h3]More of a fighter?[/h3] The caves (and later on, the Skull Cavern) are packed with enemies to fight and treasures to find. \n\n[h1]Do you enjoy giving as much money to a soulless, greedy corporation that you want to distance yourself as much as possible from?[/h1] [h3]Well... you're not gonna fuckin' believe this...[/h3]\n\n[h2]There is genuinely something in this game for anyone and everyone.[/h2] Anyone who classifies this as \"just another farming game\" is missing out on so much in the indie video game scene. The art and sprites are gorgeous, animations are smooth and clean, but not so much so that it feels weird for a pixel game. \n\nFrankly, I don't rate games very often, but I just can't help myself with Stardew Valley. I've played countless, countless hours on my switch, from the toilet to the Doctors office, its so easy to just pull out and play whenever, wherever, for however long. \n9.97/10. Wonderful job, ConcernedApe.",
+          "texto_procesado": "masterpiece art let start saying drug recreate pure euphoria opening window cozying blanket sipping delicious tea warm drink choice enjoying gorgeous scenery wonderful offer many thing farming crop great way make money classified call farming much simply farm crop take care animal relationship character feel matter even still particularly force engage barely anyone dating simulator mechanic marry certain character little playable story cutscenes make feel much real alive fighter cave later skull cavern packed enemy fight treasure find enjoy giving much money soulless greedy corporation want distance much possible well gon na fuckin believe genuinely something anyone everyone anyone classifies another farming missing much indie video scene art sprite gorgeous animation smooth clean much feel weird pixel frankly rate game often help stardew valley countless countless hour switch toilet doctor office easy pull whenever wherever however long wonderful job concernedape",
+          "votado_positivo": true,
+          "horas_jugadas": 9.3
+        },
+        {
+          "texto_original": "I adore this game. I played it to relax and simply enjoy the gameplay; I love how much there is to do here! I like how diverse the characters are; although they have their flaws, they are all pleasant in their own way, especially Linus. It's so satisfying to watch your farm develop, and to keep things from getting boring with just farming, you can also go mining, fishing, and complete quests. I really love Stardew Valley! A game that brings joy to everyone!\n\nI hope the developers continue to improve their game and don't abandon it! :D",
+          "texto_procesado": "adore relax simply enjoy gameplay love much diverse character although flaw pleasant way especially linus satisfying watch farm develop keep thing getting boring farming also go mining fishing complete quest love stardew valley brings joy everyone hope developer continue improve abandon",
+          "votado_positivo": true,
+          "horas_jugadas": 147.8
+        },
+        {
+          "texto_original": "This game is absolutely amazing, specially having in mind that it was originally made by Concerned Ape instead of a huge company. \r\n\r\nThe story itself isn't quite amusing, but the whole game has an energy that simply just drags you in. The whole concept of inheriting a farm in the middle of nowhere and deciding to go there moved by the feeling of emptyness in your life is already calling. Also, I love the friendship mechanics and the fact that you can marry the bachellors; although some 14 heart events are boring. Besides, some festivities or special events (like Christmas and The Egg Hunt) are really exciting because they are more interactive. I would like The Egg Hunt more if the locations of the eggs changed every year though.\r\n\r\nHowever, I must say that the game gets kind of repetitive if you're playing alone. I highly recomend you to play online, it's more thrilling and you can't predict what will happen through the day. Also, the skull caverns are kind of boring (in my opinion), and for others is the thing they hate the most about the game.",
+          "texto_procesado": "absolutely amazing specially mind originally made concerned ape instead huge company story quite amusing whole energy simply drag whole concept inheriting farm middle nowhere deciding go moved feeling emptyness life already calling also love friendship mechanic fact marry bachellors although heart event boring besides festivity special event christmas egg hunt exciting interactive egg hunt location egg changed every year though however must say get kind repetitive alone highly recomend online thrilling predict happen day also skull cavern kind boring opinion others thing hate",
+          "votado_positivo": true,
+          "horas_jugadas": 74.1
+        }
+      ]
+    }
+  ],
+  "labels": [
+    4,
+    4,
+    1,
+    0,
+    5,
+    5,
+    2,
+    2,
+    2,
+    5,
+    2,
+    2,
+    0,
+    2,
+    3,
+    2,
+    5,
+    4,
+    4,
+    4,
+    2,
+    1,
+    3,
+    4,
+    0,
+    4,
+    2,
+    4,
+    0,
+    0,
+    0,
+    4,
+    4,
+    1,
+    1,
+    1,
+    0,
+    0,
+    4,
+    5,
+    4,
+    4,
+    1,
+    5,
+    2,
+    1,
+    0,
+    0,
+    2,
+    4,
+    2,
+    3,
+    5,
+    0,
+    4,
+    4,
+    1,
+    4,
+    2,
+    1,
+    5,
+    5,
+    0,
+    0,
+    2,
+    4,
+    2,
+    4,
+    1,
+    4,
+    4,
+    2,
+    0,
+    2,
+    0,
+    3,
+    2,
+    2,
+    2,
+    1,
+    4,
+    5,
+    2,
+    0,
+    3,
+    0,
+    3,
+    1,
+    4,
+    4,
+    4,
+    1,
+    0,
+    0,
+    4,
+    2,
+    2,
+    5,
+    4,
+    4,
+    4,
+    0,
+    2,
+    2,
+    0,
+    4,
+    0,
+    5,
+    0,
+    4,
+    2,
+    3,
+    0,
+    0,
+    1,
+    3,
+    2,
+    0,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    1,
+    3,
+    5,
+    4,
+    2,
+    2,
+    3,
+    3,
+    5,
+    5,
+    0,
+    1,
+    2,
+    5,
+    0,
+    1,
+    4,
+    1,
+    4,
+    2,
+    1,
+    0,
+    5,
+    0,
+    4,
+    4,
+    2,
+    5,
+    4,
+    0,
+    2,
+    4,
+    3,
+    2,
+    4,
+    5,
+    1,
+    4,
+    1,
+    0,
+    5,
+    1,
+    0,
+    1,
+    3,
+    1,
+    2,
+    4,
+    4,
+    1,
+    2,
+    4,
+    2,
+    3,
+    4,
+    0,
+    5,
+    2,
+    4,
+    5,
+    2,
+    0,
+    0,
+    0,
+    4,
+    0,
+    2,
+    2,
+    0,
+    5,
+    0,
+    5,
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    4,
+    0,
+    5,
+    0,
+    1,
+    1,
+    2,
+    4,
+    5,
+    1,
+    4,
+    3,
+    1,
+    3,
+    3,
+    0,
+    5,
+    5,
+    5,
+    1,
+    3,
+    0,
+    3,
+    2,
+    4,
+    4,
+    5,
+    5,
+    3,
+    5,
+    5,
+    5,
+    2,
+    4,
+    2,
+    3,
+    4,
+    2,
+    1,
+    2,
+    1,
+    1,
+    5,
+    4,
+    5,
+    1,
+    0,
+    2,
+    0,
+    5,
+    1,
+    2,
+    1,
+    4,
+    5,
+    4,
+    1,
+    2,
+    0,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    0,
+    0,
+    0,
+    2,
+    0,
+    3,
+    4,
+    4,
+    1,
+    5,
+    4,
+    3,
+    5,
+    0,
+    4,
+    5,
+    4,
+    4,
+    5,
+    0,
+    2,
+    4,
+    0,
+    0,
+    5,
+    5,
+    4,
+    4,
+    2,
+    1,
+    0,
+    5,
+    5,
+    1,
+    0,
+    3,
+    2,
+    4,
+    4,
+    2,
+    0,
+    0,
+    2,
+    5,
+    2,
+    2,
+    0,
+    3,
+    3,
+    3,
+    2,
+    4,
+    2,
+    0,
+    1,
+    5,
+    0,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    2,
+    2,
+    0,
+    4,
+    3,
+    5,
+    0,
+    4,
+    5,
+    5,
+    5,
+    5,
+    2,
+    2,
+    5,
+    0,
+    0,
+    2,
+    4,
+    5,
+    4,
+    0,
+    0,
+    4,
+    2,
+    4,
+    4,
+    4,
+    0,
+    0,
+    4,
+    0,
+    1,
+    2,
+    2,
+    4,
+    2,
+    4,
+    5,
+    1,
+    5,
+    3,
+    5,
+    2,
+    1,
+    5,
+    0,
+    2,
+    2,
+    3,
+    1,
+    5,
+    4,
+    2,
+    1,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    1
+  ]
+}

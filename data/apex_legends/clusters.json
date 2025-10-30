@@ -1,0 +1,896 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 86,
+      "porcentaje": 23.37,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.07864003978235332
+        },
+        {
+          "palabra": "go",
+          "score": 0.031796184389837674
+        },
+        {
+          "palabra": "want",
+          "score": 0.03136915720133383
+        },
+        {
+          "palabra": "shooter",
+          "score": 0.030692120790913793
+        },
+        {
+          "palabra": "best",
+          "score": 0.029635140067748734
+        },
+        {
+          "palabra": "time",
+          "score": 0.02713935657719803
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.023731268636261498
+        },
+        {
+          "palabra": "highly",
+          "score": 0.020898167365399616
+        },
+        {
+          "palabra": "better",
+          "score": 0.0205914200454028
+        },
+        {
+          "palabra": "pls",
+          "score": 0.02037186677477142
+        },
+        {
+          "palabra": "make",
+          "score": 0.020327934939090596
+        },
+        {
+          "palabra": "still",
+          "score": 0.019066804062867565
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "good game but will make u say slurs",
+          "texto_procesado": "good make say slur",
+          "votado_positivo": true,
+          "horas_jugadas": 129.9
+        },
+        {
+          "texto_original": "Only good mode is wildcard, but that mode alone is near perfect.",
+          "texto_procesado": "good mode wildcard mode alone near perfect",
+          "votado_positivo": true,
+          "horas_jugadas": 116.1
+        },
+        {
+          "texto_original": "Game made me severely mentally ill",
+          "texto_procesado": "made severely mentally ill",
+          "votado_positivo": true,
+          "horas_jugadas": 108.3
+        },
+        {
+          "texto_original": "titanfall 2 is still better",
+          "texto_procesado": "titanfall still better",
+          "votado_positivo": true,
+          "horas_jugadas": 90.7
+        },
+        {
+          "texto_original": "actually slightly enjoyable right now, no clue why\n",
+          "texto_procesado": "actually slightly enjoyable right clue",
+          "votado_positivo": true,
+          "horas_jugadas": 238.8
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 62,
+      "porcentaje": 16.85,
+      "palabras_clave": [
+        {
+          "palabra": "hour",
+          "score": 0.06353499224150985
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.0594008088119933
+        },
+        {
+          "palabra": "good",
+          "score": 0.05129445829616826
+        },
+        {
+          "palabra": "fun",
+          "score": 0.04774103346385809
+        },
+        {
+          "palabra": "money",
+          "score": 0.03637439150083103
+        },
+        {
+          "palabra": "new",
+          "score": 0.033779666320595335
+        },
+        {
+          "palabra": "character",
+          "score": 0.030054255632826706
+        },
+        {
+          "palabra": "skill",
+          "score": 0.027815383889178223
+        },
+        {
+          "palabra": "best",
+          "score": 0.025373399088833626
+        },
+        {
+          "palabra": "legend",
+          "score": 0.025347838286109096
+        },
+        {
+          "palabra": "fast paced",
+          "score": 0.024421369854603584
+        },
+        {
+          "palabra": "paced",
+          "score": 0.024421369854603584
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "This is a masterpiece, the only problem is that you need atleast 10 hours or more of gameplay to start being good, either way the game is incredible",
+          "texto_procesado": "masterpiece problem need atleast hour gameplay start good either way incredible",
+          "votado_positivo": true,
+          "horas_jugadas": 24.8
+        },
+        {
+          "texto_original": "This is the best battle royale game you can play. You have a lot of content and a lot to learn and become competitive at it. It might seem hard at first but once you get it it becomes very enjoyable to play with all the mechanics and different abilities.",
+          "texto_procesado": "best battle royale lot content lot learn become competitive might seem hard first becomes enjoyable mechanic different ability",
+          "votado_positivo": true,
+          "horas_jugadas": 143.1
+        },
+        {
+          "texto_original": "What is Apex Legends?\r\nApex Legends is a free-to-play Battle Royale FPS developed by Respawn Entertainment and released in 2019. Teams of players drop onto a large map, collect weapons and gear, and fight until only one squad is left standing — similar to Fortnite or PUBG, but with hero-based gameplay (each character has unique abilities). its good",
+          "texto_procesado": "apex legend apex legend free battle royale fps developed respawn entertainment released team player drop onto large map collect weapon gear fight squad left standing similar fortnite pubg hero based gameplay character unique ability good",
+          "votado_positivo": true,
+          "horas_jugadas": 7.4
+        },
+        {
+          "texto_original": "Very fun game takes a lot of skill and the skill gap is huge but still a very good game when you get better",
+          "texto_procesado": "fun take lot skill skill gap huge still good better",
+          "votado_positivo": true,
+          "horas_jugadas": 232.4
+        },
+        {
+          "texto_original": "Game that has lots of room to grow in skill as player. Always fun to try and see how far you can grow your skills.",
+          "texto_procesado": "lot room grow skill always fun try see far grow skill",
+          "votado_positivo": true,
+          "horas_jugadas": 278.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 43,
+      "porcentaje": 11.68,
+      "palabras_clave": [
+        {
+          "palabra": "server",
+          "score": 0.15764501230845993
+        },
+        {
+          "palabra": "fix",
+          "score": 0.1107156726963594
+        },
+        {
+          "palabra": "matchmaking",
+          "score": 0.04484213898513814
+        },
+        {
+          "palabra": "error",
+          "score": 0.04459381805771316
+        },
+        {
+          "palabra": "fps",
+          "score": 0.04237350148419073
+        },
+        {
+          "palabra": "fix server",
+          "score": 0.03774127498147625
+        },
+        {
+          "palabra": "shit",
+          "score": 0.0375684677253178
+        },
+        {
+          "palabra": "game",
+          "score": 0.032470823803181025
+        },
+        {
+          "palabra": "issue",
+          "score": 0.03191802630352293
+        },
+        {
+          "palabra": "trash",
+          "score": 0.030689340605324727
+        },
+        {
+          "palabra": "bug",
+          "score": 0.03000548886624841
+        },
+        {
+          "palabra": "cant",
+          "score": 0.029436650535644288
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "just installed the game, immediately get hit by\n\"unable to connect to EA servers\"\nfix your game",
+          "texto_procesado": "installed immediately hit unable connect ea server fix",
+          "votado_positivo": false,
+          "horas_jugadas": 82.2
+        },
+        {
+          "texto_original": "Fix your damn server.",
+          "texto_procesado": "fix damn server",
+          "votado_positivo": false,
+          "horas_jugadas": 126.1
+        },
+        {
+          "texto_original": "Fix your servers EA",
+          "texto_procesado": "fix server ea",
+          "votado_positivo": true,
+          "horas_jugadas": 1114.4
+        },
+        {
+          "texto_original": "fix ur potato server",
+          "texto_procesado": "fix ur potato server",
+          "votado_positivo": false,
+          "horas_jugadas": 97.6
+        },
+        {
+          "texto_original": "Game crashes due to \"server integrity error\" I receive a 5 minute cool down over this. I cannot reconnect to the game. This game genuinely ruins my day sometimes. Stay away at all costs.\r\n",
+          "texto_procesado": "crash due server integrity error receive minute cool reconnect genuinely ruin day sometimes stay away cost",
+          "votado_positivo": false,
+          "horas_jugadas": 272.9
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 75,
+      "porcentaje": 20.38,
+      "palabras_clave": [
+        {
+          "palabra": "even",
+          "score": 0.044109974949439114
+        },
+        {
+          "palabra": "apex",
+          "score": 0.035701513481902473
+        },
+        {
+          "palabra": "every",
+          "score": 0.03260873130123907
+        },
+        {
+          "palabra": "player",
+          "score": 0.031192813791328107
+        },
+        {
+          "palabra": "cheater",
+          "score": 0.031147961012158106
+        },
+        {
+          "palabra": "time",
+          "score": 0.030895483851119607
+        },
+        {
+          "palabra": "legend",
+          "score": 0.029750631881402444
+        },
+        {
+          "palabra": "fun",
+          "score": 0.02859548978761304
+        },
+        {
+          "palabra": "game",
+          "score": 0.028417467242699102
+        },
+        {
+          "palabra": "many",
+          "score": 0.027597028828282143
+        },
+        {
+          "palabra": "team",
+          "score": 0.025384311231627214
+        },
+        {
+          "palabra": "cheat",
+          "score": 0.025294207986393716
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "This game is not free. It costs your sanity, your patience, and whatever scraps of joy you had left after Season 3.\n\nApex Legends is a fast-paced, team-based battle royale where communication is key. This is great, because my random teammates are usually mute philosophers or 12-year-olds screaming in a dialect not known to mankind.\n\nI land, I loot, I get third-partied within 45 seconds by a squad using every meta gun Respawn forgot to nerf. Then I get to watch my teammate crouch-walk around the edge of the zone with four Mozambiques and the game sense of a toaster.\n\nAnd the ranked system? It’s a social experiment designed to test how many hours a human being can waste while slowly being demoted by people playing like NPCs with a ping of 900.\n\nMovement? Amazing.\nGunplay? Slick.\nServers? Held together by chewing gum and hope.\nCheaters? Somewhere between \"occasional nuisance\" and \"entire population of the match.\"\n\nI genuinely hate how fun this game could be if it didn’t actively try to ruin my life every time I boot it up. Apex is like a toxic ex who shows up in your dreams to remind you of the good times... right before pushing you off a cliff.",
+          "texto_procesado": "free cost sanity patience whatever scrap joy left season apex legend fast paced team based battle royale communication key great random teammate usually mute philosopher year old screaming dialect known mankind land loot third partied within second squad using every meta gun respawn forgot nerf watch teammate crouch walk around edge zone four mozambique sense toaster ranked system social experiment designed test many hour human waste slowly demoted people npc ping movement amazing gunplay slick server held together chewing gum hope cheater somewhere occasional nuisance entire population match genuinely hate fun actively try ruin life every time boot apex toxic ex show dream remind good time right pushing cliff",
+          "votado_positivo": false,
+          "horas_jugadas": 504.4
+        },
+        {
+          "texto_original": "This game is the epitome of headbutting a wall and being amazed that it hurts. I have had less pain from a 8ft log leaving a rear cavity. The dev's have about 6 brain cells between them and when they aren't with their mouths full on pro players meat they are endlessly and needlessly ruining what was and still could be the best br. \r\nFurthermore, ifykyk but this game makes me like requis getting requis'd by a bigger requis. \r\nIn addition to this, if this game doesnt improve, it will be my 13th reason.",
+          "texto_procesado": "epitome headbutting wall amazed hurt less pain ft log leaving rear cavity dev brain cell mouth full pro player meat endlessly needlessly ruining still best br furthermore ifykyk make requis getting requis bigger requis addition doesnt improve th reason",
+          "votado_positivo": false,
+          "horas_jugadas": 847.0
+        },
+        {
+          "texto_original": "The main mode keeps changing to keep people interested but all they really continue to do is make the game more complicated to play and you end up spending even more time collecting items . just to be one shot by professional players and/or cheaters . Ranked is only slightly more playable with random players because more complicated requires more teamwork and that is simply not a realistic expectation out of 80% of random players . Even the arcade mode games just are not much fun to play anymore . \n\nStill my favorite shooter but I haven't played 20 hours this year .",
+          "texto_procesado": "main mode keep changing keep people interested continue make complicated end spending even time collecting item shot professional player cheater ranked slightly playable random player complicated requires teamwork simply realistic expectation random player even arcade mode game much fun anymore still favorite shooter hour year",
+          "votado_positivo": false,
+          "horas_jugadas": 124.7
+        },
+        {
+          "texto_original": "If you want a game where every player you come across is at the highest rank 24/7 or the game is so hell bent on having a new meta that 2 characters are beyond broken and a weapon or two is so overpowered if you don't have it you are guaranteed to lose, welcome to this piece of shite. No matter your rank you will play against the second highest rank 80% of the time. Skill based matchmaking? You mean pretending your skill is so high you should only play against the best is what I was hoping you wanted. It's nice to watch videos on how to get better with this game, since the skill ceiling is so high you can't even see it, and you start getting a hang of how to play, and then the up and coming pro teams laser you from the other side of a poi and some how teleports behind you and infront of you simultaneously. You figure it's a fluke and after 5 hours of this ragebait simulator, you realize this is every game.\r\n\r\nHow about the meta and legends and loot pool. As another reviewer said, it's like they threw darts on a board and picked what they hit. The most random legends are buffed to god status and random ones are nerfed so much their pick rate hits zero. The unfortunate issue with the legends is that most players like only a few gameplay types so nearly half of the legends don't get much use. Instead of reworking these legends, EA decides to let them be or do the aforementioned buffing/nerfing at insane levels. We don't need a new meta based solely on the use of one legend. Games with win conditions are not fun at all. You don't have the latest legend that go so buffed they make you want to leave the match before you get obliterated? Guess you need to get better and try again.\r\n\r\nThe guns aren't any better. EA takes out random weapons from the loot pool, and will redesign a gun or two and make them so powerful they become win conditions. They also refuse to balance anything. Both the legends and guns are not balanced to any extent. Some guns become crutches, others win conditions, and some are so bad most people refuse to pick them up even if they need a gun. The devs really don't give a fart about making the game balanced or really interesting. Content only comes from these legend and gun changes. I guess if you like gambling and maxing out credit cards then there might be content for you. Pixels are worth $360 - $1000 trust me. When the game shuts down you've lost so much money you want to cry but at least you had fun doing it.",
+          "texto_procesado": "want every come across highest rank hell bent new meta character beyond broken weapon two overpowered guaranteed lose welcome piece shite matter rank second highest rank time skill based matchmaking mean pretending skill high best hoping wanted nice watch video better since skill ceiling high even see start getting hang coming pro team laser side poi teleports behind infront simultaneously figure fluke hour ragebait simulator realize every meta legend loot pool another reviewer said threw dart board picked hit random legend buffed god status random one nerfed much pick rate hit zero unfortunate issue legend player gameplay type nearly half legend much use instead reworking legend ea decides let aforementioned buffing nerfing insane level need new meta based solely use legend game win condition fun latest legend go buffed make want leave match obliterated guess need better try gun better ea take random weapon loot pool redesign gun two make powerful become win condition also refuse balance anything legend gun balanced extent gun become crutch others win condition bad people refuse pick even need gun devs give fart making balanced interesting content come legend gun change guess gambling maxing credit card might content pixel worth trust shuts lost much money want cry least fun",
+          "votado_positivo": false,
+          "horas_jugadas": 192.5
+        },
+        {
+          "texto_original": "[u]NOTE: I haven't played in a while so this is based on my past experiences.[/u]\n\nI've never seen the appeal of Battle Royale games and this was the first one I had ever played and it was just because my friends wanted me to.\n\n\nI had a problem on day two of playing the game: after finishing a session the game wouldn't close itself, steam couldn't close it, Task Manager couldn't close it, powershell couldn't close it. I couldn't even shutdown or restart my PC. So I had to force a shutdown which, [i] somehow[/i], completely broke my Windows installation. So instead I installed it on Linux and played for a while, on and off for a couple of months. \nIt isn't much fun to play solo so if your friends- like mine did- switch to a new game and if you're like me, you'll have little reason to play it.\n\n[h2]The Good[/h2]\n\nThe gunplay is pretty good but some of the guns feel a bit meh. Like most games, the devs struggle to properly balance them, at least from my short experience and anecdotes from my friends.\nThe movement is fantastic, genuinely some of the most fun movement mechanics in any FPS I've ever played and yes, I [b] will[/b] eventually play Titanfall 2 before anyone points out it's basically/exactly the same.\n\n[h2]The Bad[/h2]\n\nThe Monetization of the game is disgusting, it was probably the most expensive mainstream game for cosmetics at the time, especially for the high tier stuff, iirc and I could be wrong with this analogy, to get the best of the best stuff it would be like if you had to own every Pokemon card released in a series before you were even permitted to PAY for the most expensive card. \nIt used to be that you could pay for the first battlepass and as long as you played the entirety or majority of the battlepass you'd have earned enough premium currency to pay for the next but according to people I know whom still play (and the tons of videos people made complaining about this change when it happened), that is no longer the case.\nIf you do still play it, don't give them any money. If they stop getting money, things get cheaper, then you can consider buying something if you want to. Meaningless cosmetics only keep getting more and more expensive is because people still pay for them, if everyone voted with their wallet, they would be forced to lower the price.\n\n[h2]The Inconsequential[/h2]\n\nLong after I stopped playing the game they made the decision to disable access to Linux players and since I am certainly never going to play this on Windows because it broke my previous installation, now I can't even play it on Linux if I wanted to (also W10 is dead and W11 is trash, so that doesn't help). They blocked Linux users because, according to developers a \"significant amount of cheaters were using Linux\" (Not verbatim). Which sucks for legitimate players but oh well. I do not know if the game has improved after these changes or not, ask someone who still plays. I had already quit a long time ago so I didn't care too much, though I did have two achievements left to get which sucks.\n\n\n[h2] The tl;dr [/h2]avoid, there are better games around, maybe check it out if you start seeing a plethora of new people talking about 'how good it is now' if that ever happens. Not bad for my first and only experience of a battle royale game but poorly handled, definitely hasn't made me want to play any other Battle Royale games as I actually much preferred the Arena mode.",
+          "texto_procesado": "note based past experience never seen appeal battle royale game first ever friend wanted problem day two finishing session close steam close task manager close powershell close even shutdown restart pc force shutdown somehow completely broke window installation instead installed linux couple month much fun solo friend mine switch new little reason good gunplay pretty good gun feel bit meh game devs struggle properly balance least short experience anecdote friend movement fantastic genuinely fun movement mechanic fps ever yes eventually titanfall anyone point basically exactly bad monetization disgusting probably expensive mainstream cosmetic time especially high tier stuff iirc wrong analogy best best stuff every pokemon card released series even permitted pay expensive card used pay first battlepass long entirety majority battlepass earned enough premium currency pay next according people know still ton video people made complaining change happened longer case still give money stop getting money thing cheaper consider buying something want meaningless cosmetic keep getting expensive people still pay everyone voted wallet forced lower price inconsequential long stopped made decision disable access linux player since certainly never going window broke previous installation even linux wanted also dead trash help blocked linux user according developer significant amount cheater using linux verbatim suck legitimate player oh well know improved change ask someone still play already quit long time ago care much though two achievement left suck tl dr avoid better game around maybe check start seeing plethora new people talking good ever happens bad first experience battle royale poorly handled definitely made want battle royale game actually much preferred arena mode",
+          "votado_positivo": false,
+          "horas_jugadas": 88.3
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 53,
+      "porcentaje": 14.4,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.133388894185885
+        },
+        {
+          "palabra": "love",
+          "score": 0.09153810135852289
+        },
+        {
+          "palabra": "great",
+          "score": 0.07044102269315099
+        },
+        {
+          "palabra": "still",
+          "score": 0.034376405043451984
+        },
+        {
+          "palabra": "still fun",
+          "score": 0.03425648851783048
+        },
+        {
+          "palabra": "good",
+          "score": 0.03292154313544324
+        },
+        {
+          "palabra": "movement",
+          "score": 0.030615992720155395
+        },
+        {
+          "palabra": "fortnite",
+          "score": 0.029469189555756753
+        },
+        {
+          "palabra": "apex",
+          "score": 0.028471931430841212
+        },
+        {
+          "palabra": "dying",
+          "score": 0.028150134980104866
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.025748005292663908
+        },
+        {
+          "palabra": "fun great",
+          "score": 0.024173590907468637
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "This is a good game i reccomend ( i love the wildcard mode) its pretty awesome . 9/10",
+          "texto_procesado": "good reccomend love wildcard mode pretty awesome",
+          "votado_positivo": true,
+          "horas_jugadas": 38.7
+        },
+        {
+          "texto_original": "not quite what it used to be but is still fun.",
+          "texto_procesado": "quite used still fun",
+          "votado_positivo": true,
+          "horas_jugadas": 67.8
+        },
+        {
+          "texto_original": "its fun but... The SBMM is annoying.",
+          "texto_procesado": "fun sbmm annoying",
+          "votado_positivo": true,
+          "horas_jugadas": 24.8
+        },
+        {
+          "texto_original": "game is lowk dying but still hella fun",
+          "texto_procesado": "lowk dying still hella fun",
+          "votado_positivo": true,
+          "horas_jugadas": 127.7
+        },
+        {
+          "texto_original": "it is a fun game has great mechs and it is a fun learing curve",
+          "texto_procesado": "fun great mechs fun learing curve",
+          "votado_positivo": true,
+          "horas_jugadas": 24.1
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 49,
+      "porcentaje": 13.32,
+      "palabras_clave": [
+        {
+          "palabra": "shit",
+          "score": 0.06746194079401592
+        },
+        {
+          "palabra": "as",
+          "score": 0.04323050416757721
+        },
+        {
+          "palabra": "make want",
+          "score": 0.02971622740087496
+        },
+        {
+          "palabra": "awful",
+          "score": 0.028845172646179074
+        },
+        {
+          "palabra": "rather",
+          "score": 0.025875246601069265
+        },
+        {
+          "palabra": "make",
+          "score": 0.02557897650735482
+        },
+        {
+          "palabra": "thing",
+          "score": 0.025314436975836702
+        },
+        {
+          "palabra": "linux",
+          "score": 0.024796436748202026
+        },
+        {
+          "palabra": "ever",
+          "score": 0.024718522269599086
+        },
+        {
+          "palabra": "use",
+          "score": 0.02396684520950919
+        },
+        {
+          "palabra": "steam",
+          "score": 0.021884720884126182
+        },
+        {
+          "palabra": "sweat",
+          "score": 0.02151598547976697
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "the game keep crashing mid match it ruin my day",
+          "texto_procesado": "keep crashing mid match ruin day",
+          "votado_positivo": false,
+          "horas_jugadas": 55.9
+        },
+        {
+          "texto_original": "Lots of cheating... Honestly, i'm not sure it was ever good.",
+          "texto_procesado": "lot cheating honestly sure ever good",
+          "votado_positivo": false,
+          "horas_jugadas": 80.7
+        },
+        {
+          "texto_original": "cant buy APEX COINS WITH MY STEAM WALLET OVER 10$ I QUIT!!!",
+          "texto_procesado": "cant buy apex coin steam wallet quit",
+          "votado_positivo": false,
+          "horas_jugadas": 64.0
+        },
+        {
+          "texto_original": "i'd rather hang off my balcony by my left testi",
+          "texto_procesado": "rather hang balcony left testi",
+          "votado_positivo": false,
+          "horas_jugadas": 69.2
+        },
+        {
+          "texto_original": "game is poo poo stinky",
+          "texto_procesado": "poo poo stinky",
+          "votado_positivo": false,
+          "horas_jugadas": 51.0
+        }
+      ]
+    }
+  ],
+  "labels": [
+    2,
+    4,
+    1,
+    2,
+    0,
+    3,
+    5,
+    3,
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    4,
+    0,
+    3,
+    0,
+    5,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    1,
+    4,
+    3,
+    3,
+    1,
+    3,
+    5,
+    4,
+    4,
+    4,
+    0,
+    4,
+    2,
+    5,
+    3,
+    1,
+    4,
+    1,
+    3,
+    0,
+    2,
+    3,
+    4,
+    3,
+    0,
+    0,
+    3,
+    0,
+    3,
+    4,
+    0,
+    0,
+    1,
+    3,
+    3,
+    3,
+    0,
+    3,
+    1,
+    4,
+    4,
+    3,
+    4,
+    0,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    0,
+    3,
+    0,
+    4,
+    1,
+    2,
+    0,
+    4,
+    1,
+    5,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    3,
+    5,
+    0,
+    1,
+    4,
+    3,
+    4,
+    4,
+    5,
+    1,
+    3,
+    3,
+    3,
+    4,
+    0,
+    0,
+    3,
+    1,
+    4,
+    5,
+    3,
+    4,
+    3,
+    2,
+    0,
+    0,
+    5,
+    2,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    2,
+    4,
+    4,
+    1,
+    0,
+    1,
+    4,
+    0,
+    3,
+    1,
+    1,
+    0,
+    5,
+    1,
+    5,
+    3,
+    0,
+    3,
+    3,
+    2,
+    0,
+    1,
+    3,
+    0,
+    1,
+    4,
+    3,
+    1,
+    5,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    5,
+    3,
+    3,
+    5,
+    1,
+    4,
+    0,
+    4,
+    5,
+    3,
+    0,
+    0,
+    1,
+    0,
+    0,
+    5,
+    5,
+    2,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    2,
+    5,
+    4,
+    4,
+    2,
+    4,
+    0,
+    3,
+    0,
+    3,
+    5,
+    4,
+    0,
+    3,
+    4,
+    3,
+    1,
+    0,
+    4,
+    5,
+    1,
+    3,
+    5,
+    3,
+    3,
+    1,
+    5,
+    0,
+    4,
+    5,
+    0,
+    2,
+    3,
+    1,
+    5,
+    0,
+    0,
+    4,
+    1,
+    1,
+    3,
+    1,
+    2,
+    2,
+    1,
+    0,
+    0,
+    2,
+    0,
+    3,
+    2,
+    1,
+    2,
+    1,
+    3,
+    3,
+    0,
+    4,
+    4,
+    3,
+    2,
+    5,
+    0,
+    5,
+    0,
+    1,
+    3,
+    4,
+    3,
+    2,
+    1,
+    5,
+    0,
+    4,
+    5,
+    3,
+    1,
+    3,
+    0,
+    0,
+    5,
+    2,
+    0,
+    1,
+    0,
+    2,
+    2,
+    2,
+    1,
+    4,
+    5,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2,
+    5,
+    1,
+    5,
+    5,
+    3,
+    5,
+    5,
+    4,
+    1,
+    0,
+    5,
+    0,
+    3,
+    0,
+    1,
+    5,
+    2,
+    1,
+    2,
+    0,
+    3,
+    0,
+    1,
+    0,
+    4,
+    3,
+    3,
+    3,
+    1,
+    1,
+    2,
+    0,
+    0,
+    2,
+    0,
+    5,
+    0,
+    1,
+    3,
+    5,
+    1,
+    2,
+    1,
+    0,
+    4,
+    0,
+    1,
+    4,
+    1,
+    0,
+    5,
+    1,
+    5,
+    0,
+    1,
+    4,
+    3,
+    1,
+    2,
+    0,
+    1,
+    0,
+    5,
+    5,
+    3,
+    0,
+    5,
+    3,
+    4,
+    5,
+    1,
+    1,
+    4,
+    4
+  ]
+}

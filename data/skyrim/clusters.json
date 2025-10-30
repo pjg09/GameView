@@ -1,0 +1,904 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 142,
+      "porcentaje": 30.67,
+      "palabras_clave": [
+        {
+          "palabra": "best",
+          "score": 0.052969875336507384
+        },
+        {
+          "palabra": "skyrim",
+          "score": 0.03514154700417002
+        },
+        {
+          "palabra": "ever",
+          "score": 0.033108935320403134
+        },
+        {
+          "palabra": "still",
+          "score": 0.03307035778428812
+        },
+        {
+          "palabra": "time",
+          "score": 0.029396606800203316
+        },
+        {
+          "palabra": "game",
+          "score": 0.02697755888974692
+        },
+        {
+          "palabra": "dragon",
+          "score": 0.026927658506607534
+        },
+        {
+          "palabra": "good",
+          "score": 0.02383992829470411
+        },
+        {
+          "palabra": "best ever",
+          "score": 0.023044768709557212
+        },
+        {
+          "palabra": "classic",
+          "score": 0.022935537114834956
+        },
+        {
+          "palabra": "year",
+          "score": 0.02131364938512142
+        },
+        {
+          "palabra": "greatest",
+          "score": 0.01923909705174614
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Definitely one of the best fantasy RPGs of all time",
+          "texto_procesado": "definitely best fantasy rpgs time",
+          "votado_positivo": true,
+          "horas_jugadas": 144.6
+        },
+        {
+          "texto_original": "It's Skyrim (Don't buy this version, get the special edition)",
+          "texto_procesado": "skyrim buy version special edition",
+          "votado_positivo": true,
+          "horas_jugadas": 162.5
+        },
+        {
+          "texto_original": "not much to say here, with mods one the best RPG's",
+          "texto_procesado": "much say mod best rpg",
+          "votado_positivo": true,
+          "horas_jugadas": 133.4
+        },
+        {
+          "texto_original": "This is the best Elder Scrolls game ever made.",
+          "texto_procesado": "best elder scroll ever made",
+          "votado_positivo": true,
+          "horas_jugadas": 115.0
+        },
+        {
+          "texto_original": "Oh yeah defntly recamend it damm my spelling but yeah its a 100% yes for this game.",
+          "texto_procesado": "oh yeah defntly recamend damm spelling yeah yes",
+          "votado_positivo": true,
+          "horas_jugadas": 122.1
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 115,
+      "porcentaje": 24.84,
+      "palabras_clave": [
+        {
+          "palabra": "great",
+          "score": 0.04618454031913581
+        },
+        {
+          "palabra": "world",
+          "score": 0.04235573809778999
+        },
+        {
+          "palabra": "story",
+          "score": 0.032890341254573366
+        },
+        {
+          "palabra": "hour",
+          "score": 0.03184520164212145
+        },
+        {
+          "palabra": "worth",
+          "score": 0.028070432063886094
+        },
+        {
+          "palabra": "money",
+          "score": 0.027271719805563473
+        },
+        {
+          "palabra": "open",
+          "score": 0.024602916196268445
+        },
+        {
+          "palabra": "skyrim",
+          "score": 0.02449633721089886
+        },
+        {
+          "palabra": "fun",
+          "score": 0.02438068375522942
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.024174455433131747
+        },
+        {
+          "palabra": "mod",
+          "score": 0.0232789568087381
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.02324161815002485
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Very rich and open world with lots of great characters and  content.",
+          "texto_procesado": "rich open world lot great character content",
+          "votado_positivo": true,
+          "horas_jugadas": 99.3
+        },
+        {
+          "texto_original": "Classic game, so much to do I forgot to complete the main story. Worth replaying.",
+          "texto_procesado": "classic much forgot complete main story worth replaying",
+          "votado_positivo": true,
+          "horas_jugadas": 108.6
+        },
+        {
+          "texto_original": "Skyrim is a true masterpiece of open-world RPGs. Whether you're fighting dragons, exploring ancient ruins, or getting lost in side quests you didn’t plan to take, every journey feels unique. Its world pulls you in and never really lets you go. Even after countless hours, it still surprises.  9.5/10",
+          "texto_procesado": "skyrim true masterpiece open world rpgs whether fighting dragon exploring ancient ruin getting lost side quest plan take every journey feel unique world pull never let go even countless hour still surprise",
+          "votado_positivo": true,
+          "horas_jugadas": 300.0
+        },
+        {
+          "texto_original": "Skyrim: the only game where I set out to save the world, but instead spent 200 hours stealing cheese wheels, adopting dogs, and shouting bandits off cliffs. The freedom is insane, the world is gorgeous, and yes, I’m still playing it 10+ years later.\n11/10—would take an arrow to the knee again.",
+          "texto_procesado": "skyrim set save world instead spent hour stealing cheese wheel adopting dog shouting bandit cliff freedom insane world gorgeous yes still year later take arrow knee",
+          "votado_positivo": true,
+          "horas_jugadas": 124.3
+        },
+        {
+          "texto_original": "main quest bugged out",
+          "texto_procesado": "main quest bugged",
+          "votado_positivo": false,
+          "horas_jugadas": 74.9
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 81,
+      "porcentaje": 17.49,
+      "palabras_clave": [
+        {
+          "palabra": "bethesda",
+          "score": 0.10933979423644491
+        },
+        {
+          "palabra": "support",
+          "score": 0.053191513342460126
+        },
+        {
+          "palabra": "company",
+          "score": 0.048412408465214614
+        },
+        {
+          "palabra": "political",
+          "score": 0.03859314443018961
+        },
+        {
+          "palabra": "developer",
+          "score": 0.031744737611833045
+        },
+        {
+          "palabra": "charlie",
+          "score": 0.030668313152290273
+        },
+        {
+          "palabra": "violence",
+          "score": 0.03046665577870032
+        },
+        {
+          "palabra": "assassination",
+          "score": 0.02989990593227679
+        },
+        {
+          "palabra": "game",
+          "score": 0.029629353788148564
+        },
+        {
+          "palabra": "kirk",
+          "score": 0.028676693970155792
+        },
+        {
+          "palabra": "charlie kirk",
+          "score": 0.026739547338951727
+        },
+        {
+          "palabra": "death",
+          "score": 0.02571679166490319
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Shame on you Bethesda for supporting employees that promote violence for differing opinions!\nR.I.P Charlie Kirk",
+          "texto_procesado": "shame bethesda supporting employee promote violence differing opinion charlie kirk",
+          "votado_positivo": false,
+          "horas_jugadas": 245.5
+        },
+        {
+          "texto_original": "Antifa comments in your games? Posting a clip of it on the 13th?\n\nGlad to know so that I can never buy your games again.\n\nRIP Charlie Kirk",
+          "texto_procesado": "antifa comment game posting clip th glad know never buy game rip charlie kirk",
+          "votado_positivo": false,
+          "horas_jugadas": 112.3
+        },
+        {
+          "texto_original": "Strongly disagree with celebrating the assassination of people who disagree with you, Strongly agree with pirating games from Microsoft these days though.",
+          "texto_procesado": "strongly disagree celebrating assassination people disagree strongly agree pirating game microsoft day though",
+          "votado_positivo": false,
+          "horas_jugadas": 82.5
+        },
+        {
+          "texto_original": "Bethesda is an awful company, please do not support them.",
+          "texto_procesado": "bethesda awful company please support",
+          "votado_positivo": false,
+          "horas_jugadas": 228.8
+        },
+        {
+          "texto_original": "Reap what you sow. I don't care if you fire the person(s) I still won't buy another game from this company.",
+          "texto_procesado": "reap sow care fire person still buy another company",
+          "votado_positivo": false,
+          "horas_jugadas": 175.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 77,
+      "porcentaje": 16.63,
+      "palabras_clave": [
+        {
+          "palabra": "skyrim",
+          "score": 0.06094379809214347
+        },
+        {
+          "palabra": "mod",
+          "score": 0.05380058261882686
+        },
+        {
+          "palabra": "time",
+          "score": 0.04489906018490611
+        },
+        {
+          "palabra": "bethesda",
+          "score": 0.03897891187549305
+        },
+        {
+          "palabra": "world",
+          "score": 0.038041356217799194
+        },
+        {
+          "palabra": "quest",
+          "score": 0.03756942082370077
+        },
+        {
+          "palabra": "even",
+          "score": 0.037200319617139405
+        },
+        {
+          "palabra": "still",
+          "score": 0.0366833369082138
+        },
+        {
+          "palabra": "game",
+          "score": 0.03382797804481565
+        },
+        {
+          "palabra": "make",
+          "score": 0.029203524535174573
+        },
+        {
+          "palabra": "story",
+          "score": 0.028607528966503284
+        },
+        {
+          "palabra": "good",
+          "score": 0.027889511162358133
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "How I Died (and Thrived) in Skyrim\n\nI wake up in the back of a cart. Some guy across from me says, “Hey, you. You’re finally awake.” Ten minutes later I’m screaming at a dragon in my underwear. Classic Bethesda start.\n\nStep 1: Character Creation Crisis\n\nI spend 45 minutes making my Nord warrior… then immediately regret it when I see someone roleplaying as a Khajiit thief with a cool backstory. Doesn’t matter though — I’ll just put a bucket on my head and steal cheese wheels anyway.\n\nStep 2: The Real Main Quest\n\nThe game says: “Go fight the dragon!”\nI say: “No thanks, I’m busy collecting 72 cabbages and adopting a dog named Vigilance.”\nBefore long, I’ve joined every guild, married someone I met five minutes ago, and shoved 10,000 pounds of loot into Lydia’s backpack.\n\nStep 3: My First Death\n\nI see a giant in the distance. I poke it once with my iron sword.\nThe giant responds by sending me into low orbit. NASA still tracking me.\nRespawn. Lesson learned: giants do not play around.\n\nStep 4: Shout It Out\n\nFinally get the Dragonborn shout. The Greybeards say, “Use your voice for balance.”\nI immediately use it to launch chickens, guards, and sometimes myself off mountains. Responsible hero? Not in this timeline.\n\nStep 5: Crafting Addiction\n\nI tell myself I’ll only smith a few daggers. Suddenly, it’s 3 a.m. and I’m level 100 Smithing, wearing Dragonbone armor, and still broke because I forgot to invest in Speech. So I sell priceless artifacts for 50 gold and a bucket.\n\nStep 6: The Legendary Death\n\nSneaking through a cave, I step on a pressure plate. Ten poison darts later, I’m dead. My follower says, “I’ll take care of it.” She then dies instantly. Reload. Pretend it didn’t happen.\n\nStep 7: Respawn & Redemption\n\nI return, loot the chest, quicksave, and immediately get one-shot by a Draugr Deathlord. I scream, reload, then do the exact same thing again. That’s the true Skyrim experience.\n\n⭐ Final Verdict:\n\nSkyrim isn’t about dragons or saving the world. It’s about:\n\nCollecting every cheese wheel in Whiterun\n\nGetting murdered by giants at level 5\n\nShouting cabbages off cliffs\n\nAnd forgetting the main quest exists for 100 hours\n\n10/10 — would Fus Ro Dah Lydia off High Hrothgar again.",
+          "texto_procesado": "died thrived skyrim wake back cart guy across say hey finally awake ten minute later screaming dragon underwear classic bethesda start step character creation crisis spend minute making nord warrior immediately regret see someone roleplaying khajiit thief cool backstory matter though put bucket head steal cheese wheel anyway step real main quest say go fight dragon say thanks busy collecting cabbage adopting dog named vigilance long joined every guild married someone met five minute ago shoved pound loot lydia backpack step first death see giant distance poke iron sword giant responds sending low orbit nasa still tracking respawn lesson learned giant around step shout finally dragonborn shout greybeard say use voice balance immediately use launch chicken guard sometimes mountain responsible hero timeline step crafting addiction tell smith dagger suddenly level smithing wearing dragonbone armor still broke forgot invest speech sell priceless artifact gold bucket step legendary death sneaking cave step pressure plate ten poison dart later dead follower say take care dy instantly reload pretend happen step respawn redemption return loot chest quicksave immediately shot draugr deathlord scream reload exact thing true skyrim experience final verdict skyrim dragon saving world collecting every cheese wheel whiterun getting murdered giant level shouting cabbage cliff forgetting main quest exists hour fus ro dah lydia high hrothgar",
+          "votado_positivo": true,
+          "horas_jugadas": 97.4
+        },
+        {
+          "texto_original": "Ahoy, Swoonds here.\r\nToday, I’m reviewing a little game you might’ve heard of — it’s called Skyrim.\r\nOtherwise known as:\r\n🗿 “Todd Howard’s Retirement Fund”\r\n🐲 “The Game That Never Dies”\r\n🐐 “The Most Modded Thing on Earth Besides Your Stepdad’s 2003 Honda Civic”\r\n\r\n🔥 Premise\r\nThe Elder Scrolls V: Skyrim is a game where you play as the Dragonborn, a powerful hero born with the soul of a dragon and the voice of a very angry Nordic man having a stroke.\r\nYour job?\r\nScream people into submission, kill Alduin the World-Eater, and hoard cabbages until your PC explodes.\r\n\r\nYou start in a cart.\r\nYou end as a god.\r\nEverything in between is optional, because like every Bethesda RPG, the main quest is the least interesting part of the game.\r\n\r\n⚔️ Gameplay – Cheese is a Weapon\r\nSkyrim is a game where you can:\r\n\r\nGet mugged by a man wearing nothing but a hat and confidence\r\n\r\nMurder a dragon using only a bucket and the power of infinite crouch walking\r\n\r\nBecome the Archmage of a prestigious college despite having cast a total of two sparks and a healing spell\r\n\r\nYou can be:\r\n\r\nA stealth archer (because we all are)\r\n\r\nA pure mage (until you run out of mana and get punched to death by a wolf)\r\n\r\nOr a melee warrior who carries 4,000 wheels of cheese because stamina is for peasants\r\n\r\nYou level skills by doing things — like jumping, sneaking, or spending 6 hours in a blacksmithing menu trying to figure out how iron daggers are the secret to immortality.\r\n\r\nAnd magic?\r\nMagic is great.\r\nYou cast a fireball, it hits a wall.\r\nYou cast illusion, and now everyone’s fighting a chicken.\r\nYou summon a Daedra, he mocks your build, and leaves.\r\n\r\n🗺️ World – Empty, Beautiful, and Filled With Bandits\r\nSkyrim is massive.\r\nIt’s got 9 holds, dozens of dungeons, and enough Nordic ruins to qualify as a UNESCO heritage site.\r\n\r\nThe world is beautiful — at least until you install 400 mods and turn it into a high-fidelity hellscape where your PC runs at 3 FPS and everyone has anime eyes.\r\n\r\nCities?\r\nFunctional.\r\nPopulated by about 12 people per town.\r\nHalf of them are essential NPCs.\r\nThe other half are walking glitch triggers.\r\n\r\nGo into any dungeon and you’ll experience one of the following:\r\n\r\nA puzzle that requires you to turn three animal statues until the door opens\r\n\r\nA boss fight with a Draugr Deathlord who shouts you into a ragdolling orbit\r\n\r\nAccidentally stepping on a pressure plate and eating 37 arrows in slow motion\r\n\r\nBut hey, it’s immersive.\r\n\r\n🧠 AI and Dialogue – “Let Me Guess... Someone Stole Your Sweetroll.”\r\nThe AI in Skyrim is revolutionary.\r\nAnd by that, I mean they will:\r\n\r\nWalk into fire repeatedly\r\n\r\nDetect you after you've murdered their entire family with a spoon\r\n\r\nForget about your crimes if you crouch behind a chair for 3 seconds\r\n\r\nGuards are philosophers:\r\n\r\n“No lollygagging.”\r\n“I used to be an adventurer like you…”\r\n“I’m sworn to carry your burdens…”\r\n\r\nAnd that last one?\r\nThat’s Lydia.\r\nShe’s your first companion.\r\nShe will:\r\n\r\nBlock every doorway\r\n\r\nTrigger every trap\r\n\r\nDie instantly unless you play on Easy\r\nBut you’ll still love her because you’re lonely and fast traveling makes her teleport like a damn Stand user.\r\n\r\n💀 Bugs – Bethesda’s Most Beloved Feature\r\nYou haven’t played Skyrim unless:\r\n\r\nA giant hit you into the stratosphere\r\n\r\nA dragon spawned inside a wall and yelled at you from the void\r\n\r\nA mammoth fell from the sky\r\n\r\nYou got softlocked in a wedding because you married a corpse\r\n\r\nBut that’s the charm.\r\nSkyrim isn’t a bug-free experience.\r\nIt’s a Bethesda experience™ — every glitch is a feature, and every patch breaks three other things.\r\n\r\n💍 Mods – The Real Game\r\nAfter 2 hours, you realize something profound:\r\nThe base game is just a mod loader.\r\n\r\nWant to ride Thomas the Tank Engine instead of a dragon?\r\nYou can.\r\nWant to turn Skyrim into Dark Souls?\r\nDone.\r\nWant all the women to have anime proportions and every man to look like Geralt on steroids?\r\nIt’s already installed.\r\nAccidentally. By Nexus Mod Manager.\r\nTwice.\r\n\r\nSkyrim is the only game where modding becomes a secondary lifestyle, where your save file becomes so unstable that blinking at the wrong angle causes Blue Screen of Death.\r\n\r\n💦 Romance – Your Wife Lives in a Broom Closet\r\nYou can marry anyone.\r\nWell, almost anyone.\r\nYou bring them an amulet, do a fetch quest, and boom — you’re wed.\r\nNo courtship. No buildup. Just immediate domestic servitude.\r\n\r\nThey open a store.\r\nYou never visit.\r\nYou steal from them.\r\nThey smile.\r\n\r\nTruly, a healthy relationship.\r\n\r\n🧠 Final Thoughts\r\nSkyrim is like your favorite hoodie.\r\nOld, a little torn, filled with regrets, but you always come back to it.\r\n\r\nIt’s comfy.\r\nIt’s familiar.\r\nAnd with mods, it becomes anything.\r\n\r\nOne day, you’re a humble bard.\r\nThe next, you’re riding Macho Man Randy Savage through a field of ultra-HD femboys with a gun that shoots cheese wheels.\r\n\r\nSkyrim gets 10/10 not because it’s perfect —\r\nbut because it’s limitless.\r\n\r\nAs always, more content to come.\r\nStay safe.\r\nAnd remember:\r\nNever install 500 mods at once unless you want to see god.",
+          "texto_procesado": "ahoy swoonds today reviewing little might heard called skyrim otherwise known todd howard retirement fund never dy modded thing earth besides stepdad honda civic premise elder scroll skyrim dragonborn powerful hero born soul dragon voice angry nordic man stroke job scream people submission kill alduin world eater hoard cabbage pc explodes start cart end god everything optional every bethesda rpg main quest least interesting part gameplay cheese weapon skyrim mugged man wearing nothing hat confidence murder dragon using bucket power infinite crouch walking become archmage prestigious college despite cast total two spark healing spell stealth archer pure mage run mana punched death wolf melee warrior carry wheel cheese stamen peasant level skill thing jumping sneaking spending hour blacksmithing menu trying figure iron dagger secret immortality magic magic great cast fireball hit wall cast illusion everyone fighting chicken summon daedra mock build leaf world empty beautiful filled bandit skyrim massive hold dozen dungeon enough nordic ruin qualify unesco heritage site world beautiful least install mod turn high fidelity hellscape pc run fps everyone anime eye city functional populated people per town half essential npc half walking glitch trigger go dungeon experience following puzzle requires turn three animal statue door open bos fight draugr deathlord shout ragdolling orbit accidentally stepping pressure plate eating arrow slow motion hey immersive ai dialogue let guess someone stole sweetroll ai skyrim revolutionary mean walk fire repeatedly detect murdered entire family spoon forget crime crouch behind chair second guard philosopher lollygagging used adventurer sworn carry burden last lydia first companion block every doorway trigger every trap die instantly unless easy still love lonely fast traveling make teleport damn stand user bug bethesda beloved feature skyrim unless giant hit stratosphere dragon spawned inside wall yelled void mammoth fell sky softlocked wedding married corpse charm skyrim bug free experience bethesda experience every glitch feature every patch break three thing mod real hour realize something profound base mod loader want ride thomas tank engine instead dragon want turn skyrim dark soul done want woman anime proportion every man look geralt steroid already installed accidentally nexus mod manager twice skyrim modding becomes secondary lifestyle save file becomes unstable blinking wrong angle cause blue screen death romance wife life broom closet marry anyone well almost anyone bring amulet fetch quest boom wed courtship buildup immediate domestic servitude open store never visit steal smile truly healthy relationship final thought skyrim favorite hoodie old little torn filled regret always come back comfy familiar mod becomes anything day humble bard next riding macho man randy savage field ultra hd femboys gun shoot cheese wheel skyrim get perfect limitless always content come stay safe remember never install mod unless want see god",
+          "votado_positivo": true,
+          "horas_jugadas": 550.6
+        },
+        {
+          "texto_original": "The (not so) recent (anymore) release of the Oblivion Remaster has inspired me to do another playthrough of good ol' Skyrim. It was the first Elder Scrolls title I really engaged with back in the day, before I even got Steam.\n\n[h3]The Good[/h3]\nAnd I have to say, the first 30-40 hours have flown by in a blink. The atmosphere of the game, its outdoor environments, music and the general gameplay loop of \"go to location, kill everything in the dungeon, travel back to the city to sell the loot\" are still top notch. \n\nI've once heard it said that Bethesda games are one of a kind of post-apocalyptic/fantasy life sim games and I tend to agree. The time you put into the activities of your character, training your skills, sorting your items and furnishing your home feels good. The map is vast, its likely there are dungeons that you haven't seen after hundreds of hours of playtime. There are thousands of mods for new locations, items, NPCs etc...\n\n[h3]The Bad[/h3]\n...but its also a 14 year old game. It was released for the PS3/Xbox360 era of gaming consoles. The graphics are dated, the performance is limited by the hardware it was designed for. Mods like [url=https://steamcommunity.com/sharedfiles/filedetails/?id=8122]SkyUI[/url] are basically mandatory to navigate your inventory on PC.\n\nAnd its a Bethesda game in every negative sense as well, infamous for the number of bugs they have. Be ready to press F5 every 30 seconds to quicksave, because you will need it. Quests break, animations get stuck, and the game reliably crashes when tab-ing out during loading screens, sometimes when combat becomes too complex or even after saving the game.\n\n[h3]The Ugly[/h3]\nQuicksaving is important in combat as well, as dragons can and will execute you with a killmove while you're still at ~40% hp. High level draugr can use their shouts to stunlock you into a ragdoll animation, during which you can still receive damage while your geriatric dragonborn slowly crawls upright again.\n\nAnd this is just the beginning of the many ways Skyrim is just... shallow. \n\nFor the playthrough I just finished, I've used [url=steamcommunity.com/sharedfiles/filedetails/?id=496978857]Ordinator[/url],  [url=steamcommunity.com/sharedfiles/filedetails/?id=508411973]Apocalypse[/url] and their [url=steamcommunity.com/sharedfiles/filedetails/?id=508411973]compatibility patch[/url] to have slightly more interesting effects and synergies in my perks/spells than \n\n[list]  \n[*] X% more weapon damage per rank + a bit more critical/bleed damage or armor penetration depending on weapon type\n[*] Y% more spell damage per rank + some additional effect depending on the element if the target is below ~20% hp\n[*] your spells now cost Z% less and/or affect enemies of an indeterminable higher level than before.\n[/list]\n\nAside from developing your character through mechanics, you can of course also attempt to express them through roleplay. I say \"attempt\" because the game does everything to funnel you into each of its major quest-lines, even if you maybe don't want to join a given faction this playthrough. \n\nDo you want to play a warrior who has no interest in magic, but still wants to make use of the finest enchanting services in the province for your weapons? Too bad, the only way to access the Mage College automatically enrolls you into its coursework, no option to decline. The merchant for alteration magic will now always await you for your first lesson, even if you have no desire in being fast tracked into the archmage office via the quest-line. If you do not want to pledge your soul to a daedric prince for potentially the rest of your mortal existence and beyond, then you're lucky if you can refuse at all, even if it means that relevant NPCs will keep standing around, waiting indefinitely for you to accept.\n\nAnd those are just some of the more obvious pitfalls of how the game treats roleplay. You cannot meaningfully challenge the philosophies of different factions and you don't gain meaningful influence when you become their leader (beyond sometimes impressing guards with a dialogue line). \n\nThere is a point at which I begun to second guess some of the decisions made in this game. How Bethesda doesn't seem to know how long 20 years are by making an character wait that long before retrieving the journal of a murder victim. By making a medieval society strange by allowing a ten year old to live alone in his house performing murder rituals. How seemingly no temple adopts orphans, instead sending them to an orphanage explicitly located in another city. Every skin texture is dirty in some way, even if NPCs are noble or living in one of the mild climate regions of the province.\n\nThat's even more strange when considering that if a dungeon is not a nordic/dwarven ruin or ice cave, then its likely sopping wet. No environment is complete without a waterfall with droplets rain from the remaining ceiling, yet the people of Skyrim are happy to unroll their animal hide rugs, store wheat bundles and place their bedrolls. How nobody dies from pneumonia is beyond me.\n\nI guess I just like to think too much about the world of the game, when I'm just supposed to enjoy the northern lights and play sneak-archer fantasy life sim.\n\n[h3]The TL;DR[/h3]\nGet it while it's on sale and play it on a potato, there is fun to be had. But for a truly great experience, time has moved on and there are better games out there.",
+          "texto_procesado": "recent anymore release oblivion remaster inspired another playthrough good ol skyrim first elder scroll title engaged back day even steam good say first hour flown blink atmosphere outdoor environment music general gameplay loop go location kill everything dungeon travel back city sell loot still top notch heard said bethesda game kind post apocalyptic fantasy life sim game tend agree time put activity character training skill sorting item furnishing home feel good map vast likely dungeon seen hundred hour playtime thousand mod new location item npc etc bad also year old released xbox era gaming console graphic dated performance limited hardware designed mod url basically mandatory navigate inventory pc bethesda every negative sense well infamous number bug ready press every second quicksave need quest break animation stuck reliably crash tab ing loading screen sometimes combat becomes complex even saving ugly quicksaving important combat well dragon execute killmove still hp high level draugr use shout stunlock ragdoll animation still receive damage geriatric dragonborn slowly crawl upright beginning many way skyrim shallow playthrough finished used url steamcommunity com sharedfiles filedetails id ordinator url url steamcommunity com sharedfiles filedetails id apocalypse url url steamcommunity com sharedfiles filedetails id compatibility patch url slightly interesting effect synergy perk spell list weapon damage per rank bit critical bleed damage armor penetration depending weapon type spell damage per rank additional effect depending element target hp spell cost less affect enemy indeterminable higher level list aside developing character mechanic course also attempt express roleplay say attempt everything funnel major quest line even maybe want join given faction playthrough want warrior interest magic still want make use finest enchanting service province weapon bad way access mage college automatically enrolls coursework option decline merchant alteration magic always await first lesson even desire fast tracked archmage office via quest line want pledge soul daedric prince potentially rest mortal existence beyond lucky refuse even mean relevant npc keep standing around waiting indefinitely accept obvious pitfall treat roleplay meaningfully challenge philosophy different faction gain meaningful influence become leader beyond sometimes impressing guard dialogue line point begun second guess decision made bethesda seem know long year making character wait long retrieving journal murder victim making medieval society strange allowing ten year old live alone house performing murder ritual seemingly temple adopts orphan instead sending orphanage explicitly located another city every skin texture dirty way even npc noble living mild climate region province even strange considering dungeon nordic dwarven ruin ice cave likely sopping wet environment complete without waterfall droplet rain remaining ceiling yet people skyrim happy unroll animal hide rug store wheat bundle place bedroll nobody dy pneumonia beyond guess think much world supposed enjoy northern light sneak archer fantasy life sim tl dr sale potato fun truly great experience time moved better game",
+          "votado_positivo": true,
+          "horas_jugadas": 291.4
+        },
+        {
+          "texto_original": "\"Skyrim is the only game where I murdered a man, stole his shoes, adopted his kid, and got praised for it by the Jarl.\"\n\nYou ever play a game so good… you forgot to pay your rent?\n\nThat’s Skyrim.\nThis game will ruin your social life and you’ll thank it like it just gave you a scholarship.\n\nFirst off — you start off about to be executed. Like straight up. You’re on your knees, head on the block, and you’re thinkin’ “Damn. I didn’t even DO anything.”\nYou’re just another poor brother with a bad haircut and the guards are like “Must’ve been one of them Stormcloaks!”\nLike, bro I was trying to catch a train. Now I’m part of the rebellion?\n\nThen — a dragon shows up. Like BAM! Big-ass lizard. Breathin’ fire like it’s got COVID and no manners.\n\nWhole town's on fire, people running around screaming, and suddenly the game is like:\n\"You're the chosen one.\"\nMe?? The guy who just tried to pickpocket a chicken and started a war?? Bet.\n\nSkyrim is that game where you can:\n\nMurder a dude in a robe\n\nTake his robe\n\nPut on the robe\n\nWalk into his house\n\nSleep in his bed\n\nAnd the game’s like “That’s perfectly legal. Good job, Dragonborn.”\n\nYou ever shout an old woman off a mountain just to see what would happen?\n'Cause I did.\nAnd you know what I got?\nA bounty.\nTen gold.\nTEN GOLD.\nFor murdering Nana Grelda and sending her into orbit.\n\nLet’s talk about the inventory system though.\nListen. Skyrim is the only game where I became morbidly obsessed with cheese wheels.\n\nI’m carrying:\n\n9 swords\n\n4 ancient artifacts\n\n17 bear pelts\n\n212 wheels of cheese\n\nA fork\nAnd somehow I’m like “Can’t drop the fork. That might be quest-related.”\n\nCombat?\nA+ if you're drunk.\nHalf the time, I'm just mashing buttons and screaming like I'm casting real spells:\n\"FIREBALL! FIREBALL! ICE D*CK! BACK UP, SKELETON!\"\nThat’s not even a real spell — I just panic when the music gets dramatic.\n\nLet’s talk followers.\nThese are the dumbest people I’ve ever met in my life.\nYou tell them to wait.\nThey follow.\nYou tell them to attack.\nThey equip a shovel.\nYou’re in a stealth mission, crouched behind a wall, and your boy Lydia walks in yelling “I SMELL WEAKNESS!” like she’s at a wrestling tryout.\n\nBut you still love her.\n'Cause in Skyrim? Loyalty is more important than brain cells.\n\nDragons?\nThey show up whenever they feel like it. You’re picking flowers?\nDragon.\nReading a book?\nDragon.\nTaking a sh*t in a haunted cave?\nDOUBLE DRAGON.\nAnd every time they land they act like “I AM A GOD!”\nBut all I hear is “Please loot me for dragon bones you’ll never use.”\n\nFinal Thoughts:\n\nSkyrim is like your toxic ex — messy, unpredictable, full of bugs, crashes your system sometimes…\nBut damn if it doesn’t make you feel alive.\nYou’ll swear you’re done with it.\nYou’ll move on.\nYou’ll play other games.\n\nThen one day…\nA little voice will whisper:\n“Hey… what if you played as a naked Khajiit assassin again?”\n\nAnd you’ll be back.\nWearing nothing but boots and shame, punching dragons in the face and shouting at goats.\n\n10/10. Would marry a blacksmith, kill a god, and collect 67 cabbages again.\n🗣️ “Skyrim is the game where the limit is your imagination and your tolerance for jank.”",
+          "texto_procesado": "skyrim murdered man stole shoe adopted kid praised jarl ever good forgot pay rent skyrim ruin social life thank gave scholarship first start executed straight knee head block thinkin damn even anything another poor brother bad haircut guard must stormcloaks bro trying catch train part rebellion dragon show bam big as lizard breathin fire covid manner whole town fire people running around screaming suddenly chosen guy tried pickpocket chicken started war bet skyrim murder dude robe take robe put robe walk house sleep bed perfectly legal good job dragonborn ever shout old woman mountain see happen cause know bounty ten gold ten gold murdering nana grelda sending orbit let talk inventory system though listen skyrim became morbidly obsessed cheese wheel carrying sword ancient artifact bear pelt wheel cheese fork somehow drop fork might quest related combat drunk half time mashing button screaming casting real spell fireball fireball ice ck back skeleton even real spell panic music get dramatic let talk follower dumbest people ever met life tell wait follow tell attack equip shovel stealth mission crouched behind wall boy lydia walk yelling smell weakness wrestling tryout still love cause skyrim loyalty important brain cell dragon show whenever feel picking flower dragon reading book dragon taking sh haunted cave double dragon every time land act god hear please loot dragon bone never use final thought skyrim toxic ex messy unpredictable full bug crash system sometimes damn make feel alive swear done move game day little voice whisper hey naked khajiit assassin back wearing nothing boot shame punching dragon face shouting goat marry blacksmith kill god collect cabbage skyrim limit imagination tolerance jank",
+          "votado_positivo": true,
+          "horas_jugadas": 84.6
+        },
+        {
+          "texto_original": "The Elder Scrolls V: Skyrim | ★★★★★\n\nI hate those doomer comments that prevent me from trying this masterpiece for so long. Saying stuff like \"graphics are outdated\", \"try this, try that\", \"unplayable without this\", \"must have that\". I thought they were right. MF, this game still holds up and triumphs over most modern games I’ve played recently as straight up vanilla.\n\nThe atmosphere is 1:1, something I’ve never experienced before. I’ve racked over 200 games here on Steam alone, and none of them compare to how this one makes me feel. It genuinely transports me to the past in a weirdly therapeutic way. The world feels like it has a soul. Yes, I’m saying all that in 2025.\n\nGameplay is simple, but it goes deeper the longer you play. I love how there are mechanics that are always there, just waiting for you to discover them. And when you do discover one, you’ll be dumbfounded and excited at the same time. The dialogue is also simple, yet it gets straight to the point and feels natural.\n\nI tried modding for like 10 to 15 hours, but almost everything felt off. SkyUI felt like it didn’t even belong in this game, and every graphics mod just broke my immersion. I removed them all except for a few basic fixes.\n\nI don’t even know why I’m writing this. Maybe just so my Steam friends see it, or just to express myself. Anyway, I’m not even done with the game yet, and I’m already so mesmerized that I’m writing a nonsensical review halfway through. Or maybe just a quarter in.\n\nMy plan is to finish this and then go fully bonkers with graphics mods on SE/AE. Unless Todd remakes this like Oblivion, in which case I’m jumping ship to that instead.\n\nSpeaking of Todd/Bethesda, I’ve finished Fallout 3 and 4 before, and in my mind, Skyrim is just a Fantasy Fallout, or maybe the other way around. And I’m right. You can pinpoint almost all the similarities if you look close enough, but somehow the illusion just works so well in this setting.",
+          "texto_procesado": "elder scroll skyrim hate doomer comment prevent trying masterpiece long saying stuff graphic outdated try try unplayable without must thought right mf still hold triumph modern game recently straight vanilla atmosphere something never experienced racked game steam alone none compare make feel genuinely transport past weirdly therapeutic way world feel soul yes saying gameplay simple go deeper longer love mechanic always waiting discover discover dumbfounded excited time dialogue also simple yet get straight point feel natural tried modding hour almost everything felt skyui felt even belong every graphic mod broke immersion removed except basic fix even know writing maybe steam friend see express anyway even done yet already mesmerized writing nonsensical review halfway maybe quarter plan finish go fully bonkers graphic mod se ae unless todd remake oblivion case jumping ship instead speaking todd bethesda finished fallout mind skyrim fantasy fallout maybe way around right pinpoint almost similarity look close enough somehow illusion work well setting",
+          "votado_positivo": true,
+          "horas_jugadas": 80.3
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 48,
+      "porcentaje": 10.37,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.11645968197301625
+        },
+        {
+          "palabra": "great",
+          "score": 0.11373025586008037
+        },
+        {
+          "palabra": "love",
+          "score": 0.11323511655717754
+        },
+        {
+          "palabra": "need",
+          "score": 0.039352695887333665
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.034241297140782695
+        },
+        {
+          "palabra": "everything",
+          "score": 0.03285074349754563
+        },
+        {
+          "palabra": "still",
+          "score": 0.028689443221584444
+        },
+        {
+          "palabra": "nostalgia",
+          "score": 0.02532336552565031
+        },
+        {
+          "palabra": "funny",
+          "score": 0.025298653089412856
+        },
+        {
+          "palabra": "addictive",
+          "score": 0.02504226749509743
+        },
+        {
+          "palabra": "much",
+          "score": 0.025037207159734447
+        },
+        {
+          "palabra": "getting",
+          "score": 0.024597814590530658
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "completely addictive, still one of the best games out there",
+          "texto_procesado": "completely addictive still best game",
+          "votado_positivo": true,
+          "horas_jugadas": 138.7
+        },
+        {
+          "texto_original": "Do I even need to describe why it's great",
+          "texto_procesado": "even need describe great",
+          "votado_positivo": true,
+          "horas_jugadas": 117.2
+        },
+        {
+          "texto_original": "It's Skyrim. It's fun, it's beautifully immersive, It's silly. It's a classic.",
+          "texto_procesado": "skyrim fun beautifully immersive silly classic",
+          "votado_positivo": true,
+          "horas_jugadas": 238.9
+        },
+        {
+          "texto_original": "I love everything about this game, it is relaxing, funny and just a fun game.",
+          "texto_procesado": "love everything relaxing funny fun",
+          "votado_positivo": true,
+          "horas_jugadas": 88.0
+        },
+        {
+          "texto_original": "it is great for people with adhd who don't like to finish games",
+          "texto_procesado": "great people adhd finish game",
+          "votado_positivo": true,
+          "horas_jugadas": 126.1
+        }
+      ]
+    }
+  ],
+  "labels": [
+    1,
+    1,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    0,
+    3,
+    1,
+    0,
+    4,
+    0,
+    1,
+    4,
+    4,
+    1,
+    0,
+    0,
+    1,
+    3,
+    0,
+    4,
+    1,
+    3,
+    0,
+    3,
+    2,
+    4,
+    1,
+    3,
+    0,
+    0,
+    0,
+    4,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    4,
+    3,
+    0,
+    4,
+    1,
+    0,
+    3,
+    4,
+    0,
+    4,
+    0,
+    4,
+    4,
+    4,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1,
+    4,
+    0,
+    4,
+    0,
+    1,
+    0,
+    0,
+    3,
+    0,
+    4,
+    0,
+    4,
+    0,
+    3,
+    3,
+    1,
+    0,
+    3,
+    0,
+    4,
+    2,
+    0,
+    1,
+    3,
+    1,
+    0,
+    0,
+    2,
+    4,
+    3,
+    0,
+    1,
+    0,
+    4,
+    1,
+    1,
+    1,
+    0,
+    0,
+    4,
+    1,
+    1,
+    3,
+    2,
+    1,
+    0,
+    4,
+    2,
+    1,
+    2,
+    4,
+    0,
+    2,
+    3,
+    1,
+    2,
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1,
+    2,
+    3,
+    1,
+    2,
+    2,
+    2,
+    0,
+    2,
+    3,
+    2,
+    0,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    2,
+    3,
+    2,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    3,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    3,
+    1,
+    2,
+    2,
+    0,
+    1,
+    2,
+    2,
+    0,
+    3,
+    2,
+    1,
+    3,
+    1,
+    2,
+    2,
+    2,
+    3,
+    1,
+    2,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    0,
+    3,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    1,
+    0,
+    1,
+    3,
+    0,
+    1,
+    0,
+    3,
+    1,
+    3,
+    4,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    3,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    3,
+    1,
+    1,
+    0,
+    3,
+    0,
+    3,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    3,
+    4,
+    4,
+    0,
+    1,
+    4,
+    3,
+    1,
+    3,
+    0,
+    1,
+    1,
+    0,
+    4,
+    1,
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    0,
+    2,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    0,
+    0,
+    3,
+    0,
+    0,
+    1,
+    0,
+    4,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    4,
+    1,
+    0,
+    1,
+    0,
+    0,
+    3,
+    1,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    4,
+    0,
+    0,
+    4,
+    4,
+    3,
+    4,
+    1,
+    0,
+    3,
+    0,
+    3,
+    0,
+    3,
+    4,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    3,
+    4,
+    3,
+    0,
+    1,
+    0,
+    3,
+    3,
+    1,
+    1,
+    4,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    0,
+    3,
+    1,
+    0,
+    1,
+    3,
+    1,
+    4,
+    3,
+    1,
+    1,
+    0,
+    3,
+    0,
+    1,
+    3,
+    0,
+    1,
+    3,
+    0,
+    0,
+    1,
+    1,
+    1,
+    3,
+    0,
+    0,
+    3,
+    0,
+    2,
+    1,
+    0,
+    3,
+    0,
+    4,
+    0,
+    0,
+    1,
+    3,
+    0,
+    0,
+    1,
+    1,
+    4,
+    0,
+    0,
+    1,
+    0,
+    2,
+    3,
+    1,
+    0,
+    3,
+    0,
+    3,
+    1,
+    3,
+    4
+  ]
+}

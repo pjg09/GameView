@@ -1,0 +1,780 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 26,
+      "porcentaje": 7.67,
+      "palabras_clave": [
+        {
+          "palabra": "hour",
+          "score": 0.18412018415527828
+        },
+        {
+          "palabra": "content",
+          "score": 0.05204328284751425
+        },
+        {
+          "palabra": "time",
+          "score": 0.05039418756264994
+        },
+        {
+          "palabra": "fun",
+          "score": 0.04775523284810413
+        },
+        {
+          "palabra": "mobile",
+          "score": 0.04375324024650272
+        },
+        {
+          "palabra": "love much",
+          "score": 0.03945463944720888
+        },
+        {
+          "palabra": "lot",
+          "score": 0.03713846027568716
+        },
+        {
+          "palabra": "hard mode",
+          "score": 0.037097151883652583
+        },
+        {
+          "palabra": "last",
+          "score": 0.036635017341859415
+        },
+        {
+          "palabra": "fun lot",
+          "score": 0.03613195971739285
+        },
+        {
+          "palabra": "better",
+          "score": 0.036059319723465905
+        },
+        {
+          "palabra": "hard",
+          "score": 0.03580573888470683
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Been wanting to play this for a long time and I finally get to play it  also playing with mods is the better way to play. I started last week and I already have 100+ hours",
+          "texto_procesado": "wanting long time finally also mod better way started last week already hour",
+          "votado_positivo": true,
+          "horas_jugadas": 119.9
+        },
+        {
+          "texto_original": "my hard mode has been like that for more than 4 hours, should I be concerned?",
+          "texto_procesado": "hard mode hour concerned",
+          "votado_positivo": true,
+          "horas_jugadas": 139.1
+        },
+        {
+          "texto_original": "After the last last last final update, I really am curious about the next update",
+          "texto_procesado": "last last last final update curious next update",
+          "votado_positivo": true,
+          "horas_jugadas": 769.1
+        },
+        {
+          "texto_original": "Been trying to mine a tree with my hands for 66 hours now…good game",
+          "texto_procesado": "trying mine tree hand hour good",
+          "votado_positivo": true,
+          "horas_jugadas": 66.5
+        },
+        {
+          "texto_original": "1001 hours in this game, kinda mid",
+          "texto_procesado": "hour kinda mid",
+          "votado_positivo": true,
+          "horas_jugadas": 993.1
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 127,
+      "porcentaje": 37.46,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.08322321301217299
+        },
+        {
+          "palabra": "minecraft",
+          "score": 0.05166098274990675
+        },
+        {
+          "palabra": "best",
+          "score": 0.04698846082893668
+        },
+        {
+          "palabra": "made",
+          "score": 0.036626709607404745
+        },
+        {
+          "palabra": "ever",
+          "score": 0.028406976531849898
+        },
+        {
+          "palabra": "goated",
+          "score": 0.02382470926817246
+        },
+        {
+          "palabra": "best ever",
+          "score": 0.02184566011982392
+        },
+        {
+          "palabra": "time",
+          "score": 0.02022258560519325
+        },
+        {
+          "palabra": "better minecraft",
+          "score": 0.0187741013724886
+        },
+        {
+          "palabra": "mod",
+          "score": 0.017744956681847824
+        },
+        {
+          "palabra": "better",
+          "score": 0.016970776109783002
+        },
+        {
+          "palabra": "know",
+          "score": 0.015787295147730127
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Goated game. Changed my life and millions of others.",
+          "texto_procesado": "goated changed life million others",
+          "votado_positivo": true,
+          "horas_jugadas": 65.7
+        },
+        {
+          "texto_original": "better then minecraft wish it was 3d firstperson",
+          "texto_procesado": "better minecraft wish firstperson",
+          "votado_positivo": true,
+          "horas_jugadas": 123.4
+        },
+        {
+          "texto_original": "2D minecraft is actually good",
+          "texto_procesado": "minecraft actually good",
+          "votado_positivo": true,
+          "horas_jugadas": 114.5
+        },
+        {
+          "texto_original": "Juegazo 10 de 10, sigma ponmi",
+          "texto_procesado": "juegazo de sigma ponmi",
+          "votado_positivo": true,
+          "horas_jugadas": 91.4
+        },
+        {
+          "texto_original": "best purchase of my life",
+          "texto_procesado": "best purchase life",
+          "votado_positivo": true,
+          "horas_jugadas": 92.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 62,
+      "porcentaje": 18.29,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.19277693044752436
+        },
+        {
+          "palabra": "friend",
+          "score": 0.06483332024424139
+        },
+        {
+          "palabra": "awesome",
+          "score": 0.06307802897049385
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.06299250124523262
+        },
+        {
+          "palabra": "great",
+          "score": 0.0482483887277138
+        },
+        {
+          "palabra": "mod",
+          "score": 0.04595928824081268
+        },
+        {
+          "palabra": "minecraft",
+          "score": 0.0440950945858848
+        },
+        {
+          "palabra": "love",
+          "score": 0.03753610993554528
+        },
+        {
+          "palabra": "hard",
+          "score": 0.027472037624908775
+        },
+        {
+          "palabra": "amazing mod",
+          "score": 0.027270230117700384
+        },
+        {
+          "palabra": "much",
+          "score": 0.024149621042098564
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.023731263800002757
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "yes this game is realy fun while playing whit my friends",
+          "texto_procesado": "yes realy fun whit friend",
+          "votado_positivo": true,
+          "horas_jugadas": 62.9
+        },
+        {
+          "texto_original": "Just an incredibly fun, challenging game of the decades!! 10/10",
+          "texto_procesado": "incredibly fun challenging decade",
+          "votado_positivo": true,
+          "horas_jugadas": 50.8
+        },
+        {
+          "texto_original": "This game is very simple and fun would recommend if you like Minecraft.",
+          "texto_procesado": "simple fun recommend minecraft",
+          "votado_positivo": true,
+          "horas_jugadas": 56.0
+        },
+        {
+          "texto_original": "Great game i have owned it on multiple devices and accounts its amazing",
+          "texto_procesado": "great owned multiple device account amazing",
+          "votado_positivo": true,
+          "horas_jugadas": 72.1
+        },
+        {
+          "texto_original": "the game is confusing early on but then gets fun the more you play",
+          "texto_procesado": "confusing early get fun",
+          "votado_positivo": true,
+          "horas_jugadas": 56.5
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 59,
+      "porcentaje": 17.4,
+      "palabras_clave": [
+        {
+          "palabra": "terrarium",
+          "score": 0.05411725427722919
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.0348947898623395
+        },
+        {
+          "palabra": "game",
+          "score": 0.03163555132027969
+        },
+        {
+          "palabra": "time",
+          "score": 0.029981477585207156
+        },
+        {
+          "palabra": "good",
+          "score": 0.02951315715113404
+        },
+        {
+          "palabra": "say",
+          "score": 0.02923582128919785
+        },
+        {
+          "palabra": "minecraft",
+          "score": 0.028898610081323328
+        },
+        {
+          "palabra": "back",
+          "score": 0.027294081978995927
+        },
+        {
+          "palabra": "im",
+          "score": 0.02667965226809369
+        },
+        {
+          "palabra": "hell",
+          "score": 0.02667801634708887
+        },
+        {
+          "palabra": "lot",
+          "score": 0.024974154078105437
+        },
+        {
+          "palabra": "feel",
+          "score": 0.024807954224392335
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Play as Pixel, become a pixel, be a pixel, we become pixels, pixels is life, we love pixels, I am pixels,\nKill slimes, slimes bad, evil slimes, slime king, king slime, bad king slime, \nSkeleton, skeletron, skelebob =), skelescared {=I, skelehappy =D, skeleangry }=(, skelesad {=C, skeleamazed =O!\nI hate the nurse, she's useless and shouldn't exist.",
+          "texto_procesado": "pixel become pixel pixel become pixel pixel life love pixel pixel kill slime slime bad evil slime slime king king slime bad king slime skeleton skeletron skelebob skelescared skelehappy skeleangry skelesad skeleamazed hate nurse useless exist",
+          "votado_positivo": true,
+          "horas_jugadas": 143.2
+        },
+        {
+          "texto_original": "minecraft but its not really like minecraft and it sometimes makes you wanna skin someone because that STUPID FUCKING EYE KEEPS DASHING AND YOU CANT HIT IT",
+          "texto_procesado": "minecraft minecraft sometimes make wan na skin someone stupid fucking eye keep dashing cant hit",
+          "votado_positivo": true,
+          "horas_jugadas": 108.4
+        },
+        {
+          "texto_original": "i tried playing this game in like 2014 i could never figure out how the crafting worked. now its 2025 and i tried figuring it out and still had to use google. 10/10 game sound track goes hard",
+          "texto_procesado": "tried never figure crafting worked tried figuring still use google sound track go hard",
+          "votado_positivo": true,
+          "horas_jugadas": 91.8
+        },
+        {
+          "texto_original": "When I first started playing this game, my buddies asked \"Not really into Terraria all that much, huh?\" By the time we beat it, I was the one asking every night if we were gonna hop on Terraria. Amazing game, recommend a thousand times.",
+          "texto_procesado": "first started buddy asked terrarium much huh time beat asking every night gon na hop terrarium amazing recommend thousand time",
+          "votado_positivo": true,
+          "horas_jugadas": 64.0
+        },
+        {
+          "texto_original": "Terraria Is an amazing game and its been around as long as it has for a reason. full disclosure, I had the hardest time getting into it because I hadn't sat with it long enough to get it, until recently. I been playing with a friend for the past month and now I GET IT. I decided on a whim because I didn't know what to do, I decided to build a GIANT Yggdrsil Tree house in between the houses. Made a museum for the statues and paintings, above that was a Cursed library with all the spooky paintings MASSIVE library that I hid graves so that the Library was haunted with a secret room that lead to an abandoned cult room. towards the the top I built my Research lab On top of a giant cloud. I scoured multiple land grinded bosses fished in clouds scoured multiple wold seeds to find all the legendary swords to Craft ZENITH the ultimate sword. And I finally got it, the reason why the game I was lost, because I had yet to explore the game. The game Is what YOU make it. Literally and metaphorically.",
+          "texto_procesado": "terrarium amazing around long reason full disclosure hardest time getting sat long enough recently friend past month decided whim know decided build giant yggdrsil tree house house made museum statue painting cursed library spooky painting massive library hid graf library haunted secret room lead abandoned cult room towards top built research lab top giant cloud scoured multiple land grinded boss fished cloud scoured multiple wold seed find legendary sword craft zenith ultimate sword finally reason lost yet explore make literally metaphorically",
+          "votado_positivo": true,
+          "horas_jugadas": 215.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 65,
+      "porcentaje": 19.17,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.047357547829494896
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.04679387801657314
+        },
+        {
+          "palabra": "time",
+          "score": 0.0417785241911399
+        },
+        {
+          "palabra": "world",
+          "score": 0.039204753872246124
+        },
+        {
+          "palabra": "good",
+          "score": 0.03646603692233512
+        },
+        {
+          "palabra": "love",
+          "score": 0.031046745504636306
+        },
+        {
+          "palabra": "great",
+          "score": 0.029902028578108045
+        },
+        {
+          "palabra": "make",
+          "score": 0.029753005182977618
+        },
+        {
+          "palabra": "worth",
+          "score": 0.02961935927983988
+        },
+        {
+          "palabra": "money",
+          "score": 0.026422125380570406
+        },
+        {
+          "palabra": "terrarium",
+          "score": 0.026389550390369044
+        },
+        {
+          "palabra": "boss",
+          "score": 0.026345119226580564
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "[h1] Terraria is one of the best games of all time [/h1]\nTerraria is an amazing experience which inspires creativity and curiosity, it is genuinely one of the greatest experiences in gaming that I have ever had. From the boss fights to the events, to the weapons and achievements; Terraria is one of those games that you can play over and over, and jump into at any time. Once you've beaten Terraria, it's not over, there are still 3 other main playstyles to explore, as well as other difficulties, world sizes, world evils, and sub classes. Terraria is a game so packed with content that I have spent just under 400 hours playing it and I still haven't experienced all it has to offer, hell I've only completed around 85/115 of the achievements. Terraria is a game that I have played for years and has never failed to delight me with its progression, content, and tasteful difficulty. In my opinion, this game is one of the few that come close to being 10/10",
+          "texto_procesado": "terrarium best game time terrarium amazing experience inspires creativity curiosity genuinely greatest experience gaming ever bos fight event weapon achievement terrarium game jump time beaten terrarium still main playstyles explore well difficulty world size world evil sub class terrarium packed content spent hour still experienced offer hell completed around achievement terrarium year never failed delight progression content tasteful difficulty opinion come close",
+          "votado_positivo": true,
+          "horas_jugadas": 399.4
+        },
+        {
+          "texto_original": "terraria is a open world amazing game with all kinds of mythical creatures, mythical ores and weapons, and some other amazing stuff........ AND DONT FORGET TO UNLOCK HARDMODE",
+          "texto_procesado": "terrarium open world amazing kind mythical creature mythical ore weapon amazing stuff dont forget unlock hardmode",
+          "votado_positivo": true,
+          "horas_jugadas": 95.2
+        },
+        {
+          "texto_original": "amazing game and worth the money, would recommend to anyone looking for a fun game where you can choose your play style and difficulty, as well as build amazing things.",
+          "texto_procesado": "amazing worth money recommend anyone looking fun choose style difficulty well build amazing thing",
+          "votado_positivo": true,
+          "horas_jugadas": 264.4
+        },
+        {
+          "texto_original": "Terraria is a game I grew up with a majority of my life playing on multiple different consoles and computers over the years. It is always going to have a special place in my heart and it is always a game I can come back to when I want to and it still feels good. I love the look of the world, I love the build variety, I love the boss fights, everything in this game just scratches an itch I love and I will always be grateful for it.",
+          "texto_procesado": "terrarium grew majority life multiple different console computer year always going special place heart always come back want still feel good love look world love build variety love bos fight everything scratch itch love always grateful",
+          "votado_positivo": true,
+          "horas_jugadas": 209.8
+        },
+        {
+          "texto_original": "Two words can describe this game: Wikipedia simulator.\nI won't say the exact things but there's A LOT OF mechanics that you either need to know or guess. Which is not very good for the game. The first like 50 hours I was still trying to figure out the basics, and even after 240 hours I still need wiki opened at all times just because of how much game has to offer but never tells you that it has to offer. The game IS good, but you need to pull through those 40+ hours of mostly wiki and a little playing the game. Also, I think it's better to play it with friends, as the bosses are less frustrating this way (skill issue on my part with bosses to be fair) and the overall gameplay is more fun.\n",
+          "texto_procesado": "two word describe wikipedia simulator say exact thing lot mechanic either need know guess good first hour still trying figure basic even hour still need wiki opened time much offer never tell offer good need pull hour mostly wiki little also think better friend boss less frustrating way skill issue part boss fair overall gameplay fun",
+          "votado_positivo": true,
+          "horas_jugadas": 246.2
+        }
+      ]
+    }
+  ],
+  "labels": [
+    1,
+    1,
+    4,
+    1,
+    2,
+    2,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    3,
+    3,
+    4,
+    0,
+    2,
+    1,
+    0,
+    4,
+    1,
+    2,
+    1,
+    4,
+    4,
+    4,
+    2,
+    2,
+    3,
+    1,
+    0,
+    2,
+    4,
+    4,
+    3,
+    1,
+    0,
+    1,
+    4,
+    4,
+    3,
+    1,
+    1,
+    4,
+    1,
+    1,
+    1,
+    4,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    2,
+    1,
+    3,
+    1,
+    0,
+    0,
+    4,
+    4,
+    0,
+    1,
+    3,
+    1,
+    1,
+    0,
+    4,
+    2,
+    3,
+    2,
+    2,
+    1,
+    4,
+    2,
+    4,
+    3,
+    1,
+    4,
+    2,
+    3,
+    1,
+    3,
+    0,
+    1,
+    1,
+    1,
+    3,
+    4,
+    2,
+    4,
+    3,
+    2,
+    1,
+    4,
+    0,
+    2,
+    1,
+    3,
+    4,
+    1,
+    3,
+    4,
+    2,
+    0,
+    2,
+    1,
+    1,
+    1,
+    3,
+    0,
+    1,
+    0,
+    0,
+    4,
+    2,
+    3,
+    1,
+    2,
+    1,
+    4,
+    4,
+    3,
+    4,
+    1,
+    3,
+    1,
+    4,
+    3,
+    3,
+    2,
+    3,
+    2,
+    2,
+    1,
+    0,
+    1,
+    1,
+    4,
+    1,
+    4,
+    3,
+    1,
+    3,
+    3,
+    4,
+    4,
+    4,
+    0,
+    1,
+    2,
+    4,
+    1,
+    4,
+    1,
+    3,
+    1,
+    3,
+    3,
+    2,
+    3,
+    4,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    4,
+    2,
+    1,
+    1,
+    4,
+    1,
+    1,
+    3,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    3,
+    1,
+    3,
+    3,
+    2,
+    2,
+    3,
+    3,
+    4,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    3,
+    2,
+    3,
+    2,
+    4,
+    1,
+    3,
+    1,
+    1,
+    4,
+    2,
+    1,
+    3,
+    2,
+    4,
+    2,
+    1,
+    4,
+    3,
+    1,
+    4,
+    1,
+    3,
+    4,
+    3,
+    1,
+    4,
+    2,
+    1,
+    2,
+    3,
+    1,
+    1,
+    2,
+    0,
+    1,
+    1,
+    4,
+    4,
+    3,
+    1,
+    1,
+    3,
+    0,
+    2,
+    1,
+    3,
+    4,
+    0,
+    3,
+    4,
+    1,
+    1,
+    3,
+    3,
+    3,
+    2,
+    1,
+    2,
+    4,
+    3,
+    1,
+    1,
+    1,
+    3,
+    1,
+    2,
+    2,
+    4,
+    3,
+    3,
+    0,
+    1,
+    1,
+    1,
+    1,
+    4,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    2,
+    1,
+    2,
+    1,
+    4,
+    1,
+    2,
+    4,
+    1,
+    1,
+    1,
+    2,
+    3,
+    4,
+    2,
+    2,
+    3,
+    2,
+    1,
+    3,
+    4,
+    0,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    4,
+    0,
+    2
+  ]
+}

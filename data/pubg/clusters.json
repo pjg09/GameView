@@ -1,0 +1,786 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 29,
+      "porcentaje": 11.24,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.08339324109405813
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.056687765689678316
+        },
+        {
+          "palabra": "hard",
+          "score": 0.05606619211966562
+        },
+        {
+          "palabra": "account",
+          "score": 0.051101252323285315
+        },
+        {
+          "palabra": "getting",
+          "score": 0.0489202461942204
+        },
+        {
+          "palabra": "hr",
+          "score": 0.04535916170224813
+        },
+        {
+          "palabra": "battleground",
+          "score": 0.042507589964543666
+        },
+        {
+          "palabra": "pretty",
+          "score": 0.04232498351471059
+        },
+        {
+          "palabra": "battle",
+          "score": 0.041634243628599986
+        },
+        {
+          "palabra": "action",
+          "score": 0.036587551936402424
+        },
+        {
+          "palabra": "pubg battleground",
+          "score": 0.035189838301811736
+        },
+        {
+          "palabra": "time",
+          "score": 0.03453132414268472
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "i like it its hard game sometimes and a pretty good player movement",
+          "texto_procesado": "hard sometimes pretty good movement",
+          "votado_positivo": true,
+          "horas_jugadas": 23.8
+        },
+        {
+          "texto_original": "Very good game I like it, waiting for new events",
+          "texto_procesado": "good waiting new event",
+          "votado_positivo": true,
+          "horas_jugadas": 38.1
+        },
+        {
+          "texto_original": "Yes one of the GOAT games Before. gives me nostalgia every time i play this game.",
+          "texto_procesado": "yes goat game give nostalgia every time",
+          "votado_positivo": true,
+          "horas_jugadas": 60.0
+        },
+        {
+          "texto_original": "one of the best battle royales out there",
+          "texto_procesado": "best battle royales",
+          "votado_positivo": true,
+          "horas_jugadas": 30.1
+        },
+        {
+          "texto_original": "It feels good to play than other battle royale",
+          "texto_procesado": "feel good battle royale",
+          "votado_positivo": true,
+          "horas_jugadas": 12.9
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 50,
+      "porcentaje": 19.38,
+      "palabras_clave": [
+        {
+          "palabra": "cool",
+          "score": 0.043747027739228894
+        },
+        {
+          "palabra": "bir",
+          "score": 0.04
+        },
+        {
+          "palabra": "many",
+          "score": 0.034761237457668716
+        },
+        {
+          "palabra": "good",
+          "score": 0.0345693961220933
+        },
+        {
+          "palabra": "kill",
+          "score": 0.033039882231465575
+        },
+        {
+          "palabra": "pls",
+          "score": 0.030789208672045466
+        },
+        {
+          "palabra": "old",
+          "score": 0.026304718314657423
+        },
+        {
+          "palabra": "better",
+          "score": 0.025282522150584092
+        },
+        {
+          "palabra": "da",
+          "score": 0.024312982031297482
+        },
+        {
+          "palabra": "nice",
+          "score": 0.02345721492745008
+        },
+        {
+          "palabra": "best",
+          "score": 0.02280831297072915
+        },
+        {
+          "palabra": "fly",
+          "score": 0.022757785922355868
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "the goth girl skins go crazy",
+          "texto_procesado": "goth girl skin go crazy",
+          "votado_positivo": true,
+          "horas_jugadas": 48.5
+        },
+        {
+          "texto_original": "cool game super PIZDEC OHUETNAAA",
+          "texto_procesado": "cool super pizdec ohuetnaaa",
+          "votado_positivo": true,
+          "horas_jugadas": 55.9
+        },
+        {
+          "texto_original": "Epic, unlocking old memories",
+          "texto_procesado": "epic unlocking old memory",
+          "votado_positivo": true,
+          "horas_jugadas": 54.1
+        },
+        {
+          "texto_original": "Need optimisation overall good",
+          "texto_procesado": "need optimisation overall good",
+          "votado_positivo": true,
+          "horas_jugadas": 58.6
+        },
+        {
+          "texto_original": "jump\r\nfly\r\ndie\r\nrepeat",
+          "texto_procesado": "jump fly die repeat",
+          "votado_positivo": true,
+          "horas_jugadas": 33.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 40,
+      "porcentaje": 15.5,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.15007322011102256
+        },
+        {
+          "palabra": "love",
+          "score": 0.11347806773104666
+        },
+        {
+          "palabra": "great",
+          "score": 0.10142471563714388
+        },
+        {
+          "palabra": "good",
+          "score": 0.04810942585018135
+        },
+        {
+          "palabra": "learning",
+          "score": 0.038912171804529376
+        },
+        {
+          "palabra": "enjoy",
+          "score": 0.0374659014874821
+        },
+        {
+          "palabra": "always",
+          "score": 0.03366711987864508
+        },
+        {
+          "palabra": "much",
+          "score": 0.032274114016509245
+        },
+        {
+          "palabra": "still",
+          "score": 0.029094429206106713
+        },
+        {
+          "palabra": "always fun",
+          "score": 0.02894130056066945
+        },
+        {
+          "palabra": "though",
+          "score": 0.028739456321437776
+        },
+        {
+          "palabra": "people",
+          "score": 0.02807919556147625
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Playing with Friends is always more fun!",
+          "texto_procesado": "friend always fun",
+          "votado_positivo": true,
+          "horas_jugadas": 35.7
+        },
+        {
+          "texto_original": "so good game love so much",
+          "texto_procesado": "good love much",
+          "votado_positivo": true,
+          "horas_jugadas": 63.1
+        },
+        {
+          "texto_original": "It's a fun game, even for absolute beginners.",
+          "texto_procesado": "fun even absolute beginner",
+          "votado_positivo": true,
+          "horas_jugadas": 30.4
+        },
+        {
+          "texto_original": "Gun play and feel is great",
+          "texto_procesado": "gun feel great",
+          "votado_positivo": true,
+          "horas_jugadas": 108.4
+        },
+        {
+          "texto_original": "I LOVE BEING SHOT THROUGH WALLS",
+          "texto_procesado": "love shot wall",
+          "votado_positivo": true,
+          "horas_jugadas": 162.9
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 49,
+      "porcentaje": 18.99,
+      "palabras_clave": [
+        {
+          "palabra": "cheater",
+          "score": 0.04056133318046894
+        },
+        {
+          "palabra": "year",
+          "score": 0.0394481123204084
+        },
+        {
+          "palabra": "lobby",
+          "score": 0.0392991494677054
+        },
+        {
+          "palabra": "bot",
+          "score": 0.034399561739602215
+        },
+        {
+          "palabra": "skibidi",
+          "score": 0.034048579795822834
+        },
+        {
+          "palabra": "full",
+          "score": 0.030644015806690426
+        },
+        {
+          "palabra": "krafton",
+          "score": 0.029480048131781695
+        },
+        {
+          "palabra": "cant",
+          "score": 0.029068998993463272
+        },
+        {
+          "palabra": "skibidi toilet",
+          "score": 0.026981213140150645
+        },
+        {
+          "palabra": "chinese",
+          "score": 0.026851019642908994
+        },
+        {
+          "palabra": "toilet",
+          "score": 0.02582489536044502
+        },
+        {
+          "palabra": "developer",
+          "score": 0.02536855954376008
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Hey everybody. Im the dude who cant kill people in this game with cars.",
+          "texto_procesado": "hey everybody im dude cant kill people car",
+          "votado_positivo": false,
+          "horas_jugadas": 68.5
+        },
+        {
+          "texto_original": "Same garbage every game with sweaty unemployed 35 year olds L ass game",
+          "texto_procesado": "garbage every sweaty unemployed year old as",
+          "votado_positivo": false,
+          "horas_jugadas": 263.7
+        },
+        {
+          "texto_original": "Company is an AI first company now. Please do not support the job layoffs for AI",
+          "texto_procesado": "company ai first company please support job layoff ai",
+          "votado_positivo": false,
+          "horas_jugadas": 87.8
+        },
+        {
+          "texto_original": "Skibidi toilet event pass in 2025. This game is a joke.",
+          "texto_procesado": "skibidi toilet event pas joke",
+          "votado_positivo": false,
+          "horas_jugadas": 147.2
+        },
+        {
+          "texto_original": "Although PUBG is the OG of battle royale games, its a fucking sensless  shitty game",
+          "texto_procesado": "although pubg og battle royale game fucking sensless shitty",
+          "votado_positivo": false,
+          "horas_jugadas": 145.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 49,
+      "porcentaje": 18.99,
+      "palabras_clave": [
+        {
+          "palabra": "update",
+          "score": 0.06747246786965441
+        },
+        {
+          "palabra": "server",
+          "score": 0.052657512018154856
+        },
+        {
+          "palabra": "team",
+          "score": 0.0510818750324183
+        },
+        {
+          "palabra": "best",
+          "score": 0.04354364099799306
+        },
+        {
+          "palabra": "hacker",
+          "score": 0.03663781996982374
+        },
+        {
+          "palabra": "good",
+          "score": 0.03652864203849192
+        },
+        {
+          "palabra": "fun",
+          "score": 0.03552630856306477
+        },
+        {
+          "palabra": "long",
+          "score": 0.0325278582212674
+        },
+        {
+          "palabra": "time",
+          "score": 0.029243481886585255
+        },
+        {
+          "palabra": "fps",
+          "score": 0.029072748631745436
+        },
+        {
+          "palabra": "cheater",
+          "score": 0.02903539282937858
+        },
+        {
+          "palabra": "suck",
+          "score": 0.02536385240103502
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Fun games just sucks that people from other regions are allowed on NA servers to ping abuse in a game with such long range gunfights.",
+          "texto_procesado": "fun game suck people region allowed na server ping abuse long range gunfight",
+          "votado_positivo": true,
+          "horas_jugadas": 118.2
+        },
+        {
+          "texto_original": "best online pvp game ever",
+          "texto_procesado": "best online pvp ever",
+          "votado_positivo": true,
+          "horas_jugadas": 226.8
+        },
+        {
+          "texto_original": "nice mechanics and team game",
+          "texto_procesado": "nice mechanic team",
+          "votado_positivo": true,
+          "horas_jugadas": 5.7
+        },
+        {
+          "texto_original": "The servers are constantly laggy, the matchmaking feels unfair, and hackers seem to be everywhere.",
+          "texto_procesado": "server constantly laggy matchmaking feel unfair hacker seem everywhere",
+          "votado_positivo": false,
+          "horas_jugadas": 156.2
+        },
+        {
+          "texto_original": "Anyone else experiencing lags after alst update ?",
+          "texto_procesado": "anyone else experiencing lag alst update",
+          "votado_positivo": false,
+          "horas_jugadas": 334.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 41,
+      "porcentaje": 15.89,
+      "palabras_clave": [
+        {
+          "palabra": "pubg",
+          "score": 0.04430671842329599
+        },
+        {
+          "palabra": "time",
+          "score": 0.04294349399267028
+        },
+        {
+          "palabra": "still",
+          "score": 0.03892353051745821
+        },
+        {
+          "palabra": "player",
+          "score": 0.03744586284924217
+        },
+        {
+          "palabra": "fun",
+          "score": 0.03723691128323259
+        },
+        {
+          "palabra": "also",
+          "score": 0.037048959999686784
+        },
+        {
+          "palabra": "match",
+          "score": 0.037018816044611116
+        },
+        {
+          "palabra": "go",
+          "score": 0.03673290074422589
+        },
+        {
+          "palabra": "cheater",
+          "score": 0.03542193095253487
+        },
+        {
+          "palabra": "even",
+          "score": 0.03522878872629968
+        },
+        {
+          "palabra": "battle",
+          "score": 0.031091936915871983
+        },
+        {
+          "palabra": "first",
+          "score": 0.03071591384913038
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "I really enjoyed this game. Playing it feels like an incredibly tough challenge that I need to overcome to become better. I also liked the recent event with the zombie mode, which, unfortunately, was removed shortly after; it was fun to spend some time there. Even more amusing was that there were many players in that mode who were literally climbing walls and jumping on invisible textures. I didn’t even realize at first whether it was intended or against the rules.\n\nOne downside of this game is the lack of fair matchmaking. This means that in PUBG, you could be a level 1 player, but you’ll be matched with level 500 players who have been playing longer than you’ve been alive. In this game, nobody will spare you; you will likely be told that you are a bad player and insulted if you sit in a corner trying to learn the game. It’s hard to cope with negativity that arises literally from nothing, which ruins the atmosphere. Interestingly, you can do nothing to these players and just die, and they’ll still call you a bad player and try to hurt you verbally. Fortunately, there’s a mute function for irritants.\n\nAs I mentioned at the beginning, I really liked this game because, forgetting about the negativity, even in a normal match, you can mess around with friends without any seriousness and throw frying pans at each other. I think that’s what keeps me here, as there’s positivity in that. This game truly has something more than just starting a match, shooting, and lobbies. It’s just pleasant for me. My overall rating of the game is 9/10.",
+          "texto_procesado": "enjoyed feel incredibly tough challenge need overcome become better also liked recent event zombie mode unfortunately removed shortly fun spend time even amusing many player mode literally climbing wall jumping invisible texture even realize first whether intended rule downside lack fair matchmaking mean pubg level matched level player longer alive nobody spare likely told bad insulted sit corner trying learn hard cope negativity arises literally nothing ruin atmosphere interestingly nothing player die still call bad try hurt verbally fortunately mute function irritant mentioned beginning liked forgetting negativity even normal match mess around friend without seriousness throw frying pan think keep positivity truly something starting match shooting lobby pleasant overall rating",
+          "votado_positivo": true,
+          "horas_jugadas": 44.6
+        },
+        {
+          "texto_original": "It's the Battle Royale that started the craze we didn't know we wanted. Overtime it has a smaller player base sure, but it still fits the style I enjoy. The Devs make some weird choices but seem to correct them when the community speaks out. the still actively update and tweak balancing.\r\n\r\nThe key things from this Battle Royale:\r\n-Realistic movement (as in not a grapple hook and double jump 360 no scope or sliding for half a mile sprays with ridiculous accuracy because the game holds your hand.)\r\n-Recoil is (realistic) as in you have to manually compensate and even then there are shot patterns that make it less like a laser and more like an actual M4 spray.\r\n-A variety of maps, weapons, and blue zone circle spawns that keeps games fresh and different each playthrough.\r\n- All of the paces... what I mean is you have slow catch your breath moments, plan your next move, gear up, and faster paced medium range fights, and really fast close range fights. You just have to figure out which you need in the moment and how to accomplish it. (sometimes you don't need the kill, you need a better position for the next round)\r\n- Mechanics are solid, they take time to get used to because you're not a super human soldier grown in a lab. I'm not talking about bugs so much as the actual mechanics of the game. Often gunplay skill both long range and short range feels rewarding without too much flash or UI noise for a kill or knock.\r\n\r\nKey issues with PUBG:\r\n- If you're looking to be a superhuman or have a bunch of special power (that everyone has that picks that class or character) then you're probably not going to like this. It focuses more on positioning, firearms, skill, raw reaction and recoil compensation, sometimes you just get beat because you're in a tough spot, have the wrong gear, or just plain bad luck and there isn't a bunch of mechanics on a hotbar to save you.\r\n- Vehicles for some reason feel way softer and weightless that in the past, always rolling or flipping of little things like the have bad weight ratio and no suspension and it didn't always feel like that. \r\n- The slow removal of choice. They removed .45cal as a caliber for SMGs, put the DBS shotgun back into crates. overall recent decisions have restricted player choices more than anything for combat preference and skill. SMG go MP5K, Assault go Beryl or M4, Sniping go M24/ or any bolty really, and the ONLY LMG the SAW. (MG is crate i'm talking about found weapons and the poor DP28...I haven't seen one in months, almost years and if i had i overlooked it easily because its garbage, fun, but garbage.)\r\n-Cheaters are still a thing, as with most games, but PUBG is pretty soft on them (probably because of the smaller player base). I think hardware bans is what most of the community of any competitive franchise always want and I'm always confused by Companies that can't understand player retention goes up when the community is fair and strict. \r\n- In game rewards lean towards loot crates and battle passes for certain items but I do have to give them credit with the fact that a lot of new outfits, emotes, and other skins are purchasable directly through the shop. My main grief with this is progressive skins are loot crate orientated. (plus side is skins mean nothing for actual gameplay other than you are more colorful and easier to see most of the time.)\r\n\r\nConclusion:\r\nI like the game, it's still fun years later and I bought it year one. Community is luckily pretty chill with rare instances of rage or foul talk and you can turn it off it annoys you. Cheaters are what the always are, people who can't actually play worth a dang and want to feel good ruining other people's time. Die quick to them so you can get a better round next match or kill them and laugh internally that you beat someone essentially on roids.\r\nFinal thought on the weapons and recent balancing.\r\nIn my opinion, instead of starting to put up guide rails so that players only end up using specific meta weapons; they need to expand their game arsenal, like when they added the ACE, Bery. that was heck of a lot of fun to test and play around with. Add more calibers and weapons. ( you already have 5.7mm in the game for the P90, branch our, make the FN 5.7 pistol 20 round mag and does good damage to armor. Switch up what people like about the game and lean in to it, the variety of weapons, calibers, and combat loads people carried made a team feel more versatile and unique i get you don't want to go overboard and create too much diversity which leads to a lot of waste...but you can continue to innovate.\r\n\r\nY'all have fun now you hear. \r\nIf you see me don't shoot. I still will, I'm just asking you not to.\r\n",
+          "texto_procesado": "battle royale started craze know wanted overtime smaller base sure still fit style enjoy devs make weird choice seem correct community speaks still actively update tweak balancing key thing battle royale realistic movement grapple hook double jump scope sliding half mile spray ridiculous accuracy hold hand recoil realistic manually compensate even shot pattern make less laser actual spray variety map weapon blue zone circle spawn keep game fresh different playthrough pace mean slow catch breath moment plan next move gear faster paced medium range fight fast close range fight figure need moment accomplish sometimes need kill need better position next round mechanic solid take time used super human soldier grown lab talking bug much actual mechanic often gunplay skill long range short range feel rewarding without much flash ui noise kill knock key issue pubg looking superhuman bunch special power everyone pick class character probably going focus positioning firearm skill raw reaction recoil compensation sometimes beat tough spot wrong gear plain bad luck bunch mechanic hotbar save vehicle reason feel way softer weightless past always rolling flipping little thing bad weight ratio suspension always feel slow removal choice removed cal caliber smgs put db shotgun back crate overall recent decision restricted choice anything combat preference skill smg go mp assault go beryl sniping go bolty lmg saw mg crate talking found weapon poor dp seen month almost year overlooked easily garbage fun garbage cheater still thing game pubg pretty soft probably smaller base think hardware ban community competitive franchise always want always confused company understand retention go community fair strict reward lean towards loot crate battle pass certain item give credit fact lot new outfit emotes skin purchasable directly shop main grief progressive skin loot crate orientated plus side skin mean nothing actual gameplay colorful easier see time conclusion still fun year later bought year community luckily pretty chill rare instance rage foul talk turn annoys cheater always people actually worth dang want feel good ruining people time die quick better round next match kill laugh internally beat someone essentially roids final thought weapon recent balancing opinion instead starting put guide rail player end using specific meta weapon need expand arsenal added ace bery heck lot fun test around add caliber weapon already mm branch make fn pistol round mag good damage armor switch people lean variety weapon caliber combat load people carried made team feel versatile unique want go overboard create much diversity lead lot waste continue innovate fun hear see shoot still asking",
+          "votado_positivo": true,
+          "horas_jugadas": 2815.3
+        },
+        {
+          "texto_original": "PUBG Really teaches it's playerbase patience, mainly because you'll spend most of your time waiting in the lobby after dying to people who have been lying in bushes since 1998 or even better a player who was 600 meters away who has no footsteps, no recoil, and probably no life. It's perfect for you if you enjoy looting for 15 minutes just to die instantly to a person you never even seen, from a direction that doesn't even exist.",
+          "texto_procesado": "pubg teach playerbase patience mainly spend time waiting lobby dying people lying bush since even better meter away footstep recoil probably life perfect enjoy looting minute die instantly person never even seen direction even exist",
+          "votado_positivo": false,
+          "horas_jugadas": 97.1
+        },
+        {
+          "texto_original": "It was so goated when it came out but now the game is unplayable, because I have a decent computer but it lags all the time and the recoil is insanely bad and it's almost imposible to hit a shot especially with AR and DMR.  The game is also  ruiend by many cheaters and it's hard sometimes to figure out who is cheating and who is not cheating, beacuse some players are legit and some are not but in the end I would not recommend this game in 2025.",
+          "texto_procesado": "goated came unplayable decent computer lag time recoil insanely bad almost imposible hit shot especially ar dmr also ruiend many cheater hard sometimes figure cheating cheating beacuse player legit end recommend",
+          "votado_positivo": false,
+          "horas_jugadas": 1606.8
+        },
+        {
+          "texto_original": "I’d enjoy the game more if it had a map selection feature. The maps themselves aren’t bad, some are large while others are smaller, but I don’t always want to play on a big one. Larger maps tend to make matches feel longer, while smaller ones keep things quick and engaging. It is especially frustrating when you die to a cheater late game on a big map because of how long it takes to get there just to die unfairly. Also there are too many bots.",
+          "texto_procesado": "enjoy map selection feature map bad large others smaller always want big larger map tend make match feel longer smaller one keep thing quick engaging especially frustrating die cheater late big map long take die unfairly also many bot",
+          "votado_positivo": false,
+          "horas_jugadas": 125.7
+        }
+      ]
+    }
+  ],
+  "labels": [
+    1,
+    5,
+    3,
+    4,
+    1,
+    1,
+    3,
+    2,
+    1,
+    5,
+    4,
+    2,
+    4,
+    3,
+    3,
+    1,
+    2,
+    1,
+    3,
+    5,
+    1,
+    1,
+    3,
+    1,
+    0,
+    0,
+    5,
+    4,
+    2,
+    1,
+    2,
+    4,
+    3,
+    5,
+    5,
+    0,
+    0,
+    1,
+    3,
+    0,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    5,
+    1,
+    5,
+    3,
+    2,
+    1,
+    4,
+    2,
+    5,
+    3,
+    1,
+    4,
+    0,
+    4,
+    5,
+    1,
+    1,
+    3,
+    4,
+    3,
+    3,
+    4,
+    2,
+    2,
+    4,
+    5,
+    5,
+    5,
+    2,
+    1,
+    2,
+    2,
+    0,
+    3,
+    2,
+    4,
+    1,
+    4,
+    4,
+    1,
+    2,
+    0,
+    1,
+    4,
+    4,
+    1,
+    5,
+    4,
+    5,
+    5,
+    2,
+    1,
+    2,
+    3,
+    4,
+    0,
+    1,
+    3,
+    0,
+    2,
+    5,
+    3,
+    0,
+    3,
+    4,
+    2,
+    1,
+    4,
+    1,
+    1,
+    2,
+    2,
+    0,
+    1,
+    3,
+    4,
+    2,
+    4,
+    2,
+    2,
+    0,
+    1,
+    4,
+    3,
+    3,
+    2,
+    1,
+    3,
+    3,
+    2,
+    1,
+    4,
+    1,
+    3,
+    1,
+    1,
+    3,
+    3,
+    3,
+    2,
+    5,
+    5,
+    5,
+    0,
+    1,
+    5,
+    1,
+    5,
+    1,
+    4,
+    5,
+    4,
+    3,
+    0,
+    3,
+    0,
+    3,
+    2,
+    1,
+    3,
+    0,
+    1,
+    1,
+    2,
+    5,
+    4,
+    5,
+    1,
+    2,
+    4,
+    5,
+    2,
+    5,
+    3,
+    0,
+    4,
+    2,
+    1,
+    4,
+    3,
+    4,
+    0,
+    3,
+    3,
+    3,
+    4,
+    3,
+    2,
+    0,
+    3,
+    4,
+    1,
+    4,
+    5,
+    5,
+    0,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    3,
+    1,
+    3,
+    4,
+    1,
+    0,
+    0,
+    4,
+    0,
+    1,
+    0,
+    1,
+    5,
+    2,
+    5,
+    0,
+    5,
+    0,
+    4,
+    5,
+    5,
+    5,
+    4,
+    5,
+    4,
+    3,
+    0,
+    3,
+    4,
+    5,
+    5,
+    2,
+    2,
+    1,
+    3,
+    2,
+    2,
+    5,
+    5,
+    1,
+    4,
+    1,
+    0,
+    4,
+    3,
+    4,
+    5,
+    4,
+    1,
+    3
+  ]
+}

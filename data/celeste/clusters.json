@@ -1,0 +1,811 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 195,
+      "porcentaje": 42.67,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.05092798266714131
+        },
+        {
+          "palabra": "best",
+          "score": 0.033495329441607845
+        },
+        {
+          "palabra": "celeste",
+          "score": 0.032359388788126234
+        },
+        {
+          "palabra": "trans",
+          "score": 0.02842827088922706
+        },
+        {
+          "palabra": "peak",
+          "score": 0.02509766236009033
+        },
+        {
+          "palabra": "platformer",
+          "score": 0.023302208854317386
+        },
+        {
+          "palabra": "hard",
+          "score": 0.021367369607666546
+        },
+        {
+          "palabra": "ever",
+          "score": 0.02105678850525415
+        },
+        {
+          "palabra": "time",
+          "score": 0.019814399661049947
+        },
+        {
+          "palabra": "climb",
+          "score": 0.01806111085178718
+        },
+        {
+          "palabra": "mi",
+          "score": 0.015948257903110826
+        },
+        {
+          "palabra": "strawberry",
+          "score": 0.015532477696889884
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "very good game, died 5000 times, still very good",
+          "texto_procesado": "good died time still good",
+          "votado_positivo": true,
+          "horas_jugadas": 25.6
+        },
+        {
+          "texto_original": "The best platformer since January 25, 2018.",
+          "texto_procesado": "best platformer since january",
+          "votado_positivo": true,
+          "horas_jugadas": 25.7
+        },
+        {
+          "texto_original": "Peak, but I'll never beat the allegations.",
+          "texto_procesado": "peak never beat allegation",
+          "votado_positivo": true,
+          "horas_jugadas": 26.4
+        },
+        {
+          "texto_original": "Best climbing game Ive played. The only competition was Chained Together.",
+          "texto_procesado": "best climbing ive competition chained together",
+          "votado_positivo": true,
+          "horas_jugadas": 23.9
+        },
+        {
+          "texto_original": "Super tight platforming. Learn by doing and dying!",
+          "texto_procesado": "super tight platforming learn dying",
+          "votado_positivo": true,
+          "horas_jugadas": 20.8
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 60,
+      "porcentaje": 13.13,
+      "palabras_clave": [
+        {
+          "palabra": "story",
+          "score": 0.15219143075684066
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.05867627346788187
+        },
+        {
+          "palabra": "great",
+          "score": 0.04575320973856362
+        },
+        {
+          "palabra": "fun",
+          "score": 0.039497663074197976
+        },
+        {
+          "palabra": "character",
+          "score": 0.03400800975199359
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.03376269013291586
+        },
+        {
+          "palabra": "good",
+          "score": 0.03221842029183765
+        },
+        {
+          "palabra": "music",
+          "score": 0.03143276804897532
+        },
+        {
+          "palabra": "game",
+          "score": 0.028085969719480748
+        },
+        {
+          "palabra": "great story",
+          "score": 0.027689102812923208
+        },
+        {
+          "palabra": "beautiful",
+          "score": 0.02657274376958934
+        },
+        {
+          "palabra": "nice",
+          "score": 0.02597603261875936
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "My favourite platformer. Tight controls, very challenging, memorable story and characters.\nYou will die a gazillion times, but you can retry immediately.\n\nReaching the summit is a true and pure moment in gaming.",
+          "texto_procesado": "favourite platformer tight control challenging memorable story character die gazillion time retry immediately reaching summit true pure moment gaming",
+          "votado_positivo": true,
+          "horas_jugadas": 19.6
+        },
+        {
+          "texto_original": "This game has everything one could ask for. A good story, fun mechanics, and A FAREWELL TO ALL MY SANITY AND MENTAL HEALTH. 11/10 would communicate with my inner demons to catch a bird again.",
+          "texto_procesado": "everything ask good story fun mechanic farewell sanity mental health communicate inner demon catch bird",
+          "votado_positivo": true,
+          "horas_jugadas": 24.3
+        },
+        {
+          "texto_original": "graphics, gameplay and so on are top notch. the thing that sticks out though is the story. the story is one of the best if not the best of any game ive ever played",
+          "texto_procesado": "graphic gameplay top notch thing stick though story story best best ive ever",
+          "votado_positivo": true,
+          "horas_jugadas": 27.8
+        },
+        {
+          "texto_original": "This game's story rewired my brain.",
+          "texto_procesado": "story rewired brain",
+          "votado_positivo": true,
+          "horas_jugadas": 85.1
+        },
+        {
+          "texto_original": "crow is the best character",
+          "texto_procesado": "crow best character",
+          "votado_positivo": true,
+          "horas_jugadas": 17.8
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 139,
+      "porcentaje": 30.42,
+      "palabras_clave": [
+        {
+          "palabra": "difficulty",
+          "score": 0.034785810967296174
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.034159044663963634
+        },
+        {
+          "palabra": "level",
+          "score": 0.03316852878086712
+        },
+        {
+          "palabra": "celeste",
+          "score": 0.029826028270232976
+        },
+        {
+          "palabra": "hour",
+          "score": 0.027783980573316013
+        },
+        {
+          "palabra": "feel",
+          "score": 0.026503333324657825
+        },
+        {
+          "palabra": "hard",
+          "score": 0.02650046308021778
+        },
+        {
+          "palabra": "art",
+          "score": 0.02590745811492755
+        },
+        {
+          "palabra": "worth",
+          "score": 0.025386048237018052
+        },
+        {
+          "palabra": "beautiful",
+          "score": 0.0242589109164925
+        },
+        {
+          "palabra": "platformer",
+          "score": 0.02387375551859567
+        },
+        {
+          "palabra": "good",
+          "score": 0.023082007291007844
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Celeste is a very fun, must-play game if you're into precision platformers. It is reminiscent of older platformer games but much more polished, and has A LOT of content to go through. Its environments are beautiful and diverse, and its music was very relaxing, which made me stay sane as I was going through the base game's later sections.\n\n...And that's where it ended for me, because I vastly underestimated the challenge this game would have to offer when I got it! Celeste offers a genuine challenge, and if you cannot meet it it can become a frustrating experience. Seeing how much content I have left, I would imagine someone can easily get 10x my playtime and still have things to do, and I do not doubt it will be fun. And though I love this game, and had lots of fun as I was playing, I need to be at a very specific, genuinely relaxed mind space to open it again and get through later levels\n\nThis is a merit to the game! I wouldn't drop the difficulty or change its mechanics or levels in any way, because the difficulty IS its appeal. I genuinely cannot recommend this game enough, even if it is a game that made me give up and come back way later many times. If you do not get easily frustrated and love precision platformers, Celeste will probably become one of your favorite games. Just make sure not to underestimate it, that Difficult tag is there for a reason.",
+          "texto_procesado": "celeste fun must precision platformers reminiscent older platformer game much polished lot content go environment beautiful diverse music relaxing made stay sane going base later section ended vastly underestimated challenge offer celeste offer genuine challenge meet become frustrating experience seeing much content left imagine someone easily playtime still thing doubt fun though love lot fun need specific genuinely relaxed mind space open later level merit drop difficulty change mechanic level way difficulty appeal genuinely recommend enough even made give come back way later many time easily frustrated love precision platformers celeste probably become favorite game make sure underestimate difficult tag reason",
+          "votado_positivo": true,
+          "horas_jugadas": 10.4
+        },
+        {
+          "texto_original": "In my opinion Celeste has one of if not the greatest movement systems ever. You feel fast and bouncy when  moving around from level to level, and even though you barely have and abilities, there are so many unique and challenging levels that each have their own unique quirk. Whist playing Celeste I've never found myself frustrated or mad, each death feels like one step forward in stead of a failure. The game has so much to offer with so much content that each feels fresh and just as fun as the last. I would highly recommend Celeste to anyone that enjoys difficult platforming games.",
+          "texto_procesado": "opinion celeste greatest movement system ever feel fast bouncy moving around level level even though barely ability many unique challenging level unique quirk whist celeste never found frustrated mad death feel step forward stead failure much offer much content feel fresh fun last highly recommend celeste anyone enjoys difficult platforming game",
+          "votado_positivo": true,
+          "horas_jugadas": 41.7
+        },
+        {
+          "texto_original": "[h3][b]CELESTE IS CRISP[/b][/h3]\r\n\r\nIf I had to describe [i]Celeste[/i] in one word, it’s [b]crisp.[/b] The gameplay is crisp, the pixel art is crisp, the music is crisp — hell, even the air on Mount Celeste probably feels crisp. Every input snaps perfectly, and when it clicks, it’s some of the best game-feel in any 2D platformer.\r\n\r\nAnd yet... half the time I feel like a monkey banging on a keyboard and somehow stumbling onto [i]Hamlet.[/i] Beating a level can feel like that sometimes — as if my hands brute-forced the inputs until I happened to land the right sequence. I’d think, [i]“Wait, how the hell did I pull that off?”[/i] and feel like a god for a second, but never truly proud, because it didn’t feel earned — just muscle memory doing its thing. It made me think \"damn, maybe I still got my gamer reflexes after all\".\r\n\r\nThat said, the [b]controls[/b] are phenomenal. Noel Berry deserves endless praise for making movement this tight and the game-feel so incredibly satisfying. I truly believe he is the unsung hero of what makes Celeste good, despite Maddy Thorson getting most of the credit (from what I've seen). There’s just one nerdy issue that my game programmer brain couldn't ignore: when playing with a joystick, Madeline doesn’t actually move in 360 degrees, but snaps to eight directions. I’m convinced half my deaths came from that. Still, if they’d gone full 360-degree precision and designed the levels around that, it would’ve been unplayable on keyboard, so it’s a double-edged sword that’s probably the [i]correct[/i] choice.\r\n\r\nThen there’s the [b]level design.[/b] Ninety percent of the time, checkpoint placement is perfect. But that remaining ten percent is just pure torment. Some rooms demand twenty flawless jumps in sequence, and if you choke on the final one, you’re back to square one. It’s like fighting through ten mandatory enemies before a Souls-boss that one-shots you; you spend minutes repeating the part you’ve *[i]already mastered*[/i] just to get two seconds of new practice. That’s not challenge — that’s arbitrary difficulty. A few extra checkpoints would keep the learning loop intact without dulling the challenge. When I finally clear those long sections, I’m more [i]relieved[/i] than I am proud, because the victory feels random rather than earned — again, going back to the monkey-hamlet analogy.\r\n\r\nAnd the [b]pacing[/b] is absolutely relentless. Your reward for surviving a long chain of jumps is… another long chain of jumps. The game never exhales or slows down to let you breathe. Maybe that’s intentional — a reflection of the recurring themes of anxiety and mental pressure — but it still feels suffocating. A moment to breathe, to take in the art and characters, would make the climb hit harder. Don't just make the player be in fight or flight mode throughout the entire duration with a constant increase in difficulty. Give us a few easy jumps here and there.\r\n\r\nStill, despite the frustration, I can’t deny how good it feels when everything clicks. [i]Celeste[/i] is beautiful, demanding, but most importantly, CRISP AS HELL (or heaven... I don't think hell is that crisp in hindsight).",
+          "texto_procesado": "celeste crisp describe celeste word crisp gameplay crisp pixel art crisp music crisp hell even air mount celeste probably feel crisp every input snap perfectly click best feel platformer yet half time feel monkey banging keyboard somehow stumbling onto hamlet beating level feel sometimes hand brute forced input happened land right sequence think wait hell pull feel god second never truly proud feel earned muscle memory thing made think damn maybe still gamer reflex said control phenomenal noel berry deserves endless praise making movement tight feel incredibly satisfying truly believe unsung hero make celeste good despite maddy thorson getting credit seen nerdy issue programmer brain ignore joystick madeline actually move degree snap eight direction convinced half death came still gone full degree precision designed level around unplayable keyboard double edged sword probably correct choice level design ninety percent time checkpoint placement perfect remaining ten percent pure torment room demand twenty flawless jump sequence choke final back square fighting ten mandatory enemy soul bos shot spend minute repeating part already mastered two second new practice challenge arbitrary difficulty extra checkpoint keep learning loop intact without dulling challenge finally clear long section relieved proud victory feel random rather earned going back monkey hamlet analogy pacing absolutely relentless reward surviving long chain jump another long chain jump never exhales slows let breathe maybe intentional reflection recurring theme anxiety mental pressure still feel suffocating moment breathe take art character make climb hit harder make fight flight mode throughout entire duration constant increase difficulty give easy jump still despite frustration deny good feel everything click celeste beautiful demanding importantly crisp hell heaven think hell crisp hindsight",
+          "votado_positivo": true,
+          "horas_jugadas": 11.3
+        },
+        {
+          "texto_original": "I picked up this game again after playing it on my PlayStation 4 a while back, and wanted to experience some challenge again. And being a big fan of platformers, I decided to buy the game on Steam to try and 100% it, (It's a work and progress) and boy, I'm starting to remember the challenge this game brings. \r\n\r\nCeleste is a beautifully crafted platformer that blends tight gameplay with a heartfelt story about perseverance and self-discovery. It's a beautiful blend of controls with a touching story about mental health and resilience. The game’s pixel-art style is charming, and its soundtrack—composed by Lena Raine—beautifully complements the emotional tone. What makes Celeste truly special is how it weaves themes of anxiety, self-doubt, and perseverance into its gameplay, rewarding not just skill but determination. It's a challenging yet compassionate experience that leaves a lasting impact.\r\n\r\nPlay this game if you got the money! it's really an experience worth while. (I love Theo he's my favorite!)",
+          "texto_procesado": "picked playstation back wanted experience challenge big fan platformers decided buy steam try work progress boy starting remember challenge brings celeste beautifully crafted platformer blend tight gameplay heartfelt story perseverance self discovery beautiful blend control touching story mental health resilience pixel art style charming soundtrack composed lena raine beautifully complement emotional tone make celeste truly special weave theme anxiety self doubt perseverance gameplay rewarding skill determination challenging yet compassionate experience leaf lasting impact money experience worth love theo favorite",
+          "votado_positivo": true,
+          "horas_jugadas": 42.7
+        },
+        {
+          "texto_original": "First of all, I would consider myself on a relatively casual skill level - never played Kaizo style stuff, but ok compared to the kind of people that are allergic to 2D games. I didn't finish the story yet, so this is just a little in between review:\r\n\r\nThis game is really a roller coaster so far!\r\n\r\nMy first obstacle was getting past the menu. \"C\" you would think. And you would be partially right - but it wasn't only that. The game didn't read my controller inputs at all (EasySMX X20) until I changed the controllers channel from Nintendo to Regular. Other Steam games strangely didn't really give me a hard time with this so far.\r\n\r\nI decided to play ABABAB... instead of AAA..BBB.. sides and before every B side I get all red strawberries and the blue crystal heart. Whilst this doesn't give me a consistent difficulty curve, I feel like it is more enjoyable to get a bit of story every other level.\r\n\r\nNow to my experiences in game so far:\r\n\r\nThe contraption in 1B made me question my life choices. I hated it so much that I googled if all B sides are so god awful hard, and after some minor research I started threading 3B. The rest of 1B was manageable.\r\n\r\n2B was also generally fine, but for some reason I had a bit of a hard time getting the timing right in the last screen, and almost broke my fingers getting to the red heart at the top of the disappearing blocks.\r\n\r\n3B - the unpopular opinion - I ACTUALLY LIKED!!! It almost felt like a rhythm game (which I'm usually not great at), and this little genre switcheroo felt like a breath of fresh air to me.\r\n\r\n4B felt a lot worse. The wind was annoying, and the disappearing clouds almost broke my patience. That the highest jump is at the end of cloud animations feels off, and in the case of the disappearing clouds it feels even worse. But once I tried to jump later, I did finally progress again.\r\n\r\n5B I liked. I don't know why, but I especially liked the screen where three blocks formed one big block and, with that, kind of a cannon. Also the first coin collection screen felt good. The screen where Theo said \"this one is clearly impossible\" felt.. kind of messy.. but it was strangely possible and I managed to clear it quickly.\r\n\r\nAnd that's it so far, next is 6a! :)\r\n\r\nWas your experience different, or is my summary pretty similar to what you went through?\r\n",
+          "texto_procesado": "first consider relatively casual skill level never kaizo style stuff ok compared kind people allergic game finish story yet little review roller coaster far first obstacle getting past menu think partially right read controller input easysmx changed controller channel nintendo regular steam game strangely give hard time far decided ababab instead aaa bbb side every side red strawberry blue crystal heart whilst give consistent difficulty curve feel enjoyable bit story every level experience far contraption made question life choice hated much googled side god awful hard minor research started threading rest manageable also generally fine reason bit hard time getting timing right last screen almost broke finger getting red heart top disappearing block unpopular opinion actually liked almost felt rhythm usually great little genre switcheroo felt breath fresh air felt lot worse wind annoying disappearing cloud almost broke patience highest jump end cloud animation feel case disappearing cloud feel even worse tried jump later finally progress liked know especially liked screen three block formed big block kind cannon also first coin collection screen felt good screen theo said clearly impossible felt kind messy strangely possible managed clear quickly far next experience different summary pretty similar went",
+          "votado_positivo": true,
+          "horas_jugadas": 39.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 63,
+      "porcentaje": 13.79,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.1177031632071427
+        },
+        {
+          "palabra": "love",
+          "score": 0.07503990241444831
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.0652919956892414
+        },
+        {
+          "palabra": "great",
+          "score": 0.0483217144616726
+        },
+        {
+          "palabra": "difficult",
+          "score": 0.042631823404148034
+        },
+        {
+          "palabra": "hard",
+          "score": 0.03851828514837046
+        },
+        {
+          "palabra": "platformer",
+          "score": 0.03519730860967599
+        },
+        {
+          "palabra": "want",
+          "score": 0.02958941767098336
+        },
+        {
+          "palabra": "make",
+          "score": 0.026979010417240816
+        },
+        {
+          "palabra": "still",
+          "score": 0.025701870862935804
+        },
+        {
+          "palabra": "time",
+          "score": 0.025313573611735408
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.022548740126843433
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Always wanted to play this game!\nEdit: Amazing difficult Game. definetely a MUST PLAY!",
+          "texto_procesado": "always wanted edit amazing difficult definetely must",
+          "votado_positivo": true,
+          "horas_jugadas": 27.2
+        },
+        {
+          "texto_original": "THE hardest 2d platformer I have played to date.Really Amazing game still",
+          "texto_procesado": "hardest platformer date amazing still",
+          "votado_positivo": true,
+          "horas_jugadas": 35.3
+        },
+        {
+          "texto_original": "Great platformer, love everything about it, except for a few B-Sides",
+          "texto_procesado": "great platformer love everything except side",
+          "votado_positivo": true,
+          "horas_jugadas": 25.1
+        },
+        {
+          "texto_original": "it's just an amazing game. it takes quite some skillz but you will learn! i love it.",
+          "texto_procesado": "amazing take quite skillz learn love",
+          "votado_positivo": true,
+          "horas_jugadas": 21.0
+        },
+        {
+          "texto_original": "Great Game for casual and speedrunning, would recommend to anyone who enjoys platformers\r\n",
+          "texto_procesado": "great casual speedrunning recommend anyone enjoys platformers",
+          "votado_positivo": true,
+          "horas_jugadas": 35.1
+        }
+      ]
+    }
+  ],
+  "labels": [
+    0,
+    0,
+    1,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0,
+    2,
+    1,
+    2,
+    3,
+    1,
+    2,
+    2,
+    0,
+    3,
+    2,
+    0,
+    1,
+    0,
+    3,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    3,
+    2,
+    0,
+    0,
+    2,
+    0,
+    3,
+    3,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    0,
+    0,
+    3,
+    2,
+    3,
+    0,
+    3,
+    2,
+    2,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    2,
+    1,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    3,
+    0,
+    2,
+    2,
+    2,
+    0,
+    0,
+    2,
+    2,
+    2,
+    3,
+    1,
+    3,
+    0,
+    1,
+    2,
+    1,
+    0,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    2,
+    3,
+    0,
+    0,
+    1,
+    2,
+    1,
+    0,
+    0,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    0,
+    0,
+    2,
+    3,
+    0,
+    3,
+    0,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    3,
+    2,
+    2,
+    0,
+    0,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    2,
+    2,
+    2,
+    1,
+    1,
+    3,
+    2,
+    2,
+    0,
+    3,
+    0,
+    2,
+    2,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1,
+    3,
+    1,
+    2,
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    0,
+    2,
+    1,
+    0,
+    2,
+    2,
+    1,
+    0,
+    2,
+    0,
+    1,
+    1,
+    0,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    2,
+    3,
+    0,
+    0,
+    2,
+    2,
+    2,
+    1,
+    2,
+    3,
+    0,
+    0,
+    2,
+    0,
+    3,
+    0,
+    1,
+    2,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    0,
+    0,
+    2,
+    2,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    3,
+    0,
+    2,
+    0,
+    0,
+    3,
+    1,
+    0,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    0,
+    0,
+    3,
+    0,
+    0,
+    3,
+    0,
+    3,
+    0,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    3,
+    2,
+    2,
+    3,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    3,
+    0,
+    3,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    3,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    1,
+    3,
+    0,
+    3,
+    0,
+    0,
+    1,
+    3,
+    2,
+    1,
+    3,
+    2,
+    1,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    2,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    3,
+    0,
+    2,
+    2,
+    0,
+    3,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    3,
+    1,
+    1,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    2,
+    2,
+    0,
+    3,
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    2
+  ]
+}

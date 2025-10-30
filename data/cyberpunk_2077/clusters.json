@@ -1,0 +1,983 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 42,
+      "porcentaje": 9.23,
+      "palabras_clave": [
+        {
+          "palabra": "love",
+          "score": 0.11008312497303309
+        },
+        {
+          "palabra": "fun",
+          "score": 0.10347542750738445
+        },
+        {
+          "palabra": "great",
+          "score": 0.0846663021957274
+        },
+        {
+          "palabra": "ever",
+          "score": 0.049603125159849985
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.04587440996941774
+        },
+        {
+          "palabra": "cp",
+          "score": 0.04238287635491674
+        },
+        {
+          "palabra": "love cp",
+          "score": 0.04063126324158836
+        },
+        {
+          "palabra": "awesome",
+          "score": 0.038998579786144
+        },
+        {
+          "palabra": "panam",
+          "score": 0.028121511245186373
+        },
+        {
+          "palabra": "boring",
+          "score": 0.025967952980757818
+        },
+        {
+          "palabra": "time",
+          "score": 0.02560657533671932
+        },
+        {
+          "palabra": "love panam",
+          "score": 0.02409748157491121
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Maybe my top 5 game oat its amazing",
+          "texto_procesado": "maybe top oat amazing",
+          "votado_positivo": true,
+          "horas_jugadas": 41.3
+        },
+        {
+          "texto_original": "This game is awesome highly recommend",
+          "texto_procesado": "awesome highly recommend",
+          "votado_positivo": true,
+          "horas_jugadas": 68.4
+        },
+        {
+          "texto_original": "crashed like 10 times, still had fun",
+          "texto_procesado": "crashed time still fun",
+          "votado_positivo": true,
+          "horas_jugadas": 43.0
+        },
+        {
+          "texto_original": "A little buggy at times, but otherwise a fun game",
+          "texto_procesado": "little buggy time otherwise fun",
+          "votado_positivo": true,
+          "horas_jugadas": 103.3
+        },
+        {
+          "texto_original": "great game but lots of prostitutes trying to talk to me when im busy..",
+          "texto_procesado": "great lot prostitute trying talk im busy",
+          "votado_positivo": true,
+          "horas_jugadas": 71.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 40,
+      "porcentaje": 8.79,
+      "palabras_clave": [
+        {
+          "palabra": "hour",
+          "score": 0.10059884967342723
+        },
+        {
+          "palabra": "dlc",
+          "score": 0.09407799921513277
+        },
+        {
+          "palabra": "story",
+          "score": 0.040950755327857254
+        },
+        {
+          "palabra": "update",
+          "score": 0.0381849810050916
+        },
+        {
+          "palabra": "good",
+          "score": 0.03808408885421122
+        },
+        {
+          "palabra": "long",
+          "score": 0.03621839466116321
+        },
+        {
+          "palabra": "worth",
+          "score": 0.034959760916089946
+        },
+        {
+          "palabra": "even",
+          "score": 0.02971881139117042
+        },
+        {
+          "palabra": "love",
+          "score": 0.02811119706867001
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.026915372241186945
+        },
+        {
+          "palabra": "damn",
+          "score": 0.02638917311914408
+        },
+        {
+          "palabra": "side",
+          "score": 0.025670382314701232
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "good game overall , i find the dlc's story is better than the original main missions \n\nmain game : 7.5/10 \ndlc : 9/10",
+          "texto_procesado": "good overall find dlc story better original main mission main dlc",
+          "votado_positivo": true,
+          "horas_jugadas": 54.1
+        },
+        {
+          "texto_original": "Took me a while to get into this but loved it and the dlc \nWish there was more",
+          "texto_procesado": "took loved dlc wish",
+          "votado_positivo": true,
+          "horas_jugadas": 66.6
+        },
+        {
+          "texto_original": "10/10 goated game  u should try with the DLC",
+          "texto_procesado": "goated try dlc",
+          "votado_positivo": true,
+          "horas_jugadas": 143.3
+        },
+        {
+          "texto_original": "i also have over 250 hours on console, so yea i recommend it",
+          "texto_procesado": "also hour console yea recommend",
+          "votado_positivo": true,
+          "horas_jugadas": 73.8
+        },
+        {
+          "texto_original": "After 400 hours, I have become a cyberpsycho.",
+          "texto_procesado": "hour become cyberpsycho",
+          "votado_positivo": true,
+          "horas_jugadas": 402.7
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 94,
+      "porcentaje": 20.66,
+      "palabras_clave": [
+        {
+          "palabra": "city",
+          "score": 0.03902548121114064
+        },
+        {
+          "palabra": "make",
+          "score": 0.038756189150119275
+        },
+        {
+          "palabra": "feel",
+          "score": 0.03854306554221134
+        },
+        {
+          "palabra": "time",
+          "score": 0.037441912161800386
+        },
+        {
+          "palabra": "story",
+          "score": 0.035929582494989745
+        },
+        {
+          "palabra": "even",
+          "score": 0.03577688927938162
+        },
+        {
+          "palabra": "character",
+          "score": 0.03527874981562118
+        },
+        {
+          "palabra": "world",
+          "score": 0.034543819187863006
+        },
+        {
+          "palabra": "game",
+          "score": 0.03436514320841321
+        },
+        {
+          "palabra": "night",
+          "score": 0.032937023656080575
+        },
+        {
+          "palabra": "night city",
+          "score": 0.0311817703914406
+        },
+        {
+          "palabra": "cyberpunk",
+          "score": 0.031169168348941362
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "This, is one of my most favourite games in my entire library.\nCD Project Red has really done a LOT, to rectify the mistake that was made by their publisher. Who was more than willing to deliver an incomplete game.\n\nYou play as V, in case you didn't know. You get to choose your Gender (MascV and FemV, respectively) and you can pick 3 Routes for the start of your Life Story. This is more so a bit of \"flavour text\" so to speak. Since it doesn't really impact the game other than some extra lines and maaaaybe a mission or two, that could become easier. But that is about it.\n\nYou get to explore Night City, and I highly recommend you do. And that you take in the surroundings of the world that is beautifully crafted.  Keanu Reeves does some amazing work as Johnny Silverhand. Their story mixed with your own is quite unique. It's always fun to see him pop up and to hear him speak to you. \n\nCharacter customization is also quite nice (but with mods added it does become SO MUCH BETTER!) \nThe builds you can make seem about endless. If you want to go in guns blazing, or become a full on ghost. It's all possible.\nThe world is definitely yours to take. In any way that you'd like it to be. \n\nI've gotten 110 hours in this game already, and I'm not planning on stopping.\n10/10 would recommend. (And Mods are VERY easy to add, in case you're looking for something extra.)",
+          "texto_procesado": "favourite game entire library cd project red done lot rectify mistake made publisher willing deliver incomplete case know choose gender mascv femv respectively pick route start life story bit flavour text speak since impact extra line maaaaybe mission two become easier explore night city highly recommend take surroundings world beautifully crafted keanu reef amazing work johnny silverhand story mixed quite unique always fun see pop hear speak character customization also quite nice mod added become much better build make seem endless want go gun blazing become full ghost possible world definitely take way gotten hour already planning stopping recommend mod easy add case looking something extra",
+          "votado_positivo": true,
+          "horas_jugadas": 111.5
+        },
+        {
+          "texto_original": "It's a shame that the game launched the way that it did. I truly think that did irreparable damage to it's reputation that still persists to this day, nearly 5 whole years after release. If it hadn't released like that i daresay we would have been dealing with another Skyrim.\n\nBut while that may not have happened, it finally works and runs the way they envisioned from the get go and fuck me if the world that CDPR was able to craft out of just the words on the page of the CyberPunk TTRPG isn't one of the best, most engrossing experiences you can possibly ask for. Dozens of different builds and choices to fill your time in Night City means you'll scarcely find yourself with a lack of interesting things to do or experience.\n\nA talking vending machine? Check.\nA monk kidnapped and cybernetically enhanced against his will and religion? Check.\nAn AI cab that whomsts multitudinous eclectic children go rogue and you have to hunt them down? Check\nKeanu's ginormous cock? Check.\n\nTruly the game has everything.",
+          "texto_procesado": "shame launched way truly think irreparable damage reputation still persists day nearly whole year release released daresay dealing another skyrim may happened finally work run way envisioned go fuck world cdpr able craft word page cyberpunk ttrpg best engrossing experience possibly ask dozen different build choice fill time night city mean scarcely find lack interesting thing experience talking vending machine check monk kidnapped cybernetically enhanced religion check ai cab whomsts multitudinous eclectic child go rogue hunt check keanu ginormous cock check truly everything",
+          "votado_positivo": true,
+          "horas_jugadas": 87.9
+        },
+        {
+          "texto_original": "Loved the game when it first launched, but it definitely had it's slew of issues, bugs were game-breaking, cops straight up didn't work, ai for enemies (while still not great) was awful and it was clear that the devs weren't able to put their best foot forward because the corpo heads at CDPR wanted Cyberpunk released before it was ready. Now with Phantom Liberty, I can confidently say, this is one of the greatest games ever made and that the devs were able to realize their vision in spite of the same type of corpos this game often criticizes. The only one downside is how important appearance is in this setting and the lack of a third person camera. Real headscratcher imo, but still a fantastic game despite it lacking something it should most certainly have, even if all dialogue with characters are forced first person. Just think it's kinda pointless to have all these customization options when we only really see our character in mirrors and in the inventory screen, cars if you aren't in 1st person, so unless you are the kind of person who is constantly using photomode, you hardly get to see the character you put so much effort into making your own.\n\nAlso: THE SOUNDTRACK IS F*****G AMAZING",
+          "texto_procesado": "loved first launched definitely slew issue bug breaking cop straight work ai enemy still great awful clear devs able put best foot forward corpo head cdpr wanted cyberpunk released ready phantom liberty confidently say greatest game ever made devs able realize vision spite type corpos often criticizes downside important appearance setting lack third person camera real headscratcher imo still fantastic despite lacking something certainly even dialogue character forced first person think kinda pointless customization option see character mirror inventory screen car st person unless kind person constantly using photomode hardly see character put much effort making also soundtrack amazing",
+          "votado_positivo": true,
+          "horas_jugadas": 144.0
+        },
+        {
+          "texto_original": "While I was lucky enough not to have played CP2077 when it first came out -- having both read about its suboptimality and also not being particularly interested -- I stumbled upon it recently on sale, and I do not regret it. Apparently, the \"2.0\" patch (the one granting the only gameplay mechanics  I have seen with it) really do a decent job. \nThe writing is good -- if not digestible without a healthy portion of suspension of disbelief. Not quite so morally ambiguous as The Witcher 3, but creative enough and surprisingly easy on the puerility.\nThe action is decent -- I played on \"normal\", which soon (once I learned the \"hacking\" skills) became far too easy. It is easy -- indeed, far too easy -- to murder everyone except bosses without being detected from a position of absolute safety. Like the Witcher 3, I had to increase the difficulty after the early game because the standard trash mob encounters had become trivially easy, and this without me having min-maxed or exploited anything, just following my intuition. Apparently, the min-maxers in the community prefer to murder everyone via melee, which is apparently even easier, but I chose not to do this. \nSadly, the boss fights are poorly designed. Bosses are simply giant bullet sponges, and do detract from an otherwise nicely immersive experience. \nThe graphics look fantastic. \nMy expectations regarding world building were surpassed (granted, they were not terribly high). \nThe sound is good -- in general, the voice acting was of high quality, with Keeanu Reeves being perhaps the least interesting and the most uninspired. He sounded quite unmotivated. \nAs in most open worlds, with some exceptions, there is a hideous discrepancy between the urgency of the main story (you are dying, and have only a limited time to stop the time bomb within you) and the offers of the open world which the developers obviously want you to explore. The demands of your main storyline quests to \"come here quickly or else!!\" and their juxtaposition with fetching McGuffins for morons with money do not add to the immersion. \nSome gripes include truly questionable taste in naming (two main pro- and antagonists are called \"Adam Smasher\" and \"Johnny Silverhand\"), some bugs and glitches, an infatuation with vehicles (if I wanted to drive around in cars I'd play a driving game) and outfits, and some truly baffling mission design choices (in one main story mission you are required to smuggle in some software to corrupt or infect an enemy device, and this is in a heavily guarded compound -- yet you can freely murder any of the guards without once raising suspicion that security had been compromised and thus failing the mission).  It would be nice if you could sort quests and simply hide the more irritable and utterly immersion-breaking.  \nOtherwise, this is a well-done title. Excellent animations, good cut scenese, smooth transitions between said scenes and FPS, and an entertaining open world environment. This is quite obviously a AAA title worthy of its investment -- at least now, a few years after its release. \n(Note: I played the base game without any DLC at time of the review.)",
+          "texto_procesado": "lucky enough cp first came read suboptimality also particularly interested stumbled upon recently sale regret apparently patch granting gameplay mechanic seen decent job writing good digestible without healthy portion suspension disbelief quite morally ambiguous witcher creative enough surprisingly easy puerility action decent normal soon learned hacking skill became far easy easy indeed far easy murder everyone except boss without detected position absolute safety witcher increase difficulty early standard trash mob encounter become trivially easy without min maxed exploited anything following intuition apparently min maxers community prefer murder everyone via melee apparently even easier chose sadly bos fight poorly designed boss simply giant bullet sponge detract otherwise nicely immersive experience graphic look fantastic expectation regarding world building surpassed granted terribly high sound good general voice acting high quality keeanu reef perhaps least interesting uninspired sounded quite unmotivated open world exception hideous discrepancy urgency main story dying limited time stop time bomb within offer open world developer obviously want explore demand main storyline quest come quickly else juxtaposition fetching mcguffin moron money add immersion gripe include truly questionable taste naming two main pro antagonist called adam smasher johnny silverhand bug glitch infatuation vehicle wanted drive around car driving outfit truly baffling mission design choice main story mission required smuggle software corrupt infect enemy device heavily guarded compound yet freely murder guard without raising suspicion security compromised thus failing mission nice sort quest simply hide irritable utterly immersion breaking otherwise well done title excellent animation good cut scenese smooth transition said scene fps entertaining open world environment quite obviously aaa title worthy investment least year release note base without dlc time review",
+          "votado_positivo": true,
+          "horas_jugadas": 104.8
+        },
+        {
+          "texto_original": "cyberpunk 2077 is a masterpiece of a game. few titles even come close to matching its style, atmosphere, and storytelling. its launch was a trainwreck, but a few years later it clawed its way back and somehow managed to become everything it promised and more, delivering one of the best gaming experiences ever made.\n\nnight city is an achievement. it’s brutal, dazzling, and alive in a way most open worlds can only dream of. every street and alley oozes character. each district has its own soul: arasaka tower looms like a corporate god, the outskirts are starving and forgotten, and the badlands stretch out like freedom itself. with path tracing, the game now borders on photorealism and became the benchmark for video game graphics. it also runs on mac, which is just crazy.\n\nthe story is brutal. it grabs you by the throat and never lets go. every mission bleeds emotion, every character feels painfully human, and phantom liberty somehow takes that and makes it even better. it’s tragic, cinematic, and so immersive you forget you’re sitting in a chair. unreal. no breaks, no cutscenes. seamless storytelling and a soundtrack that somehow makes heartbreak sound beautiful. hearing the haunting chorus in phantom liberty during a particularly emotional scene was an experience i won't forget.\n\nplaying cyberpunk is a mountain of fun. you drive weaponized cars, you shoot people in the face with smart weapons and you dance in an underground maelstrom club. it leans more into action adventure than traditional RPG systems, but it doesn’t matter, it still plays very well and that is emphasized by mod support, as is tradition with CDPR games.\n\ni wish everyone could experience this game at least once in its entirety.",
+          "texto_procesado": "cyberpunk masterpiece title even come close matching style atmosphere storytelling launch trainwreck year later clawed way back somehow managed become everything promised delivering best gaming experience ever made night city achievement brutal dazzling alive way open world dream every street alley ooze character district soul arasaka tower loom corporate god outskirt starving forgotten badlands stretch freedom path tracing border photorealism became benchmark video graphic also run mac crazy story brutal grab throat never let go every mission bleeds emotion every character feel painfully human phantom liberty somehow take make even better tragic cinematic immersive forget sitting chair unreal break cutscenes seamless storytelling soundtrack somehow make heartbreak sound beautiful hearing haunting chorus phantom liberty particularly emotional scene experience forget cyberpunk mountain fun drive weaponized car shoot people face smart weapon dance underground maelstrom club lean action adventure traditional rpg system matter still play well emphasized mod support tradition cdpr game wish everyone experience least entirety",
+          "votado_positivo": true,
+          "horas_jugadas": 230.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 155,
+      "porcentaje": 34.07,
+      "palabras_clave": [
+        {
+          "palabra": "best",
+          "score": 0.05134562640035125
+        },
+        {
+          "palabra": "ever",
+          "score": 0.03827894770240328
+        },
+        {
+          "palabra": "good",
+          "score": 0.0366790665502692
+        },
+        {
+          "palabra": "time",
+          "score": 0.02672705874199965
+        },
+        {
+          "palabra": "panam",
+          "score": 0.024767802418258836
+        },
+        {
+          "palabra": "cyberpunk",
+          "score": 0.023156865121321937
+        },
+        {
+          "palabra": "game",
+          "score": 0.02096843643607678
+        },
+        {
+          "palabra": "best ever",
+          "score": 0.020747025456094706
+        },
+        {
+          "palabra": "made",
+          "score": 0.015208780297460348
+        },
+        {
+          "palabra": "let",
+          "score": 0.015055196560346982
+        },
+        {
+          "palabra": "peak",
+          "score": 0.014802717559138968
+        },
+        {
+          "palabra": "rpg",
+          "score": 0.014386846712014557
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Fear not the Dark, my friend, And let the feast begin.",
+          "texto_procesado": "fear dark friend let feast begin",
+          "votado_positivo": true,
+          "horas_jugadas": 69.5
+        },
+        {
+          "texto_original": "\"Sorry, wish we could go to the moon together\"",
+          "texto_procesado": "sorry wish go moon together",
+          "votado_positivo": true,
+          "horas_jugadas": 64.8
+        },
+        {
+          "texto_original": "Modding it made it run better for me personally",
+          "texto_procesado": "modding made run better personally",
+          "votado_positivo": true,
+          "horas_jugadas": 63.2
+        },
+        {
+          "texto_original": "The Game broke me in everysingle way possible. Very good",
+          "texto_procesado": "broke everysingle way possible good",
+          "votado_positivo": true,
+          "horas_jugadas": 97.7
+        },
+        {
+          "texto_original": "pretty much one of the best games i ever played.",
+          "texto_procesado": "pretty much best game ever",
+          "votado_positivo": true,
+          "horas_jugadas": 69.9
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 72,
+      "porcentaje": 15.82,
+      "palabras_clave": [
+        {
+          "palabra": "story",
+          "score": 0.10992783362594942
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.06513013496542981
+        },
+        {
+          "palabra": "great",
+          "score": 0.06353450507322428
+        },
+        {
+          "palabra": "world",
+          "score": 0.05904127196988804
+        },
+        {
+          "palabra": "good",
+          "score": 0.05443906301115425
+        },
+        {
+          "palabra": "beautiful",
+          "score": 0.05364491508868916
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.04989547347372346
+        },
+        {
+          "palabra": "good story",
+          "score": 0.044342972408612236
+        },
+        {
+          "palabra": "graphic",
+          "score": 0.04169603609669757
+        },
+        {
+          "palabra": "great story",
+          "score": 0.035049402060676776
+        },
+        {
+          "palabra": "best",
+          "score": 0.03477969400988204
+        },
+        {
+          "palabra": "character",
+          "score": 0.033894404300756215
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "great story good character and Jackie",
+          "texto_procesado": "great story good character jackie",
+          "votado_positivo": true,
+          "horas_jugadas": 138.3
+        },
+        {
+          "texto_original": "Awesome world to explore and so many unexpected plot twists.",
+          "texto_procesado": "awesome world explore many unexpected plot twist",
+          "votado_positivo": true,
+          "horas_jugadas": 144.1
+        },
+        {
+          "texto_original": "amazing story, every character has depth and rich personality - i was genuinely invested. completely merged into the V",
+          "texto_procesado": "amazing story every character depth rich personality genuinely invested completely merged",
+          "votado_positivo": true,
+          "horas_jugadas": 113.4
+        },
+        {
+          "texto_original": "Great game! Good story/dialogue.  What do you expect from the creators of the Witcher 3?",
+          "texto_procesado": "great good story dialogue expect creator witcher",
+          "votado_positivo": true,
+          "horas_jugadas": 236.4
+        },
+        {
+          "texto_original": "Happy Endings? Here, for players like us? Wrong game, wrong characters.",
+          "texto_procesado": "happy ending player wrong wrong character",
+          "votado_positivo": true,
+          "horas_jugadas": 191.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 52,
+      "porcentaje": 11.43,
+      "palabras_clave": [
+        {
+          "palabra": "bug",
+          "score": 0.07748723454107574
+        },
+        {
+          "palabra": "worth",
+          "score": 0.0579164343954976
+        },
+        {
+          "palabra": "buy",
+          "score": 0.04222442449992915
+        },
+        {
+          "palabra": "time",
+          "score": 0.03495405250319873
+        },
+        {
+          "palabra": "still",
+          "score": 0.03436002831950912
+        },
+        {
+          "palabra": "story",
+          "score": 0.027973380836211422
+        },
+        {
+          "palabra": "money",
+          "score": 0.027501731158899083
+        },
+        {
+          "palabra": "experience",
+          "score": 0.02648480498169258
+        },
+        {
+          "palabra": "glitch",
+          "score": 0.0264244847218869
+        },
+        {
+          "palabra": "good",
+          "score": 0.02508657222392402
+        },
+        {
+          "palabra": "fun",
+          "score": 0.02473546395728813
+        },
+        {
+          "palabra": "fps",
+          "score": 0.02337083220555507
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Shitty lags, you constantly lose fps. Also the fact there's no third person option ruins the game experience and the driving in this game is freakin wonky.",
+          "texto_procesado": "shitty lag constantly lose fps also fact third person option ruin experience driving freakin wonky",
+          "votado_positivo": false,
+          "horas_jugadas": 15.8
+        },
+        {
+          "texto_original": "It is a good game, but the technical issues have made it unplayable\r\npixels making the screen look like a chess board\r\njumping 10 meters when exiting bikes\r\ncannot load directly the last save - game crashes\r\nFPS giving it's last breath during cutscenes- game life support  beeping\r\nI use Linux and Stalker 2 , Stalker 2  out of all new releases runs much better than this mess",
+          "texto_procesado": "good technical issue made unplayable pixel making screen look chess board jumping meter exiting bike load directly last save crash fps giving last breath cutscenes life support beeping use linux stalker stalker new release run much better mess",
+          "votado_positivo": false,
+          "horas_jugadas": 25.9
+        },
+        {
+          "texto_original": "They fixed up most of the bugs nicely so if you liked the concept before but was scared to buy it becausse of the bugs then buy it now.",
+          "texto_procesado": "fixed bug nicely liked concept scared buy becausse bug buy",
+          "votado_positivo": true,
+          "horas_jugadas": 48.5
+        },
+        {
+          "texto_original": "omg this game is bad. When the game last update it f up the the so hard not kidding and i try to talk to devs about this and got banned on the communities. I quess they dont like to report bugs and clitches bruh man my game crashes so many times and the logs says send it to devs but the devs dont a shit to this \n\n1 ai sucks gets stuck and keeps f honking all the time and sometime they just standing still \n2 the lagg i have 4090 ti and very powerfull cpu and its lagging so hard and crashing my pc all the time cant even play in 2 hours without crashing and worst of all i have lowest settings and still laggs \n3 bad controls nothing to say about this\n4 dont listen to positive comments its always bots they say this game is good its not.\nYes i have played 400hr on this but it was before the 2.31 update so stay safe and don trust polish people and the red\n5 there is a bug that u cant call ur car sometimes and need to reload ur save very sad and i think the devs is not gonna fix bugs and hotfixes so no more update untill cyperpunk 2 then maybe there is gonna be a update hoping.\n\nto devs plz just fix those bugs and game breaking.",
+          "texto_procesado": "omg bad last update hard kidding try talk devs banned community quess dont report bug clitches bruh man crash many time log say send devs devs dont shit ai suck get stuck keep honking time sometime standing still lagg ti powerfull cpu lagging hard crashing pc time cant even hour without crashing worst lowest setting still laggs bad control nothing say dont listen positive comment always bot say good yes hr update stay safe trust polish people red bug cant call ur car sometimes need reload ur save sad think devs gon na fix bug hotfixes update untill cyperpunk maybe gon na update hoping devs plz fix bug breaking",
+          "votado_positivo": false,
+          "horas_jugadas": 419.4
+        },
+        {
+          "texto_original": "10/10 this game made me more broken emotionally than the game was at launch.",
+          "texto_procesado": "made broken emotionally launch",
+          "votado_positivo": true,
+          "horas_jugadas": 124.3
+        }
+      ]
+    }
+  ],
+  "labels": [
+    4,
+    4,
+    0,
+    1,
+    0,
+    2,
+    2,
+    3,
+    4,
+    3,
+    4,
+    0,
+    2,
+    3,
+    3,
+    3,
+    2,
+    3,
+    0,
+    2,
+    3,
+    2,
+    2,
+    1,
+    4,
+    1,
+    2,
+    4,
+    4,
+    1,
+    1,
+    4,
+    4,
+    4,
+    2,
+    2,
+    4,
+    3,
+    3,
+    2,
+    3,
+    3,
+    0,
+    4,
+    1,
+    3,
+    3,
+    2,
+    5,
+    1,
+    2,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    0,
+    0,
+    3,
+    3,
+    5,
+    2,
+    1,
+    3,
+    1,
+    1,
+    3,
+    3,
+    3,
+    4,
+    4,
+    2,
+    2,
+    1,
+    2,
+    3,
+    4,
+    2,
+    3,
+    5,
+    4,
+    1,
+    3,
+    4,
+    3,
+    4,
+    2,
+    3,
+    5,
+    4,
+    4,
+    2,
+    3,
+    2,
+    3,
+    4,
+    2,
+    5,
+    1,
+    5,
+    2,
+    3,
+    4,
+    3,
+    3,
+    4,
+    1,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    2,
+    5,
+    0,
+    0,
+    3,
+    3,
+    3,
+    2,
+    4,
+    3,
+    2,
+    3,
+    0,
+    2,
+    5,
+    3,
+    4,
+    2,
+    3,
+    3,
+    2,
+    2,
+    0,
+    4,
+    0,
+    0,
+    1,
+    4,
+    1,
+    0,
+    3,
+    3,
+    4,
+    3,
+    5,
+    2,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    2,
+    4,
+    2,
+    5,
+    0,
+    5,
+    3,
+    4,
+    5,
+    5,
+    0,
+    1,
+    5,
+    5,
+    3,
+    0,
+    4,
+    3,
+    4,
+    3,
+    2,
+    4,
+    1,
+    2,
+    5,
+    4,
+    3,
+    5,
+    2,
+    3,
+    4,
+    0,
+    3,
+    3,
+    2,
+    0,
+    1,
+    0,
+    3,
+    4,
+    4,
+    3,
+    0,
+    2,
+    3,
+    1,
+    2,
+    3,
+    1,
+    0,
+    2,
+    1,
+    3,
+    3,
+    0,
+    5,
+    4,
+    2,
+    5,
+    2,
+    3,
+    1,
+    1,
+    3,
+    3,
+    3,
+    2,
+    1,
+    3,
+    3,
+    3,
+    1,
+    3,
+    3,
+    0,
+    5,
+    4,
+    3,
+    3,
+    2,
+    5,
+    5,
+    1,
+    3,
+    4,
+    5,
+    3,
+    2,
+    5,
+    2,
+    4,
+    4,
+    2,
+    5,
+    3,
+    3,
+    5,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    0,
+    2,
+    2,
+    5,
+    1,
+    0,
+    5,
+    2,
+    2,
+    3,
+    3,
+    0,
+    3,
+    3,
+    0,
+    3,
+    3,
+    2,
+    4,
+    0,
+    4,
+    3,
+    4,
+    4,
+    4,
+    2,
+    3,
+    3,
+    3,
+    3,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    3,
+    5,
+    3,
+    3,
+    5,
+    3,
+    5,
+    1,
+    1,
+    3,
+    3,
+    5,
+    2,
+    3,
+    3,
+    0,
+    1,
+    2,
+    0,
+    0,
+    3,
+    2,
+    5,
+    3,
+    3,
+    0,
+    0,
+    5,
+    4,
+    3,
+    1,
+    2,
+    2,
+    1,
+    3,
+    3,
+    2,
+    2,
+    5,
+    3,
+    4,
+    3,
+    5,
+    1,
+    3,
+    2,
+    2,
+    1,
+    2,
+    3,
+    3,
+    4,
+    3,
+    3,
+    5,
+    0,
+    3,
+    4,
+    4,
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    1,
+    3,
+    5,
+    3,
+    2,
+    2,
+    3,
+    0,
+    2,
+    2,
+    4,
+    5,
+    3,
+    1,
+    2,
+    5,
+    4,
+    3,
+    3,
+    2,
+    3,
+    3,
+    5,
+    1,
+    4,
+    5,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    4,
+    0,
+    3,
+    2,
+    3,
+    3,
+    5,
+    5,
+    3,
+    2,
+    4,
+    3,
+    2,
+    3,
+    4,
+    2,
+    0,
+    0,
+    3,
+    2,
+    2,
+    4,
+    3,
+    0,
+    3,
+    2,
+    1,
+    3,
+    3,
+    3,
+    0,
+    5,
+    5,
+    2,
+    3,
+    4,
+    0,
+    3,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3
+  ]
+}

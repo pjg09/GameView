@@ -1,0 +1,631 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 70,
+      "porcentaje": 19.23,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.16034845789102037
+        },
+        {
+          "palabra": "love",
+          "score": 0.09847672273490207
+        },
+        {
+          "palabra": "great",
+          "score": 0.09059701784036818
+        },
+        {
+          "palabra": "mod",
+          "score": 0.06452648763910372
+        },
+        {
+          "palabra": "friend",
+          "score": 0.04926336481260077
+        },
+        {
+          "palabra": "good",
+          "score": 0.028165837395708514
+        },
+        {
+          "palabra": "zombie",
+          "score": 0.02775080206571379
+        },
+        {
+          "palabra": "workshop",
+          "score": 0.027196207480539192
+        },
+        {
+          "palabra": "classic",
+          "score": 0.026253302456853603
+        },
+        {
+          "palabra": "lot",
+          "score": 0.025827258548353972
+        },
+        {
+          "palabra": "still",
+          "score": 0.024459112104286616
+        },
+        {
+          "palabra": "fun mod",
+          "score": 0.02377843172555246
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "been playing it since it first came out. love this game forever",
+          "texto_procesado": "since first came love forever",
+          "votado_positivo": true,
+          "horas_jugadas": 27.9
+        },
+        {
+          "texto_original": "Really fun game, recommend with mods and friends",
+          "texto_procesado": "fun recommend mod friend",
+          "votado_positivo": true,
+          "horas_jugadas": 25.9
+        },
+        {
+          "texto_original": "this game is very fun even when its on single mode",
+          "texto_procesado": "fun even single mode",
+          "votado_positivo": true,
+          "horas_jugadas": 26.1
+        },
+        {
+          "texto_original": "It's as fun as everyone says it is.",
+          "texto_procesado": "fun everyone say",
+          "votado_positivo": true,
+          "horas_jugadas": 37.4
+        },
+        {
+          "texto_original": "this game is reeeeeeeeealy fun with mods so get it",
+          "texto_procesado": "reeeeeeeeealy fun mod",
+          "votado_positivo": true,
+          "horas_jugadas": 12.5
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 157,
+      "porcentaje": 43.13,
+      "palabras_clave": [
+        {
+          "palabra": "zombie",
+          "score": 0.06607573131932071
+        },
+        {
+          "palabra": "best",
+          "score": 0.042035358186090874
+        },
+        {
+          "palabra": "dead",
+          "score": 0.03891168067148542
+        },
+        {
+          "palabra": "left",
+          "score": 0.03747581559712097
+        },
+        {
+          "palabra": "good",
+          "score": 0.03661512971218031
+        },
+        {
+          "palabra": "left dead",
+          "score": 0.030610388206148226
+        },
+        {
+          "palabra": "mod",
+          "score": 0.030301911368492824
+        },
+        {
+          "palabra": "ever",
+          "score": 0.026878211731528087
+        },
+        {
+          "palabra": "el",
+          "score": 0.023651033257269
+        },
+        {
+          "palabra": "best zombie",
+          "score": 0.023275773570183244
+        },
+        {
+          "palabra": "de",
+          "score": 0.020470441436160485
+        },
+        {
+          "palabra": "cool",
+          "score": 0.019312436459918904
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "ill be a one man cheeseburger apocalypse",
+          "texto_procesado": "ill man cheeseburger apocalypse",
+          "votado_positivo": true,
+          "horas_jugadas": 31.4
+        },
+        {
+          "texto_original": "Blowing Zombie Brains Really Good Game",
+          "texto_procesado": "blowing zombie brain good",
+          "votado_positivo": true,
+          "horas_jugadas": 30.0
+        },
+        {
+          "texto_original": "Good way to turn off the brain\r\n",
+          "texto_procesado": "good way turn brain",
+          "votado_positivo": true,
+          "horas_jugadas": 54.6
+        },
+        {
+          "texto_original": "i play\r\nDONKEY KONG CAOCH",
+          "texto_procesado": "donkey kong caoch",
+          "votado_positivo": true,
+          "horas_jugadas": 32.4
+        },
+        {
+          "texto_original": "Classic all the way around.",
+          "texto_procesado": "classic way around",
+          "votado_positivo": true,
+          "horas_jugadas": 30.3
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 137,
+      "porcentaje": 37.64,
+      "palabras_clave": [
+        {
+          "palabra": "zombie",
+          "score": 0.04812180920698789
+        },
+        {
+          "palabra": "good",
+          "score": 0.043445806434138576
+        },
+        {
+          "palabra": "friend",
+          "score": 0.039454055802501796
+        },
+        {
+          "palabra": "fun",
+          "score": 0.037409142286372765
+        },
+        {
+          "palabra": "still",
+          "score": 0.034256572238336225
+        },
+        {
+          "palabra": "best",
+          "score": 0.031921075764963155
+        },
+        {
+          "palabra": "time",
+          "score": 0.028733704038180232
+        },
+        {
+          "palabra": "year",
+          "score": 0.025321729925434286
+        },
+        {
+          "palabra": "hour",
+          "score": 0.024240620973327607
+        },
+        {
+          "palabra": "game",
+          "score": 0.024156383086206438
+        },
+        {
+          "palabra": "mod",
+          "score": 0.02414197178356647
+        },
+        {
+          "palabra": "even",
+          "score": 0.02314888251795707
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "In this thrilling sequel to the greatest horde shooter game of the early 2000's, four survivors of the zombie apocalypse attempt to push through the southern states of America without any of them being - you guessed it - Left 4 Dead.\n\nWith a hefty arsenal of firearms, a variety of close quarters weaponry and numerous life saving items, you  trudge through 3 - 5 winding maps per campaign with thousands of zombies, and more than a few mutated threats in your way. Said mutants are Special Infected, which have their own strategies for separating survivors from the group, pinning them to prevent them from acting, or sending them running away from safety.\n\nYou can play alone, or with friends as you push through the hordes and horrors as any of 4 quirky and comical characters. You can even play as some of the special infected in Versus mode, pitting players in 4v4 matches where you race to see who can make it further on each map, while your opponents do their best to end your run.\n\nLeft 4 Dead 2 expands on its progenitor with a variety of features. As well as the inclusion of new campaigns, survivors, infected and weapons, there are new game modes. Realism challenges players by enforcing more \"realistic\" rulesets to the game; making items more scarce, accuracy more relevent, and damage more.... immersive. Their is also Scavenge, where the aim is to collect and pour as much gas into a set checkpoint as you can before being overwhelmed.\n\nBut the biggest, and most hilarious draw to Left 4 Dead 2 is its easy access for modders. If you look at the Steam Workshop for Left 4 Dead 2, you will find incredible modpacks that alter the appearance, sound, and animation of almost every aspect of the game. Making for some epic imagery such as Master Chief quoting Duke Nukem whilst slicing through Headcrab Zombies with the Crucible from DOOM! Or making something ridiculous like Dr Doofenshmirtz doing a Muscle Man impression while making finger guns that go \"PAP!\" causing Amongus crewmates to fall over dead.\n\nLeft 4 Dead is fun, challenging, and comes with vast options both built-in and waiting to be added on. So take that fireaxe, grab a medkit and ready yourself, cause once you open that door, every snarling monster is going to come running for you.",
+          "texto_procesado": "thrilling sequel greatest horde shooter early four survivor zombie apocalypse attempt push southern state america without guessed left dead hefty arsenal firearm variety close quarter weaponry numerous life saving item trudge winding map per campaign thousand zombie mutated threat way said mutant special infected strategy separating survivor group pinning prevent acting sending running away safety alone friend push horde horror quirky comical character even special infected versus mode pitting player match race see make map opponent best end run left dead expands progenitor variety feature well inclusion new campaign survivor infected weapon new mode realism challenge player enforcing realistic rulesets making item scarce accuracy relevent damage immersive also scavenge aim collect pour much gas set checkpoint overwhelmed biggest hilarious draw left dead easy access modders look steam workshop left dead find incredible modpacks alter appearance sound animation almost every aspect making epic imagery master chief quoting duke nukem whilst slicing headcrab zombie crucible doom making something ridiculous dr doofenshmirtz muscle man impression making finger gun go pap causing amongus crewmates fall dead left dead fun challenging come vast option built waiting added take fireaxe grab medkit ready cause open door every snarling monster going come running",
+          "votado_positivo": true,
+          "horas_jugadas": 79.6
+        },
+        {
+          "texto_original": "Be me and friends\nday 1\n> (6PM) we bought the game with discount\n> (7:45isPM - 10:30ishPM) decided to stop and do activities\n> (11pm) 1 of us found a way to make the game better by adding stuff like cosmetics, maps, mods, etc\n> the same guy share it to us but we decided to do those tomorrow after class\nday 2\n> the tomorrow come and its now 8pm\n> we launch steam and proceed to add stuff\n> time was still running at this momment without us noticing\n> 11pm and we are still adding stuff. . . i saw time and decided to sleep, eventually the 2 also stop and sleep\nday 3\n> next day come again and same time 8pm we resume adding stuff. . . we decided to play game...\n> game end before reaching 1 hr and we resume adding more stuff... time pass we sleep\nday 4\n> another day come and 1 of us were already adding stuff... us 2 open steam and add more stuff... play few stages then proceed to add more stuff\n> average game time around 1 hour. average adding stuff 3 hrs...\noverall the game is great but we will still add more stuff.",
+          "texto_procesado": "friend day pm bought discount ispm ishpm decided stop activity pm found way make better adding stuff cosmetic map mod etc guy share decided tomorrow class day tomorrow come pm launch steam proceed add stuff time still running momment without noticing pm still adding stuff saw time decided sleep eventually also stop sleep day next day come time pm resume adding stuff decided end reaching hr resume adding stuff time pas sleep day another day come already adding stuff open steam add stuff stage proceed add stuff average time around hour average adding stuff hr overall great still add stuff",
+          "votado_positivo": true,
+          "horas_jugadas": 35.8
+        },
+        {
+          "texto_original": "“Timeless Co-op Chaos.”\r\n\r\nI have played Left 4 Dead 2 for over 100 hours, and even after more than a decade since its release, it continues to be one of the most enjoyable cooperative shooters available. The game’s straightforward design is one of its greatest strengths. There is no grind, no complex progression system, and no steep learning curve. Everyone begins on equal footing, making it one of the easiest games to pick up and enjoy. The controls are simple, the pacing is fast, and the gameplay loop is immediately satisfying.\r\n\r\nPlaying solo is functional but loses much of the excitement that defines the experience. The AI teammates perform adequately but lack the spontaneity and coordination of real players. Left 4 Dead 2 is at its best when played with two to four friends, where every campaign becomes a blend of chaos, teamwork, and laughter. The unpredictability of each encounter keeps the experience engaging and memorable, even after countless runs.\r\n\r\nFrom a technical standpoint, the game runs perfectly on modern hardware. It is lightweight, stable, and easily accessible to almost any system today. The graphics are undeniably dated, but the game compensates with strong atmosphere, excellent sound design, and fluid gameplay. Its charm lies in how well everything works together despite its age.\r\n\r\nThe multiplayer servers remain very active, with thriving communities and frequent matches available at all hours. Valve shows no indication of shutting down support, and the game’s dedicated player base ensures that it will remain alive for years to come. Given how often Left 4 Dead 2 goes on sale, it is absolutely worth purchasing at a discount. The value you get from even a few sessions with friends far exceeds the price.\r\n\r\nThat said, there are some drawbacks. The gameplay can become repetitive over time, and the lack of meaningful single-player content limits long-term engagement for solo players. Certain mechanics can feel dated, and the visuals, while charming, are clearly from a different era. However, none of these issues detract significantly from the overall experience.\r\n\r\nFor its price, accessibility, and timeless cooperative gameplay, Left 4 Dead 2 remains one of the best multiplayer shooters ever made. It is easy to learn, endlessly replayable with friends, and continues to deliver genuine fun well over a decade later.\r\n\r\n8.5/10 – A timeless cooperative classic that still defines what great teamwork feels like.",
+          "texto_procesado": "timeless co op chaos left dead hour even decade since release continues enjoyable cooperative shooter available straightforward design greatest strength grind complex progression system steep learning curve everyone begin equal footing making easiest game pick enjoy control simple pacing fast gameplay loop immediately satisfying solo functional loses much excitement defines experience ai teammate perform adequately lack spontaneity coordination real player left dead best two four friend every campaign becomes blend chaos teamwork laughter unpredictability encounter keep experience engaging memorable even countless run technical standpoint run perfectly modern hardware lightweight stable easily accessible almost system today graphic undeniably dated compensates strong atmosphere excellent sound design fluid gameplay charm lie well everything work together despite age multiplayer server remain active thriving community frequent match available hour valve show indication shutting support dedicated base ensures remain alive year come given often left dead go sale absolutely worth purchasing discount value even session friend far exceeds price said drawback gameplay become repetitive time lack meaningful single content limit long term engagement solo player certain mechanic feel dated visuals charming clearly different era however none issue detract significantly overall experience price accessibility timeless cooperative gameplay left dead remains best multiplayer shooter ever made easy learn endlessly replayable friend continues deliver genuine fun well decade later timeless cooperative classic still defines great teamwork feel",
+          "votado_positivo": true,
+          "horas_jugadas": 108.0
+        },
+        {
+          "texto_original": "I am a 45 yo father, probably one of the oldest people playing this game. I am a single father to my Son, who is 14 now. My son got this game for Christmas in 2023 from his uncle, so we installed it on his computer and he started playing. By the end of the week he had 24 hours on this game. This was horrible for me, as it was already hard for me to find ways to spend time with my son, as he is always out with his friends or just watching YouTube. So i decided to make a Steam account and get this game to see if I could maybe play alongside him. I loaded into the game, picked my character and world and started playing but I was stuck on what you where supposed to do. I asked my Son for help and he hosted a game for me to join. I loved it as it was the best time I had spent with my Son since my wife had died. This game has ever since brought me and my son closer again and now we actually spend time together outside the house together as well. This game reminded me that there's fun to be had in everything, and it has brought both me and my Son many happy memories.",
+          "texto_procesado": "yo father probably oldest people single father son son christmas uncle installed computer started end week hour horrible already hard find way spend time son always friend watching youtube decided make steam account see maybe alongside loaded picked character world started stuck supposed asked son help hosted join loved best time spent son since wife died ever since brought son closer actually spend time together outside house together well reminded fun everything brought son many happy memory",
+          "votado_positivo": true,
+          "horas_jugadas": 54.8
+        },
+        {
+          "texto_original": "🧟‍♂️💥🎮🔥💯\nAn Undead Masterpiece That Never Gets Old\nLeft 4 Dead 2 is hands-down one of the most exhilarating co-op experiences ever crafted. Even years after its release, it remains a benchmark for team-based zombie survival. The gameplay is fast-paced, chaotic, and endlessly replayable thanks to the dynamic AI Director that keeps every run fresh and unpredictable.\nThe variety of campaigns, weapons, and infected types ensures that no two sessions feel the same. Whether you're mowing down hordes with a chainsaw or desperately defending a safe room, the tension and thrill are unmatched. And the modding community? Absolutely legendary—there’s a treasure trove of custom maps, skins, and game modes that breathe new life into the game constantly.\nIf you love teamwork, adrenaline, and a good dose of zombie-slaying mayhem, Left 4 Dead 2 is a must-have. It’s not just a game—it’s a genre-defining classic that still delivers pure fun.",
+          "texto_procesado": "undead masterpiece never get old left dead hand exhilarating co op experience ever crafted even year release remains benchmark team based zombie survival gameplay fast paced chaotic endlessly replayable thanks dynamic ai director keep every run fresh unpredictable variety campaign weapon infected type ensures two session feel whether mowing horde chainsaw desperately defending safe room tension thrill unmatched modding community absolutely legendary treasure trove custom map skin mode breathe new life constantly love teamwork adrenaline good dose zombie slaying mayhem left dead must genre defining classic still delivers pure fun",
+          "votado_positivo": true,
+          "horas_jugadas": 29.4
+        }
+      ]
+    }
+  ],
+  "labels": [
+    0,
+    1,
+    0,
+    2,
+    1,
+    0,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    0,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    0,
+    2,
+    2,
+    2,
+    2,
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    0,
+    2,
+    2,
+    1,
+    1,
+    2,
+    0,
+    2,
+    2,
+    2,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    0,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    0,
+    1,
+    2,
+    1,
+    0,
+    1,
+    1,
+    2,
+    1,
+    2,
+    0,
+    2,
+    2,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    2,
+    2,
+    2,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    2,
+    1,
+    1,
+    0,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    1,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    1,
+    0,
+    1,
+    2,
+    2,
+    0,
+    2,
+    2,
+    1,
+    0,
+    1,
+    2,
+    2,
+    0,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    0,
+    2,
+    0,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    0,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    2,
+    2,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    2,
+    1,
+    2,
+    2,
+    0,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    0,
+    0,
+    2,
+    0,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    0,
+    1,
+    1,
+    0,
+    2,
+    1,
+    1,
+    1,
+    0,
+    2,
+    1,
+    0,
+    2,
+    1,
+    2,
+    0,
+    0,
+    2,
+    2,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    0,
+    2,
+    1,
+    2,
+    1,
+    2,
+    0,
+    1,
+    1,
+    0,
+    2,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1,
+    0,
+    2
+  ]
+}

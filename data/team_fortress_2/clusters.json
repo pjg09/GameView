@@ -1,0 +1,857 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 63,
+      "porcentaje": 19.15,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.08145612756542224
+        },
+        {
+          "palabra": "spy",
+          "score": 0.04023389991161909
+        },
+        {
+          "palabra": "dead",
+          "score": 0.030669629235197237
+        },
+        {
+          "palabra": "think",
+          "score": 0.030015079534986597
+        },
+        {
+          "palabra": "good good",
+          "score": 0.027529232778599592
+        },
+        {
+          "palabra": "ball",
+          "score": 0.027524111406786934
+        },
+        {
+          "palabra": "life",
+          "score": 0.027391169646221673
+        },
+        {
+          "palabra": "yes",
+          "score": 0.025952482626894723
+        },
+        {
+          "palabra": "reason",
+          "score": 0.024038780193906956
+        },
+        {
+          "palabra": "every",
+          "score": 0.023779916587968533
+        },
+        {
+          "palabra": "still",
+          "score": 0.022952262183803872
+        },
+        {
+          "palabra": "player",
+          "score": 0.022661121981683317
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "This game is old enough to vote, and it's still peak",
+          "texto_procesado": "old enough vote still peak",
+          "votado_positivo": true,
+          "horas_jugadas": 47.3
+        },
+        {
+          "texto_original": "Here lies Pootis Spencer, \n\nHe was always here for us",
+          "texto_procesado": "lie pootis spencer always",
+          "votado_positivo": true,
+          "horas_jugadas": 42.8
+        },
+        {
+          "texto_original": "made me blow my balls off with a shotgun 10/10 would recommend \n\n",
+          "texto_procesado": "made blow ball shotgun recommend",
+          "votado_positivo": true,
+          "horas_jugadas": 30.3
+        },
+        {
+          "texto_original": "It's free and will outlive every other game. That is facts.",
+          "texto_procesado": "free outlive every fact",
+          "votado_positivo": true,
+          "horas_jugadas": 41.3
+        },
+        {
+          "texto_original": "cool game from 2007 i think idk when it was released",
+          "texto_procesado": "cool think idk released",
+          "votado_positivo": true,
+          "horas_jugadas": 34.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 53,
+      "porcentaje": 16.11,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.16937581333059154
+        },
+        {
+          "palabra": "love",
+          "score": 0.11199411684134167
+        },
+        {
+          "palabra": "great",
+          "score": 0.08064139898756228
+        },
+        {
+          "palabra": "good",
+          "score": 0.050919502759578614
+        },
+        {
+          "palabra": "still",
+          "score": 0.046400934091975585
+        },
+        {
+          "palabra": "still fun",
+          "score": 0.03817461043959237
+        },
+        {
+          "palabra": "friend",
+          "score": 0.031898139457239974
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.030014987642423885
+        },
+        {
+          "palabra": "fun friend",
+          "score": 0.028961836438439796
+        },
+        {
+          "palabra": "old",
+          "score": 0.02863208241267496
+        },
+        {
+          "palabra": "pretty",
+          "score": 0.02748375578787951
+        },
+        {
+          "palabra": "every",
+          "score": 0.026863588055728332
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Super chill game, fun to play after studying",
+          "texto_procesado": "super chill fun studying",
+          "votado_positivo": true,
+          "horas_jugadas": 54.5
+        },
+        {
+          "texto_original": "Its very fun\r\nvery good comunity\r\nno toxic player\r\nrecomended",
+          "texto_procesado": "fun good comunity toxic recomended",
+          "votado_positivo": true,
+          "horas_jugadas": 38.8
+        },
+        {
+          "texto_original": "SO FUN TO PLAY WITH FRIENDS :DD",
+          "texto_procesado": "fun friend dd",
+          "votado_positivo": true,
+          "horas_jugadas": 44.5
+        },
+        {
+          "texto_original": "Game is f2p but absolute cinema i love playing",
+          "texto_procesado": "absolute cinema love",
+          "votado_positivo": true,
+          "horas_jugadas": 39.7
+        },
+        {
+          "texto_original": "I mean, Its TF2 How can't you love it?",
+          "texto_procesado": "mean tf love",
+          "votado_positivo": true,
+          "horas_jugadas": 37.6
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 27,
+      "porcentaje": 8.21,
+      "palabras_clave": [
+        {
+          "palabra": "community",
+          "score": 0.13235069337861066
+        },
+        {
+          "palabra": "team",
+          "score": 0.12032823819751925
+        },
+        {
+          "palabra": "nice",
+          "score": 0.07127052395213043
+        },
+        {
+          "palabra": "server",
+          "score": 0.05901286146311787
+        },
+        {
+          "palabra": "fortress",
+          "score": 0.058975413984223415
+        },
+        {
+          "palabra": "community great",
+          "score": 0.05570463838977881
+        },
+        {
+          "palabra": "team fortress",
+          "score": 0.048388637295159354
+        },
+        {
+          "palabra": "spy",
+          "score": 0.04474157806222538
+        },
+        {
+          "palabra": "great",
+          "score": 0.043540015445071766
+        },
+        {
+          "palabra": "fun",
+          "score": 0.0427976962458375
+        },
+        {
+          "palabra": "multiplayer",
+          "score": 0.0384071793125227
+        },
+        {
+          "palabra": "masterpiece",
+          "score": 0.03610269424344626
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "flexes my achievements i got by myself and not from any community servers",
+          "texto_procesado": "flex achievement community server",
+          "votado_positivo": true,
+          "horas_jugadas": 11.8
+        },
+        {
+          "texto_original": "im bored of the community now.... i changed after those 7 years on the game",
+          "texto_procesado": "im bored community changed year",
+          "votado_positivo": true,
+          "horas_jugadas": 111.5
+        },
+        {
+          "texto_original": "Nice game and funny community",
+          "texto_procesado": "nice funny community",
+          "votado_positivo": true,
+          "horas_jugadas": 150.4
+        },
+        {
+          "texto_original": "It's Team fortress 2 Babbbbbbbyyyyyyyy!",
+          "texto_procesado": "team fortress babbbbbbbyyyyyyyy",
+          "votado_positivo": true,
+          "horas_jugadas": 1127.5
+        },
+        {
+          "texto_original": "is nice but why did i get kicked from a casual server by playing spy.",
+          "texto_procesado": "nice kicked casual server spy",
+          "votado_positivo": true,
+          "horas_jugadas": 337.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 45,
+      "porcentaje": 13.68,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.07221316978392438
+        },
+        {
+          "palabra": "love",
+          "score": 0.057811483256076004
+        },
+        {
+          "palabra": "people",
+          "score": 0.0404387686705593
+        },
+        {
+          "palabra": "time",
+          "score": 0.03815024448795927
+        },
+        {
+          "palabra": "tf",
+          "score": 0.03679829772512414
+        },
+        {
+          "palabra": "much",
+          "score": 0.03521355804837391
+        },
+        {
+          "palabra": "life",
+          "score": 0.033290567944884004
+        },
+        {
+          "palabra": "still",
+          "score": 0.031886450119261715
+        },
+        {
+          "palabra": "back",
+          "score": 0.03143317986935968
+        },
+        {
+          "palabra": "good",
+          "score": 0.03139772935997035
+        },
+        {
+          "palabra": "year",
+          "score": 0.028606007559024278
+        },
+        {
+          "palabra": "make",
+          "score": 0.026943084769518448
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "my name is bi and i loveeeeee this game soooooooooo much its my favorite ever!!!!!!!!!!!!!!!!!!!!! i love the spy and i like the sniper because he throw pee and i also loveeee the pyro because hes so FIREEEEEEE",
+          "texto_procesado": "name bi loveeeeee soooooooooo much favorite ever love spy sniper throw pee also loveeee pyro he fireeeeeee",
+          "votado_positivo": true,
+          "horas_jugadas": 660.2
+        },
+        {
+          "texto_original": "i present \r\na tf2 review haiku \r\n(peep that 3 word rhyme)\r\n\r\nwill never lose fame\r\ni suck but enjoy playing\r\nthat's rare to find now\r\n\r\ni'm really high but i think i cooked \r\ntldr play tf2",
+          "texto_procesado": "present tf review haiku peep word rhyme never lose fame suck enjoy rare find high think cooked tldr tf",
+          "votado_positivo": true,
+          "horas_jugadas": 141.5
+        },
+        {
+          "texto_original": "As if anything I say could praise this game enough. This is my life. This is my teenhood and adulthood. I made friends, I had buckets of fun, I've loved, laughed, cried. This game is the whole package",
+          "texto_procesado": "anything say praise enough life teenhood adulthood made friend bucket fun loved laughed cried whole package",
+          "votado_positivo": true,
+          "horas_jugadas": 792.7
+        },
+        {
+          "texto_original": "the only game which could make a \r\nfat russian\r\na sneaky frenchman\r\na mentally impaired pyromaniac\r\nan australian man who loves piss\r\na doctor who loves men\r\na patriot\r\na crack addicted man baby\r\na drunken black guy\r\nand a texan who likes the play the guitar\r\nall get along and kill eachother for the enjoyment of 2 brothers who hate eachother\r\n\r\ntruly a masterpiece",
+          "texto_procesado": "make fat russian sneaky frenchman mentally impaired pyromaniac australian man love piss doctor love men patriot crack addicted man baby drunken black guy texan like guitar along kill eachother enjoyment brother hate eachother truly masterpiece",
+          "votado_positivo": true,
+          "horas_jugadas": 211.4
+        },
+        {
+          "texto_original": "A fun game set back by the fact that you can't have sex with the mercs in the vanilla version. Also Engineer is the best class",
+          "texto_procesado": "fun set back fact sex mercs vanilla version also engineer best class",
+          "votado_positivo": true,
+          "horas_jugadas": 210.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 80,
+      "porcentaje": 24.32,
+      "palabras_clave": [
+        {
+          "palabra": "hour",
+          "score": 0.050625040663518646
+        },
+        {
+          "palabra": "update",
+          "score": 0.04860665590158735
+        },
+        {
+          "palabra": "fun",
+          "score": 0.037331756426371834
+        },
+        {
+          "palabra": "tf",
+          "score": 0.03513264515173867
+        },
+        {
+          "palabra": "even",
+          "score": 0.03213430153289094
+        },
+        {
+          "palabra": "year",
+          "score": 0.02915430801704298
+        },
+        {
+          "palabra": "still",
+          "score": 0.02829460560324854
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.02772963555890425
+        },
+        {
+          "palabra": "ever",
+          "score": 0.026290702478093654
+        },
+        {
+          "palabra": "time",
+          "score": 0.025596120192956238
+        },
+        {
+          "palabra": "match",
+          "score": 0.02489768622678904
+        },
+        {
+          "palabra": "best",
+          "score": 0.024883759470155083
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Just dont play ts after like 100 hour's of playing this abomination it made me crazy, of course i get mad after getting killed and then getting killed again by some sweat that has 1 billion hours into spy,if you dont want to go crazy,just dont touch this game",
+          "texto_procesado": "dont hour abomination made crazy course mad getting killed getting killed sweat billion hour spy dont want go crazy dont touch",
+          "votado_positivo": false,
+          "horas_jugadas": 132.9
+        },
+        {
+          "texto_original": "I loved TF2 for a very long time, even when overwatch was at its most popular state. It's really hard to recommend this game in its current, clunky and broken state. A game that relies heavily on community, and fails to create any content itself. This game has become predatory to both itself and the fan base. \nI can't believe as I'm typing this, overwatch nears its tenth year anniversary. Back when TF2 was ten years old, I remember playing and not enjoying myself too much. I will say overwatch has redeemed itself quite a bit when compared to TF2, my only hopes is that one day they'll realize this game never needed to be a competitive esports competition, and that the community was doing just fine with open PUGs. I hope that overwatch can set an example to tf2, that even if you make some game-ending mistakes, you can still come back from those with actual care.",
+          "texto_procesado": "loved tf long time even overwatch popular state hard recommend current clunky broken state relies heavily community fails create content become predatory fan base believe typing overwatch nears tenth year anniversary back tf ten year old remember enjoying much say overwatch redeemed quite bit compared tf hope day realize never needed competitive esports competition community fine open pug hope overwatch set example tf even make ending mistake still come back actual care",
+          "votado_positivo": false,
+          "horas_jugadas": 841.5
+        },
+        {
+          "texto_original": "I wouldn't recommend playing in it's current state or after an update, especially with how hard it is to play for the first time (learning the classes/weapons, how gamemodes work, how updates work) but if it does eventually get better, or you're willing to die 500 times before a kill, definitely play it, it is a brilliant game.",
+          "texto_procesado": "recommend current state update especially hard first time learning class weapon gamemodes work update work eventually better willing die time kill definitely brilliant",
+          "votado_positivo": true,
+          "horas_jugadas": 77.3
+        },
+        {
+          "texto_original": "Capped at 90 FOV.\nGuns suck. Everything is weak, the game is full of cheaters, and there's no way to change aiming to be hold vs toggle. Imagine an FPS game where you can't choose between TOGGLE aim and HOLD for aiming. That's TF2. All you can change is whether the scoped aim returns to scope after firing or not. What a joke.\n\nIs Valve even trying?\nThis is garbage. Everyone who enjoys this is a certified shit eating moron. This isn't dated, just bad. Some modern games have similar idiotic limitations and issues but that isn't an excuse. This game apparently will never be given the QOL and features it needs to be playable.",
+          "texto_procesado": "capped fov gun suck everything weak full cheater way change aiming hold toggle imagine fps choose toggle aim hold aiming tf change whether scoped aim return scope firing joke valve even trying garbage everyone enjoys certified shit eating moron dated bad modern game similar idiotic limitation issue excuse apparently never given qol feature need playable",
+          "votado_positivo": false,
+          "horas_jugadas": 2.3
+        },
+        {
+          "texto_original": "At this point team fortress 2 is on death's door step.\nThe meet your match update has done massive damage to the game and valve doesn't seem to do anything about it. The new casual system has completely ruined all the fun as it often times fails at doing the very job it's supposed to do, and breaks down even further with the increase of maps.\nThe map and cosmetic creation has also been \"outsourced\" to the community. \"Outsourced\" in quotes because a monopoly has formed with it's leaders being some of the most derranged people on the planet, to the point of actively destroying people's lives even if they do as much as dare think about making something better than this monopoly can. Alot of the stuff that valve adds from the community doesn't even match the game's artstyle. Overall, the game's in a sad state.",
+          "texto_procesado": "point team fortress death door step meet match update done massive damage valve seem anything new casual system completely ruined fun often time fails job supposed break even increase map map cosmetic creation also outsourced community outsourced quote monopoly formed leader derranged people planet point actively destroying people life even much dare think making something better monopoly alot stuff valve add community even match artstyle overall sad state",
+          "votado_positivo": false,
+          "horas_jugadas": 186.6
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 61,
+      "porcentaje": 18.54,
+      "palabras_clave": [
+        {
+          "palabra": "go",
+          "score": 0.05711076596317708
+        },
+        {
+          "palabra": "good",
+          "score": 0.05023033305958713
+        },
+        {
+          "palabra": "best",
+          "score": 0.04209101902675289
+        },
+        {
+          "palabra": "tf",
+          "score": 0.029656101210696686
+        },
+        {
+          "palabra": "dont",
+          "score": 0.027397642436030087
+        },
+        {
+          "palabra": "im",
+          "score": 0.02686879115015659
+        },
+        {
+          "palabra": "time",
+          "score": 0.024872915652464384
+        },
+        {
+          "palabra": "ever",
+          "score": 0.024702753430296355
+        },
+        {
+          "palabra": "gay",
+          "score": 0.022830879262702632
+        },
+        {
+          "palabra": "many",
+          "score": 0.021984036521802447
+        },
+        {
+          "palabra": "pyro",
+          "score": 0.021862145324397973
+        },
+        {
+          "palabra": "shi",
+          "score": 0.021648544840638034
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "many pews , much funz",
+          "texto_procesado": "many pew much funz",
+          "votado_positivo": true,
+          "horas_jugadas": 130.1
+        },
+        {
+          "texto_original": "lowk cracking the engineer",
+          "texto_procesado": "lowk cracking engineer",
+          "votado_positivo": true,
+          "horas_jugadas": 139.4
+        },
+        {
+          "texto_original": "best class based shooter game!",
+          "texto_procesado": "best class based shooter",
+          "votado_positivo": true,
+          "horas_jugadas": 319.4
+        },
+        {
+          "texto_original": "Best Steam Battle Royale Game",
+          "texto_procesado": "best steam battle royale",
+          "votado_positivo": true,
+          "horas_jugadas": 61.8
+        },
+        {
+          "texto_original": "tf2 goes brrrrrrrr",
+          "texto_procesado": "tf go brrrrrrrr",
+          "votado_positivo": true,
+          "horas_jugadas": 199.5
+        }
+      ]
+    }
+  ],
+  "labels": [
+    1,
+    4,
+    0,
+    5,
+    4,
+    1,
+    4,
+    5,
+    0,
+    2,
+    4,
+    5,
+    5,
+    5,
+    4,
+    5,
+    5,
+    0,
+    3,
+    0,
+    2,
+    1,
+    0,
+    5,
+    3,
+    0,
+    4,
+    0,
+    0,
+    4,
+    5,
+    5,
+    4,
+    0,
+    0,
+    0,
+    3,
+    1,
+    3,
+    1,
+    4,
+    1,
+    5,
+    2,
+    3,
+    4,
+    4,
+    0,
+    4,
+    4,
+    1,
+    5,
+    2,
+    0,
+    4,
+    5,
+    0,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    5,
+    2,
+    0,
+    3,
+    3,
+    5,
+    1,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    2,
+    4,
+    5,
+    0,
+    3,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    5,
+    4,
+    1,
+    4,
+    2,
+    0,
+    5,
+    0,
+    3,
+    3,
+    0,
+    3,
+    3,
+    3,
+    4,
+    1,
+    4,
+    0,
+    2,
+    3,
+    0,
+    0,
+    1,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    2,
+    0,
+    4,
+    4,
+    0,
+    4,
+    5,
+    5,
+    1,
+    0,
+    3,
+    5,
+    5,
+    4,
+    1,
+    0,
+    1,
+    1,
+    4,
+    0,
+    4,
+    1,
+    4,
+    3,
+    1,
+    2,
+    3,
+    4,
+    0,
+    4,
+    0,
+    1,
+    2,
+    2,
+    1,
+    0,
+    0,
+    1,
+    1,
+    5,
+    5,
+    4,
+    3,
+    1,
+    2,
+    2,
+    3,
+    3,
+    1,
+    1,
+    0,
+    2,
+    1,
+    4,
+    4,
+    2,
+    5,
+    4,
+    1,
+    5,
+    5,
+    4,
+    3,
+    1,
+    1,
+    5,
+    1,
+    3,
+    4,
+    5,
+    5,
+    0,
+    5,
+    1,
+    4,
+    3,
+    5,
+    2,
+    2,
+    0,
+    4,
+    4,
+    5,
+    5,
+    0,
+    1,
+    3,
+    2,
+    0,
+    0,
+    2,
+    1,
+    3,
+    4,
+    1,
+    2,
+    3,
+    0,
+    4,
+    4,
+    0,
+    5,
+    3,
+    5,
+    0,
+    2,
+    4,
+    1,
+    3,
+    3,
+    5,
+    4,
+    2,
+    4,
+    1,
+    0,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    0,
+    1,
+    0,
+    1,
+    0,
+    4,
+    4,
+    3,
+    5,
+    3,
+    1,
+    5,
+    1,
+    5,
+    0,
+    1,
+    3,
+    5,
+    1,
+    4,
+    3,
+    4,
+    0,
+    4,
+    5,
+    0,
+    1,
+    0,
+    4,
+    5,
+    4,
+    4,
+    0,
+    5,
+    4,
+    3,
+    4,
+    0,
+    5,
+    2,
+    4,
+    0,
+    4,
+    4,
+    5,
+    0,
+    5,
+    4,
+    0,
+    0,
+    1,
+    5,
+    5,
+    4,
+    4,
+    5,
+    2,
+    1,
+    0,
+    5,
+    1,
+    5,
+    4,
+    5,
+    0,
+    4,
+    5,
+    2,
+    5,
+    0,
+    3,
+    3,
+    1,
+    3,
+    4,
+    5,
+    3,
+    3,
+    1,
+    1,
+    1,
+    4,
+    4,
+    0
+  ]
+}

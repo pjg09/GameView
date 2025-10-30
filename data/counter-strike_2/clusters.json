@@ -1,0 +1,778 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 55,
+      "porcentaje": 22.0,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.08802177942413424
+        },
+        {
+          "palabra": "people",
+          "score": 0.03795149889858536
+        },
+        {
+          "palabra": "go",
+          "score": 0.033786610295250666
+        },
+        {
+          "palabra": "cheater",
+          "score": 0.03301267259150982
+        },
+        {
+          "palabra": "sometimes",
+          "score": 0.031505429768257036
+        },
+        {
+          "palabra": "best",
+          "score": 0.031165888084930243
+        },
+        {
+          "palabra": "na",
+          "score": 0.028547675344115283
+        },
+        {
+          "palabra": "full",
+          "score": 0.025660041247023844
+        },
+        {
+          "palabra": "try",
+          "score": 0.02465682024410401
+        },
+        {
+          "palabra": "prime",
+          "score": 0.02409140396363022
+        },
+        {
+          "palabra": "better",
+          "score": 0.0238927839867272
+        },
+        {
+          "palabra": "give",
+          "score": 0.02324003793597486
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Classic, cant go wrong with CS",
+          "texto_procesado": "classic cant go wrong",
+          "votado_positivo": true,
+          "horas_jugadas": 34.7
+        },
+        {
+          "texto_original": "best game i ever senne . enjoyble",
+          "texto_procesado": "best ever senne enjoyble",
+          "votado_positivo": true,
+          "horas_jugadas": 32.4
+        },
+        {
+          "texto_original": "The second best game. Behind CS:GO..",
+          "texto_procesado": "second best behind go",
+          "votado_positivo": true,
+          "horas_jugadas": 72.5
+        },
+        {
+          "texto_original": "perfect but full of cheaters",
+          "texto_procesado": "perfect full cheater",
+          "votado_positivo": true,
+          "horas_jugadas": 44.0
+        },
+        {
+          "texto_original": "me no good \r\n\r\nkilled 3 teammates first match",
+          "texto_procesado": "good killed teammate first match",
+          "votado_positivo": true,
+          "horas_jugadas": 19.8
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 40,
+      "porcentaje": 16.0,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.1652431828565317
+        },
+        {
+          "palabra": "nice",
+          "score": 0.04968568231545697
+        },
+        {
+          "palabra": "jogo",
+          "score": 0.03701634778234823
+        },
+        {
+          "palabra": "bad",
+          "score": 0.03463530266636201
+        },
+        {
+          "palabra": "lot",
+          "score": 0.03340954788546858
+        },
+        {
+          "palabra": "suck",
+          "score": 0.03274443165419343
+        },
+        {
+          "palabra": "russian",
+          "score": 0.0327184821777194
+        },
+        {
+          "palabra": "rage",
+          "score": 0.03167472806493439
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.03026884463219902
+        },
+        {
+          "palabra": "gaming",
+          "score": 0.025
+        },
+        {
+          "palabra": "buy",
+          "score": 0.025
+        },
+        {
+          "palabra": "hate",
+          "score": 0.025
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "very good very nice sucks a bit too\r\n",
+          "texto_procesado": "good nice suck bit",
+          "votado_positivo": true,
+          "horas_jugadas": 368.4
+        },
+        {
+          "texto_original": "good game that makes you rage sometimes",
+          "texto_procesado": "good make rage sometimes",
+          "votado_positivo": true,
+          "horas_jugadas": 487.7
+        },
+        {
+          "texto_original": "I have developed a serious gambling addiction.",
+          "texto_procesado": "developed serious gambling addiction",
+          "votado_positivo": true,
+          "horas_jugadas": 842.6
+        },
+        {
+          "texto_original": "good game to warm up for attacking your family",
+          "texto_procesado": "good warm attacking family",
+          "votado_positivo": true,
+          "horas_jugadas": 1027.4
+        },
+        {
+          "texto_original": "Its bad and its still good but most bad",
+          "texto_procesado": "bad still good bad",
+          "votado_positivo": true,
+          "horas_jugadas": 366.6
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 38,
+      "porcentaje": 15.2,
+      "palabras_clave": [
+        {
+          "palabra": "every",
+          "score": 0.05258994836461168
+        },
+        {
+          "palabra": "counter",
+          "score": 0.052068921659131344
+        },
+        {
+          "palabra": "counter strike",
+          "score": 0.050479415464475104
+        },
+        {
+          "palabra": "better",
+          "score": 0.05019883698474792
+        },
+        {
+          "palabra": "strike",
+          "score": 0.049479424669614
+        },
+        {
+          "palabra": "still",
+          "score": 0.041605813762637445
+        },
+        {
+          "palabra": "que",
+          "score": 0.03891367051359156
+        },
+        {
+          "palabra": "time",
+          "score": 0.03850149451835846
+        },
+        {
+          "palabra": "match",
+          "score": 0.036021800439444286
+        },
+        {
+          "palabra": "make",
+          "score": 0.03595791524688232
+        },
+        {
+          "palabra": "en",
+          "score": 0.03548209130986288
+        },
+        {
+          "palabra": "game",
+          "score": 0.03287865636164568
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Counter-Strike 2 takes the legendary tactical shooter formula and drags it deeper into the shadows. The game feels darker, both visually and emotionally — from the heavier lighting effects to the brutal realism of every encounter. Matches are tense, unforgiving, and often leave you shaken after a close round.\n\nValve’s new Source 2 engine adds unsettling realism: gunfire echoes through corridors, dust fills the air after explosions, and every footstep can mean death. This isn’t a game that glorifies violence; it immerses you in the harsh psychology of tactical combat, where hesitation costs lives and precision defines survival.\n\nWhile it retains the spirit of Counter-Strike: Global Offensive, CS2 feels colder, grimmer, and more mature. It’s less of a game and more of a high-stakes simulation of fear, tension, and strategy — an evolution that both excites and intimidates even veteran players.",
+          "texto_procesado": "counter strike take legendary tactical shooter formula drag deeper shadow feel darker visually emotionally heavier lighting effect brutal realism every encounter match tense unforgiving often leave shaken close round valve new source engine add unsettling realism gunfire echo corridor dust fill air explosion every footstep mean death glorifies violence immerses harsh psychology tactical combat hesitation cost life precision defines survival retains spirit counter strike global offensive feel colder grimmer mature less high stake simulation fear tension strategy evolution excites intimidates even veteran player",
+          "votado_positivo": true,
+          "horas_jugadas": 66.9
+        },
+        {
+          "texto_original": "Counter-Strike 2 is a game that reminds me daily that I’m not as good as I thought I was in 2013. The graphics are prettier, the smoke grenades now have PhD-level physics, and my aim is still allergic to heads.\n\nEvery match starts with me confidently buying an AWP, missing three shots, and then donating it to the nearest teammate via death. The new engine looks so realistic that I can actually feel the disappointment radiating from my team’s voice chat.\n\nCheaters? Still there. Toxic teammates? Absolutely. But somehow, that’s part of the charm. It wouldn’t be Counter-Strike without a 14-year-old telling me to “uninstall” while I try to defuse the bomb with the wrong keybind.\n\nOverall, Counter-Strike 2 is like coming home after years away — except your home now has better lighting, new smoke physics, and everyone still yells at you for not checking corners.\n\n10/10 — would get flashbanged by my own teammate again.",
+          "texto_procesado": "counter strike reminds daily good thought graphic prettier smoke grenade phd level physic aim still allergic head every match start confidently buying awp missing three shot donating nearest teammate via death new engine look realistic actually feel disappointment radiating team voice chat cheater still toxic teammate absolutely somehow part charm counter strike without year old telling uninstall try defuse bomb wrong keybind overall counter strike coming home year away except home better lighting new smoke physic everyone still yell checking corner flashbanged teammate",
+          "votado_positivo": true,
+          "horas_jugadas": 625.8
+        },
+        {
+          "texto_original": "It is with a heavy heart and a profound sense of disappointment that I witness what has become of the CS skin economy. For years, we've watched with growing frustration as the third-party markets, operating in a near-total regulatory vacuum, have spiraled completely out of control. This isn't just a market anymore; it's a grotesque casino and a laundromat for dirty money, masquerading as a part of our beloved game.\n\nThe prices of these virtual items have been inflated to such absurd, astronomical levels that they are now utterly detached from reality. What was once an accessible hobby for passionate players is now a playground for speculators and criminals, pushing the very community that built this game to the sidelines. It's heartbreaking to see a game we love so deeply be exploited and twisted into this monstrous shadow of its former self.\n\nThe most infuriating part is that these digital skins have become the preferred currency for a seedy underworld of gambling and money laundering. Our community's passion is being used to fuel illegal activities, and the authorities and platform owners have, for the most part, stood by and watched it happen. The negligence is staggering.\n\nSo, to any new player drawn in by the legacy of this iconic game, I don't just advise you to avoid this market—I beg you. Stay away. Do not invest your money, your time, or your passion into this broken system. What was meant to be a source of joy and competition has been poisoned by greed and a blatant lack of oversight. It is a tragedy, and you deserve a better gaming experience than this.",
+          "texto_procesado": "heavy heart profound sense disappointment witness become skin economy year watched growing frustration third party market operating near total regulatory vacuum spiraled completely control market anymore grotesque casino laundromat dirty money masquerading part beloved price virtual item inflated absurd astronomical level utterly detached reality accessible hobby passionate player playground speculator criminal pushing community built sideline heartbreaking see love deeply exploited twisted monstrous shadow former self infuriating part digital skin become preferred currency seedy underworld gambling money laundering community passion used fuel illegal activity authority platform owner part stood watched happen negligence staggering new drawn legacy iconic advise avoid market beg stay away invest money time passion broken system meant source joy competition poisoned greed blatant lack oversight tragedy deserve better gaming experience",
+          "votado_positivo": false,
+          "horas_jugadas": 1351.7
+        },
+        {
+          "texto_original": "This game was a huge part of my childhood, I’ve been playing it since 2015, and honestly, the state it’s in today is nothing short of disappointing. Counter-Strike was never about flashy graphics; its magic came from being a classic FPS defined by simplicity, precision, and accessibility. CS:GO embodied that perfectly: it was a game anyone could enjoy, even with a weak computer, and still play competitively while having tons of fun.\n\nCounter-Strike 2 arrived with an exciting promise, better graphics, new mechanics, and improved performance, but only one of those promises was truly delivered: the visuals. The new smoke mechanics feel clunky and inconsistent, and the performance has taken a serious hit. A game I used to run at 500–600 FPS now struggles to reach 200, even on a decent PC. If that’s my experience, I can’t imagine how unplayable it must be for people with lower-end systems.\n\nThen there’s the absurd decision to lock “trustworthy” matchmaking behind a paywall, essentially forcing players to pay to avoid hackers. If that was the plan, at least they could’ve brought back the old CS:GO price. Instead, it feels like Valve took something that was once free, fair, and beloved, and made it worse in every way.\n\nCS2 had the chance to surpass Valorant by staying true to its roots: being lightweight, responsive, and competitive. But now, that edge is gone. The game that once prided itself on performance and skill has become an unoptimized mess plagued by toxicity and cheaters. That’s why I switched, because Counter-Strike 2, for all its potential, feels like a downgrade to what once made the franchise great.",
+          "texto_procesado": "huge part childhood since honestly state today nothing short disappointing counter strike never flashy graphic magic came classic fps defined simplicity precision accessibility go embodied perfectly anyone enjoy even weak computer still competitively ton fun counter strike arrived exciting promise better graphic new mechanic improved performance promise truly delivered visuals new smoke mechanic feel clunky inconsistent performance taken serious hit used run fps struggle reach even decent pc experience imagine unplayable must people lower end system absurd decision lock trustworthy matchmaking behind paywall essentially forcing player pay avoid hacker plan least brought back old go price instead feel valve took something free fair beloved made worse every way chance surpass valorant staying true root lightweight responsive competitive edge gone prided performance skill become unoptimized mess plagued toxicity cheater switched counter strike potential feel downgrade made franchise great",
+          "votado_positivo": false,
+          "horas_jugadas": 740.1
+        },
+        {
+          "texto_original": "Guide to play CS2\r\nStep 1: Open CS2\r\nStep 2: Que Premier\r\nStep 3: Realise You Got 2 Russian players screaming ''Suka blyat, Idi Nahuj\"\r\nStep 4: Open Console and Type ''disconnect\"\r\nStep 5: Once In Lobby, Open Your Console Again and Type \"quit\"\r\n\r\nGood Game, I Recommend!",
+          "texto_procesado": "guide step open step que premier step realise russian player screaming suka blyat idi nahuj step open console type disconnect step lobby open console type quit good recommend",
+          "votado_positivo": true,
+          "horas_jugadas": 718.0
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 29,
+      "porcentaje": 11.6,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.18407739348763355
+        },
+        {
+          "palabra": "love",
+          "score": 0.10371461040327676
+        },
+        {
+          "palabra": "great",
+          "score": 0.09831742277105673
+        },
+        {
+          "palabra": "shit",
+          "score": 0.0628026856813392
+        },
+        {
+          "palabra": "hate",
+          "score": 0.06229193515312276
+        },
+        {
+          "palabra": "lot",
+          "score": 0.04858141706083849
+        },
+        {
+          "palabra": "time",
+          "score": 0.04749157774361454
+        },
+        {
+          "palabra": "russian",
+          "score": 0.04454546905371821
+        },
+        {
+          "palabra": "always",
+          "score": 0.04430242852644935
+        },
+        {
+          "palabra": "awesome",
+          "score": 0.0434429916027704
+        },
+        {
+          "palabra": "hate love",
+          "score": 0.041345306474558835
+        },
+        {
+          "palabra": "teammate",
+          "score": 0.040549108375348225
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "To quote another person:\r\n\"This game is like Roulette; Fun, until it turns Russian.\"",
+          "texto_procesado": "quote another person roulette fun turn russian",
+          "votado_positivo": true,
+          "horas_jugadas": 66.2
+        },
+        {
+          "texto_original": "fun PLAY IT PLEASE you will FEEL the fun that it will be your favorite game",
+          "texto_procesado": "fun please feel fun favorite",
+          "votado_positivo": true,
+          "horas_jugadas": 3.2
+        },
+        {
+          "texto_original": "Fun to play with friends but there is lots of cheaters",
+          "texto_procesado": "fun friend lot cheater",
+          "votado_positivo": true,
+          "horas_jugadas": 164.6
+        },
+        {
+          "texto_original": "you will hate this game and love this game never both at the same time",
+          "texto_procesado": "hate love never time",
+          "votado_positivo": true,
+          "horas_jugadas": 130.6
+        },
+        {
+          "texto_original": "this game is very friendly and its very fun to play ur teamates are always helping you",
+          "texto_procesado": "friendly fun ur teamates always helping",
+          "votado_positivo": true,
+          "horas_jugadas": 23.5
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 47,
+      "porcentaje": 18.8,
+      "palabras_clave": [
+        {
+          "palabra": "money",
+          "score": 0.06872922339136904
+        },
+        {
+          "palabra": "hour",
+          "score": 0.05606745511295001
+        },
+        {
+          "palabra": "best",
+          "score": 0.051926861367286116
+        },
+        {
+          "palabra": "update",
+          "score": 0.04703540878263927
+        },
+        {
+          "palabra": "russian",
+          "score": 0.04378201870030124
+        },
+        {
+          "palabra": "crash",
+          "score": 0.04038658528307774
+        },
+        {
+          "palabra": "good",
+          "score": 0.039961698360130776
+        },
+        {
+          "palabra": "skin",
+          "score": 0.03813472189489975
+        },
+        {
+          "palabra": "fps",
+          "score": 0.0363307750463177
+        },
+        {
+          "palabra": "fix",
+          "score": 0.035845768034106995
+        },
+        {
+          "palabra": "team",
+          "score": 0.03411196689006957
+        },
+        {
+          "palabra": "best fps",
+          "score": 0.03274198966942253
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "THIS GAME FUCKING SUCKS I WANT MY MONEY BAG THE MARKET IS BROKEN FVKK U VOLVO",
+          "texto_procesado": "fucking suck want money bag market broken fvkk volvo",
+          "votado_positivo": false,
+          "horas_jugadas": 1206.7
+        },
+        {
+          "texto_original": "A shit game full of bugs this is trash compared to csgo overall i have about 6k hours on every cs game this is whorser than condition zero \r\nI dont reccomend",
+          "texto_procesado": "shit full bug trash compared csgo overall hour every whorser condition zero dont reccomend",
+          "votado_positivo": false,
+          "horas_jugadas": 139.5
+        },
+        {
+          "texto_original": "Buy knif\r\nMarket crash\r\nKnif no much money\r\nNow poor\r\nVery nice",
+          "texto_procesado": "buy knif market crash knif much money poor nice",
+          "votado_positivo": true,
+          "horas_jugadas": 889.7
+        },
+        {
+          "texto_original": "guud game for getting crash out or calm depents on your enemys and team",
+          "texto_procesado": "guud getting crash calm depents enemy team",
+          "votado_positivo": true,
+          "horas_jugadas": 11.1
+        },
+        {
+          "texto_original": "valve has to fix their anticheat",
+          "texto_procesado": "valve fix anticheat",
+          "votado_positivo": false,
+          "horas_jugadas": 381.3
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 41,
+      "porcentaje": 16.4,
+      "palabras_clave": [
+        {
+          "palabra": "cheater",
+          "score": 0.06418137660548956
+        },
+        {
+          "palabra": "many",
+          "score": 0.044610371755925374
+        },
+        {
+          "palabra": "valve",
+          "score": 0.0406593460068202
+        },
+        {
+          "palabra": "suck",
+          "score": 0.03919243132422088
+        },
+        {
+          "palabra": "dont",
+          "score": 0.03446838515223397
+        },
+        {
+          "palabra": "banned",
+          "score": 0.03339272573772145
+        },
+        {
+          "palabra": "vac",
+          "score": 0.033019203626064066
+        },
+        {
+          "palabra": "terrible",
+          "score": 0.03206012408461226
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.029638428238119782
+        },
+        {
+          "palabra": "shit",
+          "score": 0.02864443329588931
+        },
+        {
+          "palabra": "player",
+          "score": 0.028251065289357773
+        },
+        {
+          "palabra": "bad",
+          "score": 0.02802201232767254
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "shitt gameee shitttt, i hope you choke who destroyed the game",
+          "texto_procesado": "shitt gameee shitttt hope choke destroyed",
+          "votado_positivo": false,
+          "horas_jugadas": 242.9
+        },
+        {
+          "texto_original": "Too many cheaters its crazy",
+          "texto_procesado": "many cheater crazy",
+          "votado_positivo": false,
+          "horas_jugadas": 271.1
+        },
+        {
+          "texto_original": "Every game costs a piece of your soul",
+          "texto_procesado": "every cost piece soul",
+          "votado_positivo": false,
+          "horas_jugadas": 82.0
+        },
+        {
+          "texto_original": "guys dont keys pls!!! its not that deep... trust <3",
+          "texto_procesado": "guy dont key pls deep trust",
+          "votado_positivo": false,
+          "horas_jugadas": 51.9
+        },
+        {
+          "texto_original": "spawn of satan ahh game",
+          "texto_procesado": "spawn satan ahh",
+          "votado_positivo": false,
+          "horas_jugadas": 397.6
+        }
+      ]
+    }
+  ],
+  "labels": [
+    1,
+    0,
+    1,
+    2,
+    5,
+    2,
+    4,
+    5,
+    4,
+    0,
+    1,
+    4,
+    0,
+    0,
+    4,
+    2,
+    0,
+    3,
+    3,
+    0,
+    2,
+    0,
+    0,
+    3,
+    0,
+    1,
+    4,
+    3,
+    2,
+    3,
+    4,
+    4,
+    0,
+    4,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    4,
+    2,
+    3,
+    3,
+    4,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    3,
+    4,
+    4,
+    2,
+    5,
+    3,
+    1,
+    3,
+    5,
+    4,
+    4,
+    5,
+    1,
+    1,
+    0,
+    5,
+    4,
+    0,
+    2,
+    5,
+    2,
+    1,
+    1,
+    0,
+    4,
+    0,
+    1,
+    5,
+    0,
+    2,
+    0,
+    2,
+    1,
+    2,
+    0,
+    4,
+    3,
+    2,
+    1,
+    0,
+    2,
+    4,
+    0,
+    3,
+    2,
+    0,
+    4,
+    3,
+    1,
+    5,
+    4,
+    3,
+    1,
+    2,
+    1,
+    3,
+    4,
+    4,
+    2,
+    2,
+    0,
+    4,
+    0,
+    0,
+    2,
+    4,
+    4,
+    2,
+    3,
+    5,
+    1,
+    4,
+    0,
+    3,
+    4,
+    3,
+    2,
+    1,
+    1,
+    2,
+    1,
+    3,
+    0,
+    1,
+    3,
+    2,
+    0,
+    2,
+    4,
+    4,
+    5,
+    0,
+    4,
+    5,
+    0,
+    0,
+    0,
+    4,
+    1,
+    4,
+    3,
+    3,
+    0,
+    4,
+    4,
+    0,
+    0,
+    0,
+    2,
+    5,
+    4,
+    0,
+    3,
+    0,
+    5,
+    4,
+    1,
+    4,
+    5,
+    1,
+    3,
+    1,
+    1,
+    5,
+    3,
+    5,
+    5,
+    5,
+    5,
+    1,
+    0,
+    3,
+    4,
+    5,
+    2,
+    5,
+    1,
+    5,
+    2,
+    5,
+    0,
+    0,
+    0,
+    3,
+    2,
+    5,
+    2,
+    5,
+    5,
+    5,
+    2,
+    2,
+    0,
+    0,
+    1,
+    5,
+    5,
+    0,
+    4,
+    0,
+    1,
+    2,
+    4,
+    1,
+    3,
+    1,
+    4,
+    0,
+    5,
+    1,
+    0,
+    2,
+    1,
+    4,
+    0,
+    5,
+    0,
+    1,
+    5,
+    5,
+    4,
+    4,
+    0,
+    5,
+    2,
+    4,
+    4,
+    5,
+    3,
+    5,
+    1,
+    4,
+    5,
+    2,
+    5,
+    1,
+    5,
+    5,
+    1
+  ]
+}

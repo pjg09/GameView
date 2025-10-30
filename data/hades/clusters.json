@@ -1,0 +1,970 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "tamano": 57,
+      "porcentaje": 12.9,
+      "palabras_clave": [
+        {
+          "palabra": "fun",
+          "score": 0.10075701158364452
+        },
+        {
+          "palabra": "love",
+          "score": 0.09821778146090673
+        },
+        {
+          "palabra": "great",
+          "score": 0.06943632679295812
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.06316198586873753
+        },
+        {
+          "palabra": "hard",
+          "score": 0.039510411841308185
+        },
+        {
+          "palabra": "addictive",
+          "score": 0.03785997765001964
+        },
+        {
+          "palabra": "replayability",
+          "score": 0.03546345921711537
+        },
+        {
+          "palabra": "recommend",
+          "score": 0.031423220948059334
+        },
+        {
+          "palabra": "steam deck",
+          "score": 0.026475221304071254
+        },
+        {
+          "palabra": "fun hard",
+          "score": 0.02625241529979351
+        },
+        {
+          "palabra": "deck",
+          "score": 0.025905522302271763
+        },
+        {
+          "palabra": "hades",
+          "score": 0.02428312340947713
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "i love try again for many times",
+          "texto_procesado": "love try many time",
+          "votado_positivo": true,
+          "horas_jugadas": 23.4
+        },
+        {
+          "texto_original": "Great game for Steam Deck",
+          "texto_procesado": "great steam deck",
+          "votado_positivo": true,
+          "horas_jugadas": 25.4
+        },
+        {
+          "texto_original": "It's great, stop reading reviews and get it.",
+          "texto_procesado": "great stop reading review",
+          "votado_positivo": true,
+          "horas_jugadas": 55.5
+        },
+        {
+          "texto_original": "Great game, just lay back and keep dying",
+          "texto_procesado": "great lay back keep dying",
+          "votado_positivo": true,
+          "horas_jugadas": 21.8
+        },
+        {
+          "texto_original": "Plays great on the Steam Deck",
+          "texto_procesado": "play great steam deck",
+          "votado_positivo": true,
+          "horas_jugadas": 58.5
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "tamano": 63,
+      "porcentaje": 14.25,
+      "palabras_clave": [
+        {
+          "palabra": "story",
+          "score": 0.055886486219340066
+        },
+        {
+          "palabra": "hades",
+          "score": 0.053399349127866896
+        },
+        {
+          "palabra": "time",
+          "score": 0.04896462597493844
+        },
+        {
+          "palabra": "run",
+          "score": 0.04788910167520629
+        },
+        {
+          "palabra": "even",
+          "score": 0.044320524848714016
+        },
+        {
+          "palabra": "feel",
+          "score": 0.04208438186722466
+        },
+        {
+          "palabra": "every",
+          "score": 0.03768955776331512
+        },
+        {
+          "palabra": "character",
+          "score": 0.03768073435005897
+        },
+        {
+          "palabra": "game",
+          "score": 0.03214414542669661
+        },
+        {
+          "palabra": "make",
+          "score": 0.0317190521407367
+        },
+        {
+          "palabra": "music",
+          "score": 0.030638865324365386
+        },
+        {
+          "palabra": "good",
+          "score": 0.02985423766233143
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "[h3][b]I don’t say this lightly: [i]Hades[/i] is easily one of the best games of all time.[/b] [/h3]\n\n\nEvery few years, a game emerges that is so outrageously good, so groundbreaking, that it redefines the art form itself. History divides into “Before X Game” and “After X Game.” [i]Hades[/i] is unquestionably one of those games. It almost feels like a disservice to give it a mere 10/10—games like this break the scales we use to measure them. That’s why it unironically earns a very rare, symbolic 11/10 from me.\n\nWhat still blows my mind is how the game [i]sees you.[/i] Every obscure thing you do somehow gets acknowledged. A specific example that sticks with me: I used the \"Extreme Measures\" Pact of Punishment, which changes boss fights and makes them harder. Then, the next run, I removed those modifiers and picked different ones. Not only did the game notice that I picked that specific pact of punishment, but it also noticed that I had [i]removed it[/i] in my next run — it wove that change into the narrative through dialogue seamlessly. The boss commented on how they had “better gear last time” but would still defeat me even now. That level of dynamic response happens [i]constantly[/i]. It's genuinely mind-boggling how cohesive the entire narrative is, nothing feels out of place or gamey[i]. [/i]Even after 100+ hours and unlocking all the achievements, I’ve yet to hear a [i]single repeated line of dialogue[/i]. And when you learn there are about [b]22,000 lines in total—8,500 from Zagreus himself—it makes sense.[/b] Which brings me to a fun little fact that I feel morally obliged to mention every time I get the chance: the guy responsible for almost all the music and sound effects in every Supergiant game, [b]Darren Korb [/b](living legend btw), is also the [i]voice actor[/i] for Zagreus. So yes, the main character literally [i]sings[/i] his own story. A single brilliant man is responsible for the majority of the audio in Hades. Fun fact for next time you play.\n\nI don’t say this lightly either, but [i]Hades[/i] might be one of the best [i]designed[/i] games ever made. Its gameplay and system design are out of this world. I’d bet the developers would agree that part of that brilliance comes from its early access phase — you can’t reach this level of polish and balance without thousands of players giving direct feedback and data. That’s not to downplay the developers’ genius. They’re still responsible for ninety percent of the design choices. Without going full game-dev-mode in my analysis, it’s staggering how intricately the systems interlock. Take boons, for example. They’re designed modularly, meaning the player discovers their own weird, golden combinations through experimentation. Every run feels like finding buried treasure. And if you’re paying even a little attention, you’ll stumble into a new build [i]every damn time.[/i] Please, do yourself a favor and don’t look up “optimal strategies.” Not only are most of them flat-out wrong, but they suck all the joy out of discovery and turn the game into number-crunching on a spreadsheet. [i]Hades[/i] is meant to be played with curiosity, not calculation. As Sully famously said in [i]Uncharted 3;[/i] \"Greatness is what you do with the hand you're dealt\" and the game rewards you for learning how to play with that hand — and that’s what makes it endlessly rewarding.\n\nSomething in [i]Hades [/i]hit me on a personal level — probably deeper than the developers ever intended. The story of Zagreus is about persistence in the face of futility. Despite fighting through literal hell, defeating the God of Death himself, and finally reaching the surface and tasting the freedom you've been desperately chasing, [i]the Fates themselves[/i] pull the strings making you die and go back to square one[i].[/i] You must return. And yet, despite all that, despite it being borderline impossible for you to escape, you rise again. Over and over. You fight through the same torment, fully aware that you’ll fail, that the metaphorical boulder will roll back down. But you do it anyway.\n\nThat’s why the real protagonist of Hades isn’t Zagreus — it’s [b]Sisyphus[/b]! Well... not literally (he’s actually in the game, cheerful as ever), but spiritually. The game embodies the same existential defiance Albert Camus wrote about in [i]The Myth of Sisyphus[/i]t: finding meaning through the struggle itself. For me, that hit frighteningly close to home. Without getting personal, I can say this: the idea of endlessly striving despite inevitable failure has never felt more human — or more beautiful — than it does in [i]Hades[/i]. And those reasons are 1% of why [i]Hades[/i] is so special.\n\n[h1]11/10.[/h1]",
+          "texto_procesado": "say lightly hades easily best game time every year emerges outrageously good groundbreaking redefines art form history divide hades unquestionably game almost feel disservice give mere game break scale use measure unironically earns rare symbolic still blow mind see every obscure thing somehow get acknowledged specific example stick used extreme measure pact punishment change bos fight make harder next run removed modifier picked different one notice picked specific pact punishment also noticed removed next run wove change narrative dialogue seamlessly bos commented better gear last time still defeat even level dynamic response happens constantly genuinely mind boggling cohesive entire narrative nothing feel place gamey even hour unlocking achievement yet hear single repeated line dialogue learn line total zagreus make sense brings fun little fact feel morally obliged mention every time chance guy responsible almost music sound effect every supergiant darren korb living legend btw also voice actor zagreus yes main character literally sings story single brilliant man responsible majority audio hades fun fact next time say lightly either hades might best designed game ever made gameplay system design world bet developer agree part brilliance come early access phase reach level polish balance without thousand player giving direct feedback data downplay developer genius still responsible ninety percent design choice without going full dev mode analysis staggering intricately system interlock take boon example designed modularly meaning discovers weird golden combination experimentation every run feel finding buried treasure paying even little attention stumble new build every damn time please favor look optimal strategy flat wrong suck joy discovery turn number crunching spreadsheet hades meant curiosity calculation sully famously said uncharted greatness hand dealt reward learning hand make endlessly rewarding something hades hit personal level probably deeper developer ever intended story zagreus persistence face futility despite fighting literal hell defeating god death finally reaching surface tasting freedom desperately chasing fate pull string making die go back square must return yet despite despite borderline impossible escape rise fight torment fully aware fail metaphorical boulder roll back anyway real protagonist hades zagreus sisyphus well literally actually cheerful ever spiritually embodies existential defiance albert camus wrote myth sisyphus finding meaning struggle hit frighteningly close home without getting personal say idea endlessly striving despite inevitable failure never felt human beautiful hades reason hades special",
+          "votado_positivo": true,
+          "horas_jugadas": 96.2
+        },
+        {
+          "texto_original": "Hades is a really fun game. Seems to me like the perfect harnessing of the pick-3 semi-random build schtick in that it gives you enough levers to nudge the randomness around so that you very rarely feel like you've been screwed over by RNG. \r\n\r\nThe really impressive part of this game, however, is the narrative. It takes the same roguelike setup we've seen many times and constructs a world around it that incorporates every single game mechanic in a way that is not only narratively believable but often emotionally engaging. Many of the bosses are full characters in themselves. You develop relationships with them. You loathe some of them (fuck Theseus), but you respect or love just as many of them. \r\n\r\nThere's an all-encompasing feeling of rightness to the game that is constantly surprising. It will introduce a new mechanic to you, and you will engage with it at first on that mechanical level. And by the second or third time you see it, it will dawn on you that is *exactly* what makes sense for this world. And the game just never stops doing that.\r\n\r\nThe best no-spoiler example I've got is the double boon rooms you start running into. They are a fantastic mechanical proposition, because they carry an extremely potent reward, but they are usually challenging enough to really cost you something. Just on that level, it's a really interesting choice to have to make. But then you realize that all of these gods are petty, jealous, vindictive little shits, and *of course* they'd fly into a rage and try and kill you for a moment if you announced somebody else was your favorite. \r\n\r\nThe whole game is like that. The characters and the world pull the extremely impressive trick of transforming what ought to be extremely reality-disrupting gamification and turning them into synergistic narrative threads from which to tell a compelling story. I've completely lost track of how many times I said to myself nearly the exact thing Zagreus says in-game in response to something, each time making me realize that my mechanical experience as a player of this game and his narrative experience as the protagonist of that game are so often on exactly the same page. \r\n\r\nAnyway, it's real good. Play it.",
+          "texto_procesado": "hades fun seems perfect harnessing pick semi random build schtick give enough lever nudge randomness around rarely feel screwed rng impressive part however narrative take roguelike setup seen many time construct world around incorporates every single mechanic way narratively believable often emotionally engaging many boss full character develop relationship loathe fuck theseus respect love many encompasing feeling rightness constantly surprising introduce new mechanic engage first mechanical level second third time see dawn exactly make sense world never stop best spoiler example double boon room start running fantastic mechanical proposition carry extremely potent reward usually challenging enough cost something level interesting choice make realize god petty jealous vindictive little shit course fly rage try kill moment announced somebody else favorite whole character world pull extremely impressive trick transforming ought extremely reality disrupting gamification turning synergistic narrative thread tell compelling story completely lost track many time said nearly exact thing zagreus say response something time making realize mechanical experience narrative experience protagonist often exactly page anyway real good",
+          "votado_positivo": true,
+          "horas_jugadas": 93.8
+        },
+        {
+          "texto_original": "I rarely write reviews, but Hades absolutely deserves the additional praise. I'm sure it has been said a thousand times already, but if you are here because you checked a box for action roguelike or roguelite you should absolutely check this title out, and if not you should check it out even sooner. There are few games that deliver on that concept as handily as Supergiant's Hades. If you've never played this style of game you're in for a treat. I would 100% recommend this as an entry point into the genre, I envy your opportunity to start here. This belongs in a hall of fame with other champions such as TBOI. If this franchise is not already on every list of the top 10 games in this category I would be shocked. Well done.\n\nReview:\nElegant simplicity of initial game play meets exceptional attention to detail in every aspect and subtle satisfying growth in complexity as the game progresses. \nThis game nails every element that keeps you coming back again and again in a great roguelite. 5 years after release and it still stands out. I am confident I will still be revisiting this game for years to come. \nHades 2 looks just as brilliant and receives glowing reviews as well. That game caught my eye first, and I am extremely happy with my decision to play this one before starting the next installment. It was absolutely worth visiting first, and the main complaint seems to be that Hades 2 did not break the mold cast by Hades enough. I can't wait to check it out, more of the same with a few new tricks and some additional polish based on player feedback sounds perfect to me!\nThe storytelling is clever, often relying on, but rarely (if ever) suffering from,character exposition. The tale of Prince Zagreus attempting to leave the nest and the story of his motivations comes across in cleverly executed triggered events which mostly take the form of bite-sized often humorous banter between characters. The blending of a few reenactments and witty dialogue in the retelling of what brought the protagonist to his current state really shines. Hades may not hold the number one spot for depth of story in my library, but it hits it out of the park on lore and theme. This game absolutely delivers a solid and engaging story in a clever way. Honestly the polished, exciting, and dynamic game play alone would shine enough to have hidden a lot of sins, but this game has nothing to hide.   10/10 \n\n\nNote: I'm not an all-in completionist by nature. I usually play games intensely for a moderate duration until something else captures my attention and I move on to the next exciting thing. That said, I am confident that I will be 100%-ing hades at least once, likely again at the 10 year anniversary.\n\nTLDR: Buy this game... You'll wish you had bought it yesterday and downloaded it already... You're welcome.",
+          "texto_procesado": "rarely write review hades absolutely deserves additional praise sure said thousand time already checked box action roguelike roguelite absolutely check title check even sooner game deliver concept handily supergiant hades never style treat recommend entry point genre envy opportunity start belongs hall fame champion tboi franchise already every list top game category shocked well done review elegant simplicity initial meet exceptional attention detail every aspect subtle satisfying growth complexity progress nail every element keep coming back great roguelite year release still stand confident still revisiting year come hades look brilliant receives glowing review well caught eye first extremely happy decision starting next installment absolutely worth visiting first main complaint seems hades break mold cast hades enough wait check new trick additional polish based feedback sound perfect storytelling clever often relying rarely ever suffering character exposition tale prince zagreus attempting leave nest story motivation come across cleverly executed triggered event mostly take form bite sized often humorous banter character blending reenactment witty dialogue retelling brought protagonist current state shine hades may hold number spot depth story library hit park lore theme absolutely delivers solid engaging story clever way honestly polished exciting dynamic alone shine enough hidden lot sin nothing hide note completionist nature usually game intensely moderate duration something else capture attention move next exciting thing said confident ing hades least likely year anniversary tldr buy wish bought yesterday downloaded already welcome",
+          "votado_positivo": true,
+          "horas_jugadas": 54.6
+        },
+        {
+          "texto_original": "In Hades, you're tasked with escaping from home and your overbearing lord father (but not really) to see the outside world. In doing so, you accidentally find your estranged mother, who, plot twist, doesn't know that you're alive.\n\nTo maintain ludonarrative consistency with the game's roguelite mechanics, you keep escaping over and over, even though the Greek air is disagreeable to your personal health -- our main man, Zagreus, is hopelessly addicted to making bad decisions.\n\nAlong the way, your heavenly aunts, uncles & cousins offer to help because (a) they dislike your father (b) they're convinced you're legit trying to escape to visit them. Eventually they find out your deception as well as the whereabouts of your estranged mother (in whom they have a vested interest), resulting in peak mythological family drama...",
+          "texto_procesado": "hades tasked escaping home overbearing lord father see outside world accidentally find estranged mother plot twist know alive maintain ludonarrative consistency roguelite mechanic keep escaping even though greek air disagreeable personal health main man zagreus hopelessly addicted making bad decision along way heavenly aunt uncle cousin offer help dislike father convinced legit trying escape visit eventually find deception well whereabouts estranged mother vested interest resulting peak mythological family drama",
+          "votado_positivo": true,
+          "horas_jugadas": 64.9
+        },
+        {
+          "texto_original": " [h1] A new roguelite pillar[/h1] \r\nFresh from their experience with isometric view from transistor, supergiant switched to the roguelite genre with Hades. The engine is gorgeous, and so is the art. The voice acting fits nicely. Again an impressive soundtrack by Darren Korb.\r\nHades presents a nice mix of diversity and consistency so runs never feel repetitive. The boon system & the weapon options offer a variety of choice, so you can try to make an op build flavored to your taste. \r\nThe action is punchy and the battle system fun.\r\nThe story keeps you untertained, and each character have depth that you unravel during your interactions with them.\r\nThe game has an great replayability, with the possibility to ramp up the difficulty in late game. \r\n",
+          "texto_procesado": "new roguelite pillar fresh experience isometric view transistor supergiant switched roguelite genre hades engine gorgeous art voice acting fit nicely impressive soundtrack darren korb hades present nice mix diversity consistency run never feel repetitive boon system weapon option offer variety choice try make op build flavored taste action punchy battle system fun story keep untertained character depth unravel interaction great replayability possibility ramp difficulty late",
+          "votado_positivo": true,
+          "horas_jugadas": 80.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "tamano": 129,
+      "porcentaje": 29.19,
+      "palabras_clave": [
+        {
+          "palabra": "good",
+          "score": 0.05757780161209417
+        },
+        {
+          "palabra": "hades",
+          "score": 0.03915258714385528
+        },
+        {
+          "palabra": "hot",
+          "score": 0.031180571070600432
+        },
+        {
+          "palabra": "ever",
+          "score": 0.022462419416857476
+        },
+        {
+          "palabra": "best",
+          "score": 0.021923473731083942
+        },
+        {
+          "palabra": "name hades",
+          "score": 0.02050239810907742
+        },
+        {
+          "palabra": "time",
+          "score": 0.020042142261867683
+        },
+        {
+          "palabra": "name",
+          "score": 0.019589980692499145
+        },
+        {
+          "palabra": "pretty",
+          "score": 0.01896406043141024
+        },
+        {
+          "palabra": "everyone",
+          "score": 0.017778031649938044
+        },
+        {
+          "palabra": "made",
+          "score": 0.01748528971296182
+        },
+        {
+          "palabra": "game",
+          "score": 0.01719112811436785
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Good game is insanely good. 10/10 on my 69th attempt.",
+          "texto_procesado": "good insanely good th attempt",
+          "votado_positivo": true,
+          "horas_jugadas": 34.8
+        },
+        {
+          "texto_original": "The start of my journey with roguelike autism",
+          "texto_procesado": "start journey roguelike autism",
+          "votado_positivo": true,
+          "horas_jugadas": 37.9
+        },
+        {
+          "texto_original": "Ive died about 80 times i think so far....... 100% reccomend",
+          "texto_procesado": "ive died time think far reccomend",
+          "votado_positivo": true,
+          "horas_jugadas": 53.8
+        },
+        {
+          "texto_original": "accidently bought 19 trading cards \r\n100% will bring my family with me next time",
+          "texto_procesado": "accidently bought trading card bring family next time",
+          "votado_positivo": true,
+          "horas_jugadas": 38.2
+        },
+        {
+          "texto_original": "10/10\nOne of the greatest Rogue-likes.",
+          "texto_procesado": "greatest rogue like",
+          "votado_positivo": true,
+          "horas_jugadas": 35.1
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "tamano": 62,
+      "porcentaje": 14.03,
+      "palabras_clave": [
+        {
+          "palabra": "story",
+          "score": 0.11119767170062195
+        },
+        {
+          "palabra": "character",
+          "score": 0.07078609246641461
+        },
+        {
+          "palabra": "gameplay",
+          "score": 0.0540839561759305
+        },
+        {
+          "palabra": "great",
+          "score": 0.05340284912770397
+        },
+        {
+          "palabra": "good",
+          "score": 0.04771005919742496
+        },
+        {
+          "palabra": "fun",
+          "score": 0.038433662179466824
+        },
+        {
+          "palabra": "amazing",
+          "score": 0.037245386955266344
+        },
+        {
+          "palabra": "art",
+          "score": 0.03404274879695763
+        },
+        {
+          "palabra": "voice",
+          "score": 0.031353564145347144
+        },
+        {
+          "palabra": "addictive",
+          "score": 0.03050909850108581
+        },
+        {
+          "palabra": "acting",
+          "score": 0.030498595611533317
+        },
+        {
+          "palabra": "voice acting",
+          "score": 0.030498595611533317
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "How interesting can a Story be told?\nHow memorable can characters be?\nHow cool can dialogue be written?\nHow catchy can a Soundtrack be?\nAnd how addictive can a gameplay loop get?\n\nHades!",
+          "texto_procesado": "interesting story told memorable character cool dialogue written catchy soundtrack addictive gameplay loop hades",
+          "votado_positivo": true,
+          "horas_jugadas": 142.3
+        },
+        {
+          "texto_original": "amazing gameplay, feeling of progression, characters and plot. i wish quests would progress faster though",
+          "texto_procesado": "amazing gameplay feeling progression character plot wish quest progress faster though",
+          "votado_positivo": true,
+          "horas_jugadas": 92.1
+        },
+        {
+          "texto_original": "Truly a game you can return to and still have fun with the unique combos of godly powers intertwining with your weapon not to mention the charming and seemingly never ending fresh dialogue.",
+          "texto_procesado": "truly return still fun unique combo godly power intertwining weapon mention charming seemingly never ending fresh dialogue",
+          "votado_positivo": true,
+          "horas_jugadas": 78.5
+        },
+        {
+          "texto_original": "Awessome game! I'd recently finished whole main story line and i still feel like it's not enought for me, i feel like i want more - too see all weapon aspects, to complete all secondary quests, to hear all dialogues.",
+          "texto_procesado": "awessome recently finished whole main story line still feel enought feel want see weapon aspect complete secondary quest hear dialogue",
+          "votado_positivo": true,
+          "horas_jugadas": 44.2
+        },
+        {
+          "texto_original": "very fun rouge-lite with good dialogue and story in between deaths lol. The house keeps changing as you move through the story, and the new areas are beautiful and I keep uncovering more greek myths as I progress",
+          "texto_procesado": "fun rouge lite good dialogue story death lol house keep changing move story new area beautiful keep uncovering greek myth progress",
+          "votado_positivo": true,
+          "horas_jugadas": 40.2
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "tamano": 76,
+      "porcentaje": 17.19,
+      "palabras_clave": [
+        {
+          "palabra": "gameplay",
+          "score": 0.0655068261384927
+        },
+        {
+          "palabra": "art",
+          "score": 0.05593194508824468
+        },
+        {
+          "palabra": "fun",
+          "score": 0.03889231765539881
+        },
+        {
+          "palabra": "great",
+          "score": 0.03565307136910891
+        },
+        {
+          "palabra": "style",
+          "score": 0.03533284022335718
+        },
+        {
+          "palabra": "art style",
+          "score": 0.033398124164162206
+        },
+        {
+          "palabra": "good",
+          "score": 0.031618455458168875
+        },
+        {
+          "palabra": "time",
+          "score": 0.026529826249859906
+        },
+        {
+          "palabra": "weapon",
+          "score": 0.025531102878614424
+        },
+        {
+          "palabra": "voice",
+          "score": 0.024612524593452798
+        },
+        {
+          "palabra": "combat",
+          "score": 0.024319563882253026
+        },
+        {
+          "palabra": "love",
+          "score": 0.02362017680557377
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "cringe difficulty for game only solution is get gud I can go do a million other things the achievement of beating this trash means nothing",
+          "texto_procesado": "cringe difficulty solution gud go million thing achievement beating trash mean nothing",
+          "votado_positivo": false,
+          "horas_jugadas": 9.8
+        },
+        {
+          "texto_original": "pros:\n-gorgeous art\n-amazing voice acting\n-hilarious and tragic story\n\ncons:\n-infinite fighting simulator where you do the same battles over and over again every single time with no way of making measurable progress or even finishing the game. \n-only recommended if you like the core gameplay loop being endless fighting",
+          "texto_procesado": "pro gorgeous art amazing voice acting hilarious tragic story con infinite fighting simulator battle every single time way making measurable progress even finishing recommended core gameplay loop endless fighting",
+          "votado_positivo": false,
+          "horas_jugadas": 7.2
+        },
+        {
+          "texto_original": "As usual for Supergiant, the presentation is immaculate; the visuals are beautiful, the dialog is great and wonderfully acted, the music is gorgeous and front-and-centered, everything looks and sounds and feels lovely.\n\nThe game is, as roguelites go, dull and grindy with horrible \"save up for another three runs and you can buy 0.2% more fire damage from behind on Tuesdays\" style upgrades. Everything has a million HP including the player, the fast-paced combat rapidly becomes exhausting and tiresome. I would recommend playing any other Supergiant game over this one.",
+          "texto_procesado": "usual supergiant presentation immaculate visuals beautiful dialog great wonderfully acted music gorgeous front centered everything look sound feel lovely roguelites go dull grindy horrible save another three run buy fire damage behind tuesday style upgrade everything million hp including fast paced combat rapidly becomes exhausting tiresome recommend supergiant",
+          "votado_positivo": false,
+          "horas_jugadas": 34.3
+        },
+        {
+          "texto_original": "The game is tedious.  The regular rooms use the same easy enemies over and over.  The asshats on lvl 3 are just irritating to fight.  The boss encounters are just dumb damage sponges without any real depth",
+          "texto_procesado": "tedious regular room use easy enemy asshats lvl irritating fight bos encounter dumb damage sponge without real depth",
+          "votado_positivo": false,
+          "horas_jugadas": 30.4
+        },
+        {
+          "texto_original": "its okay. really overhyped. i really like the dialogue stuff because its quite high effort and unique, i am really into greek lore, i love how the hubs design improves, but the gameplay is just not really all that great. even though there is always new dialogue, it gets quite stale, e.g. talking to hypnos and relatively quickly in i just dont feel like listening / reading through it all. even the reward of getting to mother doesnt really satisfy me after like the fifth time getting. i really dont like purely weapon based gameplay (e.g. hades / dead cells) as opposed to \"ability\" based gameplay (e.g. wizard of legend, astral ascent) or weapon kits where i have >4 options (e.g. enter the gungeon, binding of isaac), so for me weapons that arent my favourite get very stale quickly in hades specifically. on the topic of weapons, i havent unlocked aspects or other heat related stuff yet, but already really dislike half the weapons and enjoy the other half, meh... in dead cells i enjoy the vast majority of the huge arsenal of weapons and tools, not here sadly. the boons are mostly cool with few exceptions, e.g. ares stacking seems to really suck, athena, zeus, aphro and demeter on the other hand seem crazy broken at times, poseidon is a meme through and through, i SHOULD really love what he does as it encoroporates things i enjoy in games, but i fucking hate using his boons altogether.. they seem great on the surface until you realize how few there really are, it just doesnt feel as unique as playing dead cells or gungeon. and most things are just slight modifiers to how you play anyway, same as many items in gungeon, but at least many guns force different playstyles, e.g. when reloading.\n\ni also really dislike a lot of enemy design, gonna be honest on that one.\ne.g. the bone hydra boss when most of em are spamming summons and or fireballs, certain hades summons, anything related to wagons. theseus in his entirety, that fight fucking blows, and most importantly: anything related to butterflies - god the miniboss is so atrociously awful to fight and makes me actually miserable!\nthis is a huge reason for me not actually continuing, other games like gungeon or wizard of legend have similar challenging or at times annoying enemies, but theyre usually fun or optional to fight. i just cannot ignore how unfun it is fighting chariots and butterflies, elysium in general is a horrendous area and i dread going there every single run..\n\nlookwise i got used to the game and it is quite gorgeous, at least that part of my prejudgemental attitude towards hades did change within my gameplay hours.\n\noverall, i just do not find the combat satisfying or fun enough to wanna continue. unlocks are fun, dialogue etc. is fun, but i dont really care for these nearly enough. the run length is also fine and heat modifiers seem okay enough.\n\nmy favourite part was upgrading the lobby and unlocking cool new rooms mid run",
+          "texto_procesado": "okay overhyped dialogue stuff quite high effort unique greek lore love hub design improves gameplay great even though always new dialogue get quite stale talking hypnos relatively quickly dont feel listening reading even reward getting mother doesnt satisfy fifth time getting dont purely weapon based gameplay hades dead cell opposed ability based gameplay wizard legend astral ascent weapon kit option enter gungeon binding isaac weapon arent favourite stale quickly hades specifically topic weapon havent unlocked aspect heat related stuff yet already dislike half weapon enjoy half meh dead cell enjoy vast majority huge arsenal weapon tool sadly boon mostly cool exception are stacking seems suck athena zeus aphro demeter hand seem crazy broken time poseidon meme love encoroporates thing enjoy game fucking hate using boon altogether seem great surface realize doesnt feel unique dead cell gungeon thing slight modifier anyway many item gungeon least many gun force different playstyles reloading also dislike lot enemy design gon na honest bone hydra bos em spamming summons fireball certain hades summons anything related wagon theseus entirety fight fucking blow importantly anything related butterfly god miniboss atrociously awful fight make actually miserable huge reason actually continuing game gungeon wizard legend similar challenging time annoying enemy theyre usually fun optional fight ignore unfun fighting chariot butterfly elysium general horrendous area dread going every single run lookwise used quite gorgeous least part prejudgemental attitude towards hades change within gameplay hour overall find combat satisfying fun enough wan na continue unlocks fun dialogue etc fun dont care nearly enough run length also fine heat modifier seem okay enough favourite part upgrading lobby unlocking cool new room mid run",
+          "votado_positivo": false,
+          "horas_jugadas": 30.4
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "tamano": 55,
+      "porcentaje": 12.44,
+      "palabras_clave": [
+        {
+          "palabra": "hour",
+          "score": 0.08771826197407967
+        },
+        {
+          "palabra": "worth",
+          "score": 0.056268733426477424
+        },
+        {
+          "palabra": "rogue",
+          "score": 0.03976617289086854
+        },
+        {
+          "palabra": "time",
+          "score": 0.033828844440904136
+        },
+        {
+          "palabra": "sale",
+          "score": 0.03368700057134871
+        },
+        {
+          "palabra": "long",
+          "score": 0.03199551855323591
+        },
+        {
+          "palabra": "game",
+          "score": 0.030993946319878656
+        },
+        {
+          "palabra": "price",
+          "score": 0.02966531129677666
+        },
+        {
+          "palabra": "hades",
+          "score": 0.028976432237204655
+        },
+        {
+          "palabra": "love",
+          "score": 0.028355316822737245
+        },
+        {
+          "palabra": "replay",
+          "score": 0.027867688471341648
+        },
+        {
+          "palabra": "fun",
+          "score": 0.024421977124588004
+        }
+      ],
+      "resenas_ejemplo": [
+        {
+          "texto_original": "Picked it up on sale for 5$ to prepare for Hades 2, 100 hours in and going for full completion was not anticipated. Banger. Banger. Banger.",
+          "texto_procesado": "picked sale prepare hades hour going full completion anticipated banger banger banger",
+          "votado_positivo": true,
+          "horas_jugadas": 118.9
+        },
+        {
+          "texto_original": "Its a good rogue-like it just has a very little content, but a good replayablity.\nSo for such price I will not even complain.\n9/10",
+          "texto_procesado": "good rogue little content good replayablity price even complain",
+          "votado_positivo": true,
+          "horas_jugadas": 24.1
+        },
+        {
+          "texto_original": "I was able to successfully escape twice and decided that was enough for me. Even though the expectation is to play a lot more, I think the time I spent was worth it, so even if you don't stick with it for the long run, the game is still enjoyable.",
+          "texto_procesado": "able successfully escape twice decided enough even though expectation lot think time spent worth even stick long run still enjoyable",
+          "votado_positivo": true,
+          "horas_jugadas": 18.9
+        },
+        {
+          "texto_original": "Worth the hype that's all I've got to say after 45 hours",
+          "texto_procesado": "worth hype say hour",
+          "votado_positivo": true,
+          "horas_jugadas": 46.0
+        },
+        {
+          "texto_original": "I have this on multiple platforms (Steam, Switch, PS5) and really enjoy it. I like the replay value very much and the procedural generated dungeons and the fact that you can build relationships with various characters along the way. My favorite part is that more than one escape is needed to complete the game and you learn a little more each time you escape. I like the ability to increase the difficulty if things start getting too easy as well, spices things up :D",
+          "texto_procesado": "multiple platform steam switch enjoy replay value much procedural generated dungeon fact build relationship various character along way favorite part escape needed complete learn little time escape ability increase difficulty thing start getting easy well spice thing",
+          "votado_positivo": true,
+          "horas_jugadas": 48.8
+        }
+      ]
+    }
+  ],
+  "labels": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    4,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    4,
+    2,
+    2,
+    3,
+    2,
+    3,
+    4,
+    3,
+    2,
+    2,
+    2,
+    3,
+    5,
+    2,
+    4,
+    2,
+    4,
+    5,
+    4,
+    5,
+    0,
+    5,
+    2,
+    5,
+    5,
+    1,
+    0,
+    5,
+    3,
+    0,
+    2,
+    5,
+    2,
+    0,
+    4,
+    1,
+    0,
+    3,
+    3,
+    4,
+    4,
+    4,
+    2,
+    0,
+    2,
+    2,
+    3,
+    2,
+    1,
+    4,
+    2,
+    0,
+    4,
+    4,
+    2,
+    1,
+    2,
+    4,
+    3,
+    2,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    2,
+    3,
+    0,
+    5,
+    3,
+    1,
+    5,
+    3,
+    0,
+    2,
+    5,
+    0,
+    2,
+    2,
+    4,
+    3,
+    3,
+    0,
+    2,
+    0,
+    5,
+    2,
+    4,
+    4,
+    2,
+    5,
+    2,
+    5,
+    2,
+    3,
+    1,
+    1,
+    4,
+    2,
+    5,
+    2,
+    1,
+    2,
+    2,
+    2,
+    4,
+    0,
+    3,
+    1,
+    3,
+    4,
+    4,
+    2,
+    0,
+    5,
+    4,
+    2,
+    2,
+    0,
+    3,
+    1,
+    1,
+    3,
+    1,
+    4,
+    3,
+    5,
+    0,
+    1,
+    5,
+    4,
+    0,
+    2,
+    4,
+    2,
+    4,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    4,
+    2,
+    2,
+    5,
+    0,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    5,
+    2,
+    4,
+    1,
+    3,
+    4,
+    0,
+    3,
+    3,
+    0,
+    2,
+    3,
+    2,
+    0,
+    4,
+    2,
+    5,
+    4,
+    4,
+    0,
+    0,
+    2,
+    5,
+    1,
+    5,
+    1,
+    4,
+    0,
+    2,
+    2,
+    3,
+    0,
+    4,
+    1,
+    4,
+    1,
+    0,
+    5,
+    3,
+    0,
+    2,
+    5,
+    1,
+    1,
+    2,
+    2,
+    4,
+    0,
+    3,
+    4,
+    2,
+    0,
+    4,
+    3,
+    4,
+    4,
+    2,
+    5,
+    4,
+    2,
+    0,
+    1,
+    0,
+    2,
+    1,
+    1,
+    2,
+    3,
+    5,
+    1,
+    0,
+    0,
+    2,
+    2,
+    4,
+    3,
+    4,
+    5,
+    2,
+    3,
+    5,
+    0,
+    0,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    4,
+    3,
+    3,
+    2,
+    4,
+    5,
+    1,
+    2,
+    5,
+    5,
+    0,
+    3,
+    5,
+    3,
+    1,
+    3,
+    4,
+    4,
+    3,
+    3,
+    0,
+    3,
+    4,
+    2,
+    3,
+    5,
+    2,
+    2,
+    5,
+    2,
+    4,
+    1,
+    5,
+    2,
+    2,
+    0,
+    1,
+    5,
+    2,
+    4,
+    0,
+    1,
+    5,
+    1,
+    2,
+    2,
+    4,
+    3,
+    2,
+    3,
+    2,
+    2,
+    0,
+    2,
+    2,
+    2,
+    4,
+    5,
+    1,
+    1,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2,
+    5,
+    1,
+    2,
+    5,
+    2,
+    2,
+    2,
+    3,
+    4,
+    2,
+    4,
+    0,
+    1,
+    1,
+    3,
+    3,
+    1,
+    0,
+    5,
+    2,
+    1,
+    2,
+    0,
+    1,
+    2,
+    4,
+    5,
+    3,
+    0,
+    5,
+    1,
+    3,
+    5,
+    2,
+    0,
+    3,
+    2,
+    3,
+    2,
+    2,
+    4,
+    1,
+    2,
+    4,
+    0,
+    0,
+    4,
+    1,
+    3,
+    1,
+    5,
+    3,
+    1,
+    2,
+    4,
+    2,
+    0,
+    5,
+    2,
+    0,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    4,
+    1,
+    4,
+    2,
+    2,
+    1,
+    2,
+    1,
+    5,
+    5,
+    0,
+    1,
+    5,
+    1,
+    2,
+    1,
+    3,
+    2,
+    4,
+    3,
+    1,
+    4,
+    2,
+    1,
+    4,
+    2,
+    0,
+    1,
+    0,
+    0,
+    5,
+    2,
+    4,
+    5,
+    2,
+    2,
+    1,
+    4,
+    5,
+    2,
+    2,
+    3,
+    2,
+    3,
+    3,
+    0,
+    1,
+    2,
+    1
+  ]
+}
